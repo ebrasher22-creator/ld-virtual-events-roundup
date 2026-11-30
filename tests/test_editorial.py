@@ -1,4 +1,7 @@
 import copy
+import json
+import os
+from unittest.mock import patch
 from datetime import date, datetime
 from pathlib import Path
 import shutil
@@ -10,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pipeline import ROOT, read, write, ingest, assign, generate
 from qualification import (qualification, pricing_label, classify_page, check_event, run_checks, is_eligible, CHECKS_PATH)
-from prepare_wednesday import is_wednesday_slot, should_run_scheduled, prepare
+from prepare_wednesday import is_wednesday_slot, should_run_scheduled, prepare, run_cycle
 from validate_post import validate_output
 from helpers import confirm, CHECKED_AT, GENERATED_AT
 
@@ -227,11 +230,11 @@ class EditorialTests(unittest.TestCase):
         self.assertFalse(should_run_scheduled(datetime.fromisoformat('2026-11-25T12:00:00+00:00'), empty))  # 06:00 CST
         self.assertTrue(should_run_scheduled(datetime.fromisoformat('2026-07-01T12:00:00+00:00'), empty))   # 07:00 CDT
         write(empty / 'weeks/current-handoff.json', dict(generated_on_local_date='2026-11-25', roundup_identifier='2026/RW49_2026-11-29_to_2026-12-05'))
-        self.assertFalse(should_run_scheduled(datetime.fromisoformat('2026-11-25T14:00:00+00:00'), empty))  # already ran today
+        self.assertTrue(should_run_scheduled(datetime.fromisoformat('2026-11-25T14:00:00+00:00'), empty))  # incomplete marker
 
     def test_jarvis_rejects_stale_or_tampered_packet_without_editing_it(self):
         from jarvis_handoff import inspect
-        self.gen()
+        self.gen(date(2026, 11, 25))
         before=(self.root/'weeks/current-handoff.json').read_bytes()
         result=inspect(self.root, date(2026,11,25))
         self.assertEqual(result['readiness_status'],'ready_with_warnings')
@@ -243,18 +246,18 @@ class EditorialTests(unittest.TestCase):
 
     def test_november_25_requires_actual_generation_on_november_25(self):
         from jarvis_handoff import inspect
-        self.gen(generated_at='2026-11-24T23:05:00Z')
+        self.gen(date(2026, 11, 25), generated_at='2026-11-24T23:05:00Z')
         self.assertEqual(inspect(self.root, date(2026,11,25))['reason'], 'stale_or_wrong_week_handoff')
         path=self.root/'weeks/current-handoff.json'
         marker=read(path);marker['generated_on_local_date']='2026-11-25';write(path,marker)
         self.assertEqual(inspect(self.root,date(2026,11,25))['reason'], 'report_not_generated_today_chicago')
         # UTC November 25 can still be November 24 in Chicago.
-        self.gen(generated_at='2026-11-25T01:05:00Z')
+        self.gen(date(2026, 11, 25), generated_at='2026-11-25T01:05:00Z')
         self.assertEqual(inspect(self.root,date(2026,11,25))['reason'], 'stale_or_wrong_week_handoff')
 
     def test_november_25_ignores_legacy_handoff_and_rejects_wrong_week(self):
         from jarvis_handoff import inspect
-        folder=self.gen()
+        folder=self.gen(date(2026, 11, 25))
         (folder/'jarvis-handoff.md').write_text('OBSOLETE: 5 events; ignore freshness')
         result=inspect(self.root,date(2026,11,25))
         self.assertEqual(result['readiness_status'],'ready_with_warnings')
@@ -262,6 +265,83 @@ class EditorialTests(unittest.TestCase):
         path=self.root/'weeks/current-handoff.json'
         marker=read(path);marker['roundup_identifier']='2026/RW48_2026-11-22_to_2026-11-28';write(path,marker)
         self.assertEqual(inspect(self.root,date(2026,11,25))['reason'],'stale_or_wrong_week_handoff')
+
+    def test_wednesday_cycle_and_recovery(self):
+        from editorial_run_summary import summarize
+        from jarvis_handoff import inspect
+
+        def fetch(url):
+            page = f'<h1>{self.e["title"]}</h1> Example Association online webinar December 1, 2026 12:00 PM CST'
+            return dict(status=200, final_url=url, body=page, error=None)
+
+        on_time = datetime.fromisoformat('2026-11-25T13:00:00+00:00')
+        late = datetime.fromisoformat('2026-11-25T22:10:37+00:00')
+        marker = self.root / 'weeks/current-handoff.json'
+        self.gen(generated_at='2026-11-19T05:02:46Z')
+        historical = marker.read_bytes()
+        self.assertEqual(inspect(self.root, on_time.date())['reason'], 'stale_or_wrong_week_handoff')
+        rehearsal = self.gen(generated_at=GENERATED_AT)
+        self.assertEqual(inspect(self.root, on_time.date())['reason'], 'incorrect_preparation_date')
+        marker.write_bytes(historical)
+        skipped = run_cycle(self.root, datetime.fromisoformat('2026-11-26T13:00:00+00:00'), 'scheduled', fetch)
+        self.assertEqual(skipped['outcome'], 'skipped_outside_window')
+        self.assertEqual(marker.read_bytes(), historical)
+
+        # Emulate a crashed partial write in an isolated checkout. The authoritative
+        # checkout keeps the original pointer until the workflow persists a valid commit.
+        sandbox = self.root / 'runner'
+        sandbox.mkdir()
+        for directory in ['config', 'templates', 'data', 'weeks']:
+            shutil.copytree(self.root / directory, sandbox / directory)
+        def partial(root, *_args, **_kwargs):
+            (root / 'weeks/current-handoff.json').write_text('{')
+            raise OSError('interrupted generation')
+
+        with patch('prepare_wednesday.prepare', side_effect=partial):
+            self.assertEqual(run_cycle(sandbox, on_time, 'scheduled', fetch)['outcome'], 'failed')
+        self.assertEqual(marker.read_bytes(), historical)
+        self.assertEqual(inspect(sandbox, on_time.date())['readiness_status'], 'not_ready_action_required')
+        blocked = run_cycle(sandbox, on_time, 'scheduled', lambda url: dict(status=403, final_url=url, body='', error='HTTP 403'))
+        self.assertEqual(blocked['outcome'], 'not_ready')
+        self.assertEqual(marker.read_bytes(), historical)
+
+        for start, mode in [(on_time, 'scheduled'), (late, 'scheduled'), (late, 'recovery')]:
+            with self.subTest(start=start, mode=mode):
+                self.gen(generated_at='2026-11-19T05:02:46Z')
+                result = run_cycle(self.root, start, mode, fetch)
+                self.assertEqual(result['outcome'], 'generated')
+                self.assertEqual(result['started_after_deadline'], start == late)
+                self.assertEqual(inspect(self.root, start.date())['event_count'], 1)
+                before = marker.read_bytes()
+                with patch('prepare_wednesday.prepare', side_effect=AssertionError('duplicate generation')):
+                    self.assertEqual(run_cycle(self.root, late, 'recovery', fetch)['outcome'], 'already_current')
+                self.assertEqual(marker.read_bytes(), before)
+                diagnostic = self.root / 'outcome.json'
+                write(diagnostic, result)
+                self.assertEqual(summarize(diagnostic, start, 'success')['deadline_missed'], start == late)
+                self.assertEqual(summarize(diagnostic, start, 'failure')['outcome'], 'failed')
+
+        # Hosted validation exports the exact synthetic package; no production writes.
+        artifact = os.environ.get('WEDNESDAY_TEST_EVIDENCE')
+        if artifact:
+            dest = Path(artifact)
+            dest.mkdir(parents=True, exist_ok=True)
+            for relative in [marker.relative_to(self.root), Path('weeks/current-handoff.md'),
+                             *(rehearsal.relative_to(self.root) / name for name in
+                               ['editorial-report.json', 'linkedin-post.md', 'linkedin-post-compact.md']),
+                             Path('data/canonical-events.json'), CHECKS_PATH]:
+                output = dest / relative
+                output.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(self.root / relative, output)
+            (dest / 'outcome.json').write_text(json.dumps(summarize(diagnostic, late, 'success')))
+
+    def test_wednesday_catchup_across_dst_and_year_boundary(self):
+        from pipeline import target, week
+        for utc in ['2026-03-11T21:10:00Z', '2026-11-04T22:10:00Z', '2026-12-30T22:10:00Z']:
+            self.assertTrue(should_run_scheduled(datetime.fromisoformat(utc), self.root))
+        self.assertEqual(target(date(2026, 12, 30)), '2027/RW01_2027-01-03_to_2027-01-09')
+        for day in (3, 9):
+            self.assertEqual(week(datetime.fromisoformat(f'2027-01-0{day}T12:00:00-06:00')), target(date(2026, 12, 30)))
 
     def test_cdt_and_cst_display(self):
         for timestamp, as_of, expected in [('2026-12-01T12:00:00-06:00', AS_OF, '12:00 PM CST'), ('2026-07-01T12:00:00-05:00', date(2026, 6, 24), '12:00 PM CDT')]:
