@@ -5,6 +5,7 @@ from unittest.mock import patch
 from datetime import date, datetime
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -342,6 +343,79 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(target(date(2026, 12, 30)), '2027/RW01_2027-01-03_to_2027-01-09')
         for day in (3, 9):
             self.assertEqual(week(datetime.fromisoformat(f'2027-01-0{day}T12:00:00-06:00')), target(date(2026, 12, 30)))
+
+    def test_cloud_editorial_writing_validation_and_handoff(self):
+        from cloud_editorial import apply_submission, prepare_input, read_submission, run, verify_input
+        from jarvis_handoff import inspect
+        from validate_work_caption import check_submission
+        from editorial_run_summary import summarize
+
+        subprocess.run(['git', '-C', str(self.root), 'init', '-q'], check=True)
+        subprocess.run(['git', '-C', str(self.root), '-c', 'user.name=Editorial Test',
+                        '-c', 'user.email=test@example.org', 'commit', '--quiet', '--allow-empty', '-m', 'Fixture'], check=True)
+        prepared = datetime.fromisoformat('2026-11-25T12:30:00+00:00')
+        finished = datetime.fromisoformat('2026-11-25T14:10:00+00:00')
+
+        def fetch(url):
+            return dict(status=200, final_url=url,
+                        body=f'<h1>{self.e["title"]}</h1> Example Association online webinar December 1, 2026 12:00 PM CST',
+                        error=None)
+
+        self.assertEqual(run(self.root, prepared, 'watch', None)['outcome'], 'not_ready')
+        with patch.dict(os.environ, GITHUB_RUN_ID='123'), patch('cloud_editorial.prepare_input',
+                side_effect=lambda root, instant: prepare_input(root, instant, fetch)):
+            first = run(self.root, prepared, 'input', None)
+            self.assertEqual(first['outcome'], 'input_ready')
+            self.assertEqual(run(self.root, prepared, 'input', None)['outcome'], 'input_current')
+        from cloud_editorial import read_current_packet
+        packet = read_current_packet(self.root, finished)
+        payload = verify_input(packet, finished)
+        block = payload['events'][0]['required_fact_block']
+        heading = payload['required_heading']
+        draft = dict(format_version=1, roundup_identifier=payload['roundup_identifier'],
+                     editorial_input_sha256=payload['editorial_input_sha256'],
+                     full_caption=f'{heading}\n\nWhat would make a learning experience easier to apply at work? Bring a design decision to revisit.\n\n{block}\n\nWhat would you take back to your team?',
+                     compact_caption=f'{heading}\n\nBring a design decision worth revisiting.\n\n{block}\n\nWhat will you try?')
+        self.assertTrue(payload['events'][0]['registration_evidence'])
+        with self.assertRaisesRegex(ValueError, 'Expired'):
+            verify_input(packet, finished.replace(hour=15))
+        self.assertTrue(check_submission(payload, dict(draft, full_caption=draft['full_caption'].replace('CST', 'EST')), payload))
+        self.assertTrue(check_submission(payload, dict(draft, compact_caption=draft['compact_caption'].replace('https://', 'http://')), payload))
+        repo = 'owner/repo'
+        pr = dict(state='open', draft=True, base={'ref': 'main'}, user={'login': 'owner'},
+                  head={'ref': 'editorial/chatgpt-123-primary', 'sha': 'a'*40, 'repo': {'full_name': repo}})
+        import base64
+        encoded = base64.b64encode(json.dumps(draft).encode()).decode()
+        source = unittest.mock.Mock()
+        source._gh.side_effect = [pr, dict(type='file', encoding='base64', size=len(encoded), content=encoded)]
+        source.files.return_value = [{'filename': 'editorial-submissions/123/work-submission.json', 'status': 'added'}]
+        parsed, provenance = read_submission(source, repo, 2)
+        self.assertEqual(parsed, draft)
+        source._gh.side_effect = [pr]
+        source.files.return_value.append({'filename': '.github/workflows/validate.yml', 'status': 'modified'})
+        with self.assertRaisesRegex(ValueError, 'only its one'):
+            read_submission(source, repo, 2)
+        result = apply_submission(self.root, finished, packet, parsed, provenance)
+        self.assertEqual(result['editorial_author'], 'chatgpt_primary')
+        self.assertEqual(result['event_count'], 1)
+        self.assertEqual(inspect(self.root, finished.date())['publication_approval_status'], 'awaiting_final_human_review')
+        self.assertEqual(run(self.root, finished, 'process', repo, 2)['outcome'], 'already_current')
+        from prepare_wednesday import run_cycle
+        self.assertEqual(run_cycle(self.root, finished, 'recovery', fetch)['outcome'], 'already_current')
+        diagnostics = self.root / 'run.json'
+        write(diagnostics, dict(outcome='generated', preparation_date=finished.date().isoformat()))
+        self.assertTrue(summarize(diagnostics, finished, 'success')['deadline_missed'])
+        folder = self.root / 'weeks' / payload['roundup_identifier']
+        artifact = os.environ.get('CLOUD_EDITORIAL_TEST_EVIDENCE')
+        if artifact:
+            dest = Path(artifact)
+            paths = [folder.relative_to(self.root), 'config', 'templates', 'data']
+            for path in paths:
+                shutil.copytree(self.root / path, dest / path, dirs_exist_ok=True)
+            for filename in ('current-handoff.json', 'current-handoff.md'):
+                shutil.copyfile(self.root / 'weeks' / filename, dest / 'weeks' / filename)
+        (folder / 'linkedin-post.md').write_text(draft['full_caption'] + '\nA changed opening.')
+        self.assertEqual(inspect(self.root, finished.date())['readiness_status'], 'not_ready_action_required')
 
     def test_cdt_and_cst_display(self):
         for timestamp, as_of, expected in [('2026-12-01T12:00:00-06:00', AS_OF, '12:00 PM CST'), ('2026-07-01T12:00:00-05:00', date(2026, 6, 24), '12:00 PM CDT')]:

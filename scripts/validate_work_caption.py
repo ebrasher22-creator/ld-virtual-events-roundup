@@ -46,6 +46,25 @@ def check_caption(text, payload):
     return errors
 
 
+
+def check_submission(payload, draft, expected):
+    errors = []
+    if payload != expected:
+        errors.append('Editorial input does not match current qualification and configuration')
+    unsigned = {key: value for key, value in payload.items() if key != 'editorial_input_sha256'}
+    if fingerprint(unsigned) != payload['editorial_input_sha256']:
+        errors.append('Editorial input checksum mismatch')
+    if expected['export_status'] != 'ready':
+        errors.append('Qualified editorial input is not ready')
+    schema_validate(draft, DRAFT_SCHEMA, 'work_submission')
+    if draft['editorial_input_sha256'] != payload['editorial_input_sha256']:
+        errors.append('Draft binds to a different editorial input')
+    if draft['roundup_identifier'] != payload['roundup_identifier']:
+        errors.append('Draft roundup week mismatch')
+    for field in ('full_caption', 'compact_caption'):
+        errors.extend(f'{field}: {reason}' for reason in check_caption(draft[field], expected))
+    return errors
+
 def validate_submission(root, input_path, draft_path, output_dir):
     root=Path(root)
     output_dir=Path(output_dir)
@@ -67,15 +86,7 @@ def validate_submission(root, input_path, draft_path, output_dir):
     try:
         day=date.fromisoformat(payload['as_of'])
         expected=build_input(root,day)
-        if payload!=expected: errors.append('Editorial input is stale, changed, or inconsistent with current approvals/configuration')
-        unsigned={k:v for k,v in payload.items() if k!='editorial_input_sha256'}
-        if fingerprint(unsigned)!=payload['editorial_input_sha256']: errors.append('Editorial input checksum mismatch')
-        if expected['export_status']!='ready': errors.append('Approved editorial input is not ready')
-        schema_validate(draft,DRAFT_SCHEMA,'work_submission')
-        if draft['editorial_input_sha256']!=payload['editorial_input_sha256']: errors.append('Draft binds to a different editorial input')
-        if draft['roundup_identifier']!=payload['roundup_identifier']: errors.append('Draft roundup week mismatch')
-        for field in ['full_caption','compact_caption']:
-            errors += [field+': '+reason for reason in check_caption(draft[field],expected)]
+        errors.extend(check_submission(payload, draft, expected))
     except (ValueError,KeyError,TypeError,AttributeError) as exc:
         errors.append('Invalid exchange contract: '+str(exc))
     result=dict(result='pass' if not errors else 'fail',mechanical_validation_passed=not errors,errors=errors,

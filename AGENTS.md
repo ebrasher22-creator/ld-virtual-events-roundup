@@ -5,4 +5,4 @@ Qualification is deterministic and automatic; there is no separate per-event hum
 
 Intake workflows execute trusted main code only; PR content is read as data. Only owner-authorized same-repository intake PRs with matching source identity and append-only paths are processed. Never execute submission code or interpolate submission text into shell commands. Keep token permissions narrow and do not expose credentials.
 
-Wednesday at 07:00 America/Chicago, deterministic GitHub generation is authoritative. Jarvis at 08:00 reads the completed post/report without editing. Only Eddie's final LinkedIn review and manual publication are recurring human checkpoints. Never claim an unobserved schedule, delivery, workflow result or primary-source check succeeded.
+Wednesday production authoring and recovery follow docs/chatgpt-editorial-operations.md. The deterministic generator remains the fallback. Jarvis at 08:00 reads the completed post/report without editing. Only Eddie’s final LinkedIn review and manual publication are recurring human checkpoints. Never claim an unobserved schedule, delivery, workflow result or primary-source check succeeded.

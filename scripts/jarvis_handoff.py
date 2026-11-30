@@ -29,6 +29,9 @@ def inspect(root=ROOT, today=None):
                       'publication_approval_status', 'qualification_mode', 'workflow_run_url'):
             if handoff[field] != report[field]:
                 raise ValueError(f'handoff_report_mismatch: {field}')
+        for field in ('editorial_author', 'editorial_input_sha256'):
+            if handoff.get(field) != report.get(field):
+                raise ValueError(f'handoff_report_mismatch: {field}')
         if report['artifact_relative_path'] != f'weeks/{label}':
             raise ValueError('incorrect_package_path')
         text = (folder / 'linkedin-post.md').read_text()

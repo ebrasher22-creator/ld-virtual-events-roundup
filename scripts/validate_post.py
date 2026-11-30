@@ -2,7 +2,7 @@
 import argparse
 from datetime import date, datetime, time as clock
 from pathlib import Path
-from pipeline import ROOT, CENTRAL, read, target, dt, editorial_registration_url
+from pipeline import ROOT, CENTRAL, read, target, dt, editorial_registration_url, fingerprint
 from editorial import evaluate_week, sha_file, central_time, compose
 from qualification import CHECKS_PATH, pricing_label
 
@@ -22,8 +22,32 @@ def validate_output(root=ROOT, day=None):
         raise ValueError('Generated membership differs from automatically qualified target-week events')
     if report['editorial_exceptions'] or not report['within_character_limit']:
         raise ValueError('Unresolved editorial exception')
-    chosen, compact = compose(root, read(root/'config/branding.yml'), read(root/'config/editorial-rules.yml'), label, expected)
-    expected_text = {'full': chosen[1], 'compact': compact}
+    author = report.get('editorial_author', 'deterministic_fallback')
+    if author == 'chatgpt_primary':
+        from editorial_input import build_input
+        from validate_work_caption import check_submission
+        payload = read(folder / 'chatgpt-editorial-input.json')
+        submission = read(folder / 'chatgpt-submission.json')
+        prepared = dt(payload['qualified_at'])
+        generated = dt(report['generated_at'])
+        if (payload['as_of'] != day.isoformat() or prepared.astimezone(CENTRAL).date() != day
+                or not 0 <= (generated - prepared).total_seconds() <= 7200):
+            raise ValueError('ChatGPT input freshness mismatch')
+        if (payload['editorial_input_sha256'] != report['editorial_input_sha256']
+                or fingerprint(submission) != report['editorial_submission_sha256']):
+            raise ValueError('Editorial proof checksum mismatch')
+        authority = build_input(root, day, payload['qualified_at'], payload['source_commit'])
+        if [event['event_id'] for event in authority['events']] != [event['event_id'] for event in expected]:
+            raise ValueError('Qualification changed since input preparation')
+        errors = check_submission(payload, submission, authority)
+        if errors:
+            raise ValueError('; '.join(errors))
+        expected_text = {'full': submission['full_caption'], 'compact': submission['compact_caption']}
+    elif author == 'deterministic_fallback':
+        chosen, compact = compose(root, read(root/'config/branding.yml'), read(root/'config/editorial-rules.yml'), label, expected)
+        expected_text = {'full': chosen[1], 'compact': compact}
+    else:
+        raise ValueError('Unknown editorial author')
     for filename, key in [('linkedin-post.md', 'full'), ('linkedin-post-compact.md', 'compact')]:
         text = (folder / filename).read_text()
         if text != expected_text[key]:
