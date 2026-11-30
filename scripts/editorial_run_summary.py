@@ -12,7 +12,7 @@ def summarize(path, now, job_status):
     record = json.loads(path.read_text()) if path.is_file() else {'outcome': 'failed', 'reason': 'Preparation did not record an outcome'}
     outcome = record['outcome']
     record['preparation_outcome'] = outcome
-    if job_status != 'success' and outcome in {'generated', 'already_current'}:
+    if job_status != 'success' and outcome in {'generated', 'already_current', 'input_ready', 'input_current'}:
         record.update(outcome='failed', reason='A later workflow step failed; inspect the workflow jobs')
     record['workflow_status'] = job_status
     record['observed_at'] = now.isoformat()
@@ -39,6 +39,8 @@ if __name__ == '__main__':
             print('The 08:00 America/Chicago handoff deadline was missed.', file=summary)
         if record['outcome'] == 'generated':
             print("The validated package was persisted and uploaded for Eddie's final review.", file=summary)
+        if record['outcome'] in {'input_ready', 'input_current'}:
+            print('The qualified writing input is available on main. The current review package still requires validated captions.', file=summary)
         if record['outcome'] == 'already_current':
             print('The existing package passed validation. No duplicate artifact was uploaded.', file=summary)
         print('See the diagnostics artifact for the recorded outcome and timing.', file=summary)

@@ -4,10 +4,14 @@ from datetime import date, datetime
 import hashlib
 from pathlib import Path
 from pipeline import (ROOT, CENTRAL, read, write, dt, week, target, fingerprint,
-                      eligible, approval_problem, confirmed_price_label, editorial_registration_url)
+                      editorial_registration_url)
 
 
-def build_input(root=ROOT, day=None, generated_at=None):
+POLICY_PATHS = ('config/qualification.yml', 'config/editorial-rules.yml', 'config/branding.yml',
+                'templates/linkedin-roundup.md')
+
+
+def build_input(root=ROOT, day=None, generated_at=None, source_commit=None):
     """Optional ChatGPT Work exchange, derived from the same automated qualification as the GitHub generator."""
     from editorial import evaluate_week, render_event, sha_file
     from qualification import CHECKS_PATH, pricing_label, load_checks
@@ -48,6 +52,13 @@ def build_input(root=ROOT, day=None, generated_at=None):
                                   unsupported_claims='No new speakers, guarantees, personal anecdotes, statistics, scarcity, endorsements or outcomes; semantic accuracy still requires human review.',
                                   publication='Human final approval and manual posting only; validation is not publication approval.'),
                  editorial_advisories=dict(below_target=len(events)<rules['target_min'],target_min=rules['target_min'],target_max=rules['target_max'],minimum_is_not_a_gate=True),events=events)
+    if source_commit is not None:
+        payload.update(source_commit=source_commit, qualified_at=generated_at,
+                       qualification_mode='automated_no_per_event_human_approval')
+        payload['source_versions']['policy_sha256'] = {path: sha_file(root / path) for path in POLICY_PATHS}
+        for event, canonical in zip(events, included, strict=True):
+            event['source_evidence'] = canonical['evidence']
+            event['registration_evidence'] = checks[event['event_id']]
     payload['editorial_input_sha256']=fingerprint(payload)
     return payload
 

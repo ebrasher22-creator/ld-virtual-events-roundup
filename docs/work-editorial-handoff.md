@@ -1,5 +1,6 @@
 # ChatGPT Work editorial architecture and supported handoff
 
+The [Cloud editorial operations guide](chatgpt-editorial-operations.md) documents the new integration. This Work handoff describes the historical supervised route and its then-current eligibility and transport.
 ## Ownership
 
 GitHub/Python remains the authority for intake validation, deduplication, canonical records, human eligibility, week assignment and mechanical validation. ChatGPT Work is the primary creative editorial agent: audience-centered hooks, grounded themes, professional reflection/storytelling, readability and authentic community participation. The existing Python captions remain the deterministic fallback. No model APIs, paid services, scheduled tasks, merges or publication actions are introduced.

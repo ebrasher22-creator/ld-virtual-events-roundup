@@ -1,0 +1,33 @@
+# ChatGPT editorial agent implementation
+
+## Audit and delivery
+
+The implementation starts from main at `f09d0c8`, the merge of PR #21. Its current-date validation, delayed-run handling, diagnostics, conditional review uploads and protected data persistence remain in place. The existing schedule continues running the deterministic path pending owner activation. No discovery, Jarvis or publication schedule was changed.
+
+The historical Work material describes hand-picked, owner-approved inputs and a manual file return. The current production exporter already calls the automatic qualification evaluator. The Cloud path reuses that evaluator, the registration checker, heading and fact block renderer, the version-one submission schema, exact block validation, protected PR persistence and Jarvis CLI. Historical exports and drafts retain their existing contract. The new input adds a preparation timestamp, source commit, canonical and policy hashes, and registration evidence. It is regenerated on demand from current main before writing begins.
+
+## Workflow and operating controls
+
+The [Cloud task prompt](../agents/chatgpt-editorial-cloud.md) requests an authenticated GitHub dispatch when fresh input is absent. Trusted Python runs live source checks, qualifies events and persists the date-bound snapshot through a validated data-only PR. Cloud reads that snapshot from main and writes both captions. An owner-authored same-repository draft PR carries only the JSON proposal. The processing dispatch reads the immutable blob as data, rebuilds the authority, verifies the snapshot and both caption variants, then persists a complete package through the existing protected route. Jarvis sees the exact author, source hashes and current preparation date. Mechanical validation covers factual blocks and constraints. Eddie reviews the interpretation and decides publication.
+
+Duplicate processing reuses an already-valid current package. Input expires after two hours or if canonical data or policy changes. Late execution is recorded. The existing deterministic recovery remains available and is labeled `deterministic_fallback`. The [runbook](../docs/chatgpt-editorial-operations.md) contains commands, activation, timing and fallback procedures.
+
+## Validation and activation
+
+At implementation, 78 local unit/regression tests, intake validation, isolated smoke and historical editorial draft validation passed. The Cloud-specific tests cover qualified input, expired and tampered content, unsafe PR paths, modified fact blocks, duplicate processing, late recovery and Jarvis readiness. Hosted and transport evidence is tracked in the implementation PR.
+
+The proposed initial task is Wednesday 06:30 America/Chicago, conditional on an owner-approved Cloud rehearsal and measured margin across both dispatch and persistence stages. Allow an earlier Wednesday launch if measured queue time requires it. The paused historical Work task has no attached environment. Use the published private Cloud environment and verify the exact task binding. The current task remains inactive pending owner approval and an observed protected production run and Jarvis delivery.
+
+## Integration evidence
+
+- The supervised execution verified the managed runtime's published source configuration and the repository mount. The existing Cloud credential dispatched hosted validation and created a draft submission PR without owner file transfer or a new credential. The trusted reader retrieved the exact immutable JSON and validated both captions against the frozen synthetic input. That test exposed an older Cloud CLI without `gh api --slurp`. The reader now uses a bounded single-page request and checks the head SHA again. The test PR was closed without merging. [Synthetic submission PR #23](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/pull/23)
+- Hosted feature validation passed. The downloaded package matched its SHA-256 digest. The Jarvis validator accepted the extracted full and compact captions, proof files, source checks and handoff for the synthetic Chicago date with one event, `chatgpt_primary`, `ready_with_warnings`, and `awaiting_final_human_review`. [Hosted validation and synthetic artifact](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/actions/runs/46358409675)
+- The current change is under review. The supervised run verified Cloud transport and the hosted fixture verified qualification through Jarvis validation. A live Wednesday run must still show the two protected production writes and the native Jarvis task's receipt before recurring activation. [Implementation PR #22](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/pull/22)
+
+## Editorial comparison
+
+For the two real events in the isolated RW49 recovery, the fallback opened with “Make time for your own development.” The supervised ChatGPT version opened with “When someone is struggling at work, where do you start?” and connected instructional design decisions with how managers offer support and set expectations. The closing asked which decision readers would like to discuss with a fellow practitioner. This gave the collection a question readers could apply to their own work. Both variants preserved both exact fact blocks and passed the shared caption checker. The ChatGPT full and compact variants were 1,175 and 1,043 characters. The fallback versions were 1,162 and 913. This is a single editorial comparison. No owner preference or reader engagement result was measured.
+
+## Owner decisions remaining
+
+Review PR #22 and authorize a live Wednesday acceptance run. Once protected persistence and Jarvis retrieval are observed, approve an initial start time and a single task activation in the verified Cloud environment. Set the production author variable during that cutover. Keep fallback manual after activation and reassess the start time from observed run durations.

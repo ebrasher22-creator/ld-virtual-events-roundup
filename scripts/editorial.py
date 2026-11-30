@@ -142,7 +142,7 @@ def readiness(included, exceptions, warnings_present):
     return 'ready_for_review'
 
 
-def generate_week(root=ROOT, day=None, generated_at=None):
+def generate_week(root=ROOT, day=None, generated_at=None, *, submission=None, editorial_input=None, submission_source=None):
     root = Path(root)
     day = day or datetime.now(CENTRAL).date()
     generated_at = generated_at or datetime.now(timezone.utc).isoformat(timespec='seconds')
@@ -152,7 +152,14 @@ def generate_week(root=ROOT, day=None, generated_at=None):
     rules = read(root / 'config/editorial-rules.yml')
     brand = read(root / 'config/branding.yml')
     included, excluded, outcomes = evaluate_week(root, label, reference, expiry_reference)
-    (strategy, full, _limit, described), compact = compose(root, brand, rules, label, included)
+    if submission is None:
+        author = 'deterministic_fallback'
+        (strategy, full, _limit, described), compact = compose(root, brand, rules, label, included)
+    else:
+        author = 'chatgpt_primary'
+        strategy, described = 'immutable_event_blocks', True
+        full, compact = submission['full_caption'], submission['compact_caption']
+
     hard = rules['linkedin_max_characters']
     budget = rules.get('linkedin_target_characters', hard)
     within_limit = len(full) <= hard and len(compact) <= hard
@@ -184,7 +191,7 @@ def generate_week(root=ROOT, day=None, generated_at=None):
                   missing_optional_pricing=[dict(event_id=e['event_id'], title=e['title'], original_price_type=e['price_type'])
                                             for e in included if pricing_label(e) == 'Pricing not listed'],
                   character_counts=dict(full=len(full), compact=len(compact), limit=hard, working_budget=budget), within_character_limit=within_limit,
-                  caption_strategy=strategy, descriptions_included=described,
+                  caption_strategy=strategy, descriptions_included=described, editorial_author=author,
                   below_target=below_target, above_target=len(included) > rules['target_max'], target_min=rules['target_min'], target_max=rules['target_max'],
                   advisories=warnings, editorial_exceptions=exceptions, readiness_status=status,
                   source_commit=source_commit(root), canonical_sha256=sha_file(root / 'data/canonical-events.json'),
@@ -192,6 +199,11 @@ def generate_week(root=ROOT, day=None, generated_at=None):
                   publication_approval_status='awaiting_final_human_review', workflow_run_url=run_url,
                   artifact_relative_path='weeks/' + label)
     folder.mkdir(parents=True, exist_ok=True)
+    if submission is not None:
+        report.update(editorial_input_sha256=editorial_input['editorial_input_sha256'],
+                      editorial_submission_sha256=fingerprint(submission), editorial_submission_source=submission_source)
+        write(folder / 'chatgpt-editorial-input.json', editorial_input)
+        write(folder / 'chatgpt-submission.json', submission)
     (folder / 'linkedin-post.md').write_text(full)
     (folder / 'linkedin-post-compact.md').write_text(compact)
     write(folder / 'editorial-report.json', report)
@@ -230,6 +242,7 @@ def write_handoff(root, folder, label, report):
                    report_url=base + (folder / 'editorial-report.json').relative_to(root).as_posix(),
                    workflow_run_url=report['workflow_run_url'], source_commit=report['source_commit'],
                    canonical_sha256=report['canonical_sha256'], registration_checks_sha256=report['registration_checks_sha256'],
+                   editorial_author=report['editorial_author'], editorial_input_sha256=report.get('editorial_input_sha256'),
                    publication_approval_status='awaiting_final_human_review',
                    notice='Mechanical validation is not publication approval. Eddie reviews and publishes manually.')
     write(root / 'weeks/current-handoff.json', handoff)
@@ -238,6 +251,7 @@ def write_handoff(root, folder, label, report):
     (root / 'weeks/current-handoff.md').write_text(f'''# Next Week in L&D — Wednesday handoff
 
 **Status:** {handoff['readiness_label']}
+**Author:** {handoff['editorial_author']}
 **Roundup:** {label}
 **Events included:** {handoff['event_count']}
 **Characters:** {report['character_counts']['full']} full / {report['character_counts']['compact']} compact (limit {report['character_counts']['limit']}, working budget {report['character_counts']['working_budget']})

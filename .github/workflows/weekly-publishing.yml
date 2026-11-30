@@ -4,6 +4,16 @@ on:
     - cron: '0 7 * * 3'
       timezone: America/Chicago
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Prepare trusted Cloud input, process a draft PR, or run deterministic recovery
+        type: choice
+        options: [fallback, input, process]
+        default: fallback
+      submission_pr:
+        description: Draft editorial PR number for process mode
+        type: number
+        required: false
 permissions:
   contents: write
   pull-requests: write
@@ -32,28 +42,59 @@ jobs:
         id: prepare
         env:
           EVENT_NAME: ${{ github.event_name }}
+          REQUEST_MODE: ${{ inputs.mode }}
+          SUBMISSION_PR: ${{ inputs.submission_pr }}
+          PRIMARY_ENABLED: ${{ vars.CHATGPT_EDITORIAL_PRIMARY }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         shell: bash
         run: |
-          mode=--scheduled
-          if [[ "$EVENT_NAME" == workflow_dispatch ]]; then mode=--recovery; fi
-          python scripts/prepare_wednesday.py "$mode" --diagnostics "$RUNNER_TEMP/editorial-outcome.json"
-      - name: Persist generated draft, checks and handoff
-        if: steps.prepare.outputs.outcome == 'generated'
+          diagnostics="$RUNNER_TEMP/editorial-outcome.json"
+          if [[ "$EVENT_NAME" == workflow_dispatch && "$REQUEST_MODE" == input ]]; then
+            python scripts/cloud_editorial.py input --diagnostics "$diagnostics"
+          elif [[ "$EVENT_NAME" == workflow_dispatch && "$REQUEST_MODE" == process ]]; then
+            python scripts/cloud_editorial.py process --diagnostics "$diagnostics" --repo "$REPO" --pr "$SUBMISSION_PR"
+          elif [[ "$EVENT_NAME" == schedule && "$PRIMARY_ENABLED" == true ]]; then
+            python scripts/cloud_editorial.py watch --diagnostics "$diagnostics"
+          else
+            mode=--scheduled
+            if [[ "$EVENT_NAME" == workflow_dispatch ]]; then mode=--recovery; fi
+            python scripts/prepare_wednesday.py "$mode" --diagnostics "$diagnostics"
+          fi
+      - name: Persist trusted output through protected validation
+        if: steps.prepare.outputs.outcome == 'generated' || steps.prepare.outputs.outcome == 'input_ready'
         id: persist
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          OUTCOME: ${{ steps.prepare.outputs.outcome }}
+          ROUNDUP: ${{ steps.prepare.outputs.roundup_identifier }}
         run: |
-          python scripts/jarvis_handoff.py
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add weeks data/canonical-events.json data/future-events.json data/registration-checks.json
+          if [[ "$OUTCOME" == input_ready ]]; then
+            python scripts/cloud_editorial.py verify
+            git add "weeks/$ROUNDUP/chatgpt-editorial-input-packet.json"
+          else
+            python scripts/jarvis_handoff.py
+            git add weeks data/canonical-events.json data/future-events.json data/registration-checks.json
+          fi
           python scripts/persist_outputs.py --kind editorial --repo "$REPO"
+      - name: Verify persisted writing input
+        if: steps.prepare.outputs.outcome == 'input_ready'
+        env:
+          ROUNDUP: ${{ steps.prepare.outputs.roundup_identifier }}
+          PERSISTED_SHA: ${{ steps.persist.outputs.sha }}
+        run: |
+          git fetch origin main
+          git merge-base --is-ancestor "$PERSISTED_SHA" origin/main
+          git diff --exit-code HEAD origin/main -- "weeks/$ROUNDUP/chatgpt-editorial-input-packet.json" data/canonical-events.json
       - name: Verify the persisted package
         id: verified
         if: steps.prepare.outputs.outcome == 'generated'
         env:
           ROUNDUP: ${{ steps.prepare.outputs.roundup_identifier }}
+          EDITORIAL_AUTHOR: ${{ steps.prepare.outputs.editorial_author }}
           PERSISTED_SHA: ${{ steps.persist.outputs.sha }}
         run: |
           git fetch origin main
@@ -65,6 +106,9 @@ jobs:
           cp --parents weeks/current-handoff.json weeks/current-handoff.md \
             "weeks/$ROUNDUP"/{linkedin-post.md,linkedin-post-compact.md,editorial-report.json} \
             data/{canonical-events.json,registration-checks.json} "$package"
+          if [[ "$EDITORIAL_AUTHOR" == chatgpt_primary ]]; then
+            cp --parents "weeks/$ROUNDUP"/{chatgpt-editorial-input.json,chatgpt-submission.json} "$package"
+          fi
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: steps.prepare.outputs.outcome == 'generated' && steps.verified.outcome == 'success'
         with:
