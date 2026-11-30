@@ -9,7 +9,7 @@
     "weekday": "Wednesday",
     "recurring_enabled": true,
     "planned_utc_crons": [],
-    "guard": "Wednesday 07:00\u201310:59 America/Chicago; one successful generation per local day",
+    "guard": "Wednesday from 07:00 America/Chicago; reuse a validated current package; 08:00 handoff deadline",
     "pilot_as_of": "2026-11-24",
     "jarvis_briefing_local_time": "08:00",
     "jarvis_delivery": "Native Cloud handoff task reads weeks/current-handoff.json; never publishes"

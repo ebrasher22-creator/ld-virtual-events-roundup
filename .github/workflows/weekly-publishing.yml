@@ -4,12 +4,6 @@ on:
     - cron: '0 7 * * 3'
       timezone: America/Chicago
   workflow_dispatch:
-    inputs:
-      as_of:
-        description: Optional discovery date for supervised rehearsal; blank uses current Chicago date
-        required: false
-        default: ''
-        type: string
 permissions:
   contents: write
   pull-requests: write
@@ -35,31 +29,57 @@ jobs:
           python -m unittest discover -s tests -v
           python scripts/validate.py
       - name: Recheck primary pages and prepare final-review draft
+        id: prepare
         env:
-          AS_OF: ${{ inputs.as_of }}
           EVENT_NAME: ${{ github.event_name }}
         shell: bash
         run: |
-          args=()
-          if [[ -n "$AS_OF" ]]; then args+=(--as-of "$AS_OF"); fi
-          if [[ "$EVENT_NAME" == schedule ]]; then args+=(--scheduled); fi
-          python scripts/prepare_wednesday.py "${args[@]}"
+          mode=--scheduled
+          if [[ "$EVENT_NAME" == workflow_dispatch ]]; then mode=--recovery; fi
+          python scripts/prepare_wednesday.py "$mode" --diagnostics "$RUNNER_TEMP/editorial-outcome.json"
       - name: Persist generated draft, checks and handoff
+        if: steps.prepare.outputs.outcome == 'generated'
+        id: persist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
+          python scripts/jarvis_handoff.py
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add weeks data/canonical-events.json data/future-events.json data/registration-checks.json
           python scripts/persist_outputs.py --kind editorial --repo "$REPO"
+      - name: Verify the persisted package
+        id: verified
+        if: steps.prepare.outputs.outcome == 'generated'
         env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
+          ROUNDUP: ${{ steps.prepare.outputs.roundup_identifier }}
+          PERSISTED_SHA: ${{ steps.persist.outputs.sha }}
+        run: |
+          git fetch origin main
+          git merge-base --is-ancestor "$PERSISTED_SHA" origin/main
+          git diff --exit-code HEAD origin/main -- weeks data/canonical-events.json data/registration-checks.json
+          python scripts/jarvis_handoff.py
+          package="$RUNNER_TEMP/editorial-review-package"
+          mkdir -p "$package"
+          cp --parents weeks/current-handoff.json weeks/current-handoff.md \
+            "weeks/$ROUNDUP"/{linkedin-post.md,linkedin-post-compact.md,editorial-report.json} \
+            data/{canonical-events.json,registration-checks.json} "$package"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: steps.prepare.outputs.outcome == 'generated' && steps.verified.outcome == 'success'
+        with:
+          name: wednesday-linkedin-review
+          path: ${{ runner.temp }}/editorial-review-package/
+          if-no-files-found: error
+      - name: Record final outcome
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          python scripts/editorial_run_summary.py "$RUNNER_TEMP/editorial-outcome.json"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
-          name: wednesday-linkedin-review
-          path: |
-            weeks/
-            data/registration-checks.json
+          name: wednesday-editorial-diagnostics
+          path: ${{ runner.temp }}/editorial-outcome.json
           if-no-files-found: error
-      - name: Final review reminder
-        run: echo 'Draft and qualification report are on main at weeks/current-handoff.json. Eddie alone decides publication.' >> "$GITHUB_STEP_SUMMARY"

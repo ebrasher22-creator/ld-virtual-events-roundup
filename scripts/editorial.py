@@ -229,6 +229,7 @@ def write_handoff(root, folder, label, report):
                    compact_post_url=base + (folder / 'linkedin-post-compact.md').relative_to(root).as_posix(),
                    report_url=base + (folder / 'editorial-report.json').relative_to(root).as_posix(),
                    workflow_run_url=report['workflow_run_url'], source_commit=report['source_commit'],
+                   canonical_sha256=report['canonical_sha256'], registration_checks_sha256=report['registration_checks_sha256'],
                    publication_approval_status='awaiting_final_human_review',
                    notice='Mechanical validation is not publication approval. Eddie reviews and publishes manually.')
     write(root / 'weeks/current-handoff.json', handoff)

@@ -17,6 +17,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
+        env:
+          WEDNESDAY_TEST_EVIDENCE: ${{ runner.temp }}/synthetic-wednesday-package
       - run: python scripts/validate.py
       - run: python scripts/smoke.py
       - run: python scripts/validate_editorial_drafts.py
@@ -31,3 +33,8 @@ jobs:
           name: work-editorial-validation
           path: reports/work-editorial/
           if-no-files-found: ignore
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: synthetic-wednesday-regression-package
+          path: ${{ runner.temp }}/synthetic-wednesday-package/
+          if-no-files-found: error
