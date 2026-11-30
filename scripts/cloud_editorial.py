@@ -68,8 +68,12 @@ def read_submission(source, repo, number):
         raise ValueError('Unauthorized editorial PR, branch, owner, or repository')
     run_id = int(match[1])
     path = f'editorial-submissions/{run_id}/work-submission.json'
-    if source.files(pr) != [{'filename': path, 'status': 'added'}]:
+    files = source._gh('api', f'repos/{repo}/pulls/{number}/files?per_page=2')
+    if pr['changed_files'] != 1 or [(file['filename'], file['status']) for file in files] != [(path, 'added')]:
         raise ValueError('Editorial PR must add only its one submission JSON')
+    observed = source._gh('api', f'repos/{repo}/pulls/{number}')
+    if observed['head']['sha'] != head['sha'] or observed['changed_files'] != 1:
+        raise ValueError('Editorial PR changed during validation; retry with its current head')
     # Read the immutable GitHub contents blob; never fetch, check out or execute PR code.
     draft = source._gh('api', '-H', 'Accept: application/vnd.github.object+json',
                        f'repos/{repo}/contents/{path}?ref={head["sha"]}')

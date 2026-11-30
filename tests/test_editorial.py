@@ -382,17 +382,16 @@ class EditorialTests(unittest.TestCase):
         self.assertTrue(check_submission(payload, dict(draft, full_caption=draft['full_caption'].replace('CST', 'EST')), payload))
         self.assertTrue(check_submission(payload, dict(draft, compact_caption=draft['compact_caption'].replace('https://', 'http://')), payload))
         repo = 'owner/repo'
-        pr = dict(state='open', draft=True, base={'ref': 'main'}, user={'login': 'owner'},
+        pr = dict(state='open', draft=True, changed_files=1, base={'ref': 'main'}, user={'login': 'owner'},
                   head={'ref': 'editorial/chatgpt-123-primary', 'sha': 'a'*40, 'repo': {'full_name': repo}})
         import base64
         encoded = base64.b64encode(json.dumps(draft).encode()).decode()
         source = unittest.mock.Mock()
-        source._gh.side_effect = [pr, dict(type='file', encoding='base64', size=len(encoded), content=encoded)]
-        source.files.return_value = [{'filename': 'editorial-submissions/123/work-submission.json', 'status': 'added'}]
+        files = [{'filename': 'editorial-submissions/123/work-submission.json', 'status': 'added'}]
+        source._gh.side_effect = [pr, files, pr, dict(type='file', encoding='base64', size=len(encoded), content=encoded)]
         parsed, provenance = read_submission(source, repo, 2)
         self.assertEqual(parsed, draft)
-        source._gh.side_effect = [pr]
-        source.files.return_value.append({'filename': '.github/workflows/validate.yml', 'status': 'modified'})
+        source._gh.side_effect = [pr, files + [{'filename': '.github/workflows/validate.yml', 'status': 'modified'}]]
         with self.assertRaisesRegex(ValueError, 'only its one'):
             read_submission(source, repo, 2)
         result = apply_submission(self.root, finished, packet, parsed, provenance)
