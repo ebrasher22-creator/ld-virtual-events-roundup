@@ -31,3 +31,13 @@ For the two real events in the isolated RW49 recovery, the fallback opened with 
 ## Owner decisions remaining
 
 Review PR #22 and authorize a live Wednesday acceptance run. Once protected persistence and Jarvis retrieval are observed, approve an initial start time and a single task activation in the verified Cloud environment. Set the production author variable during that cutover. Keep fallback manual after activation and reassess the start time from observed run durations.
+
+## Integration and scheduled acceptance
+
+Eddie approved a Wednesday 06:30 America/Chicago start and a supervised production acceptance run. PR #22 merged through the protected PR process at `d3350e084522cdd5f53e013518a46ab3f8a5388b` after all required checks passed. The full 78-test suite, intake validation, isolated smoke and historical draft validation were also rerun before merge. [Merged implementation](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/pull/22) · [Required CI](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/actions/runs/46358613951)
+
+The one-time real-data acceptance task `Automation_ce72e1b576a48191b79f73acebb27f3a` is scheduled for Wednesday, December 2, 2026 at 06:30 America/Chicago. Task lookup verified the inherited `ld-virtual-events-roundup` Cloud environment, configuration `1a6d1dcb-8ba0-475a-96d0-44c5648cd7ba~asenvcfg_5584173eb86c8191a9113f9f95c7f9b7`, and the next occurrence. The earlier Work task `Automation_0ddd05e9d46081919611d47eca329199` remains paused without a Cloud environment binding. Jarvis remains enabled at 08:00 Central.
+
+Live Cloud submission, both protected persistence stages, stage timings and native Jarvis receipt are pending the Wednesday run. The 90-minute nominal window is measured against the 08:00 briefing. The existing 07:00 deterministic schedule remains in service during acceptance, so a rehearsal that loses the race to an already-valid fallback cannot pass. Manual fallback remains labeled `deterministic_fallback`.
+
+The current integration received HTTP 403 when listing repository Actions variables. No cutover variable change was attempted before acceptance. A supported credential or authorized repository settings surface may be required after acceptance. Weekly execution may only be enabled after the real run and native Jarvis receipt pass and `CHATGPT_EDITORIAL_PRIMARY=true` can be set and verified.
