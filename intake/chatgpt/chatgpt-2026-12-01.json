@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Human Skills at Work: Employee Learning Week Virtual Series",
+    "organizer": "Ann Arbor ATD",
+    "event_url": "https://www.a2atd.org/event-6853470",
+    "registration_url": "https://www.a2atd.org/event-6853470/Registration",
+    "start_datetime": "2026-12-08T12:00:00-05:00",
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "English",
+    "price_type": "paid",
+    "cost": 20,
+    "summary": "Three separate one-hour sessions explore connection, managing pressure, and psychological safety at work. The listed start is the first session. Sessions also run December 9 and 10 at noon Eastern.",
+    "audience": [
+      "Talent development professionals",
+      "People leaders"
+    ],
+    "topics": [
+      "Workplace learning",
+      "Psychological safety",
+      "Communication"
+    ],
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "source_urls": [
+      "https://www.a2atd.org/event-6853470",
+      "https://www.a2atd.org/event-6853470/Registration"
+    ],
+    "discovered_at": "2026-12-01T12:56:10Z",
+    "evidence": [
+      {
+        "claim": "start_datetime",
+        "excerpt": "Tuesday, December 08, 2026, 12:00 PM",
+        "source_url": "https://www.a2atd.org/event-6853470"
+      },
+      {
+        "claim": "timezone",
+        "excerpt": "12:00-1:00 PM ET each day",
+        "source_url": "https://www.a2atd.org/event-6853470"
+      },
+      {
+        "claim": "event_format",
+        "excerpt": "3 part Zoom Meeting",
+        "source_url": "https://www.a2atd.org/event-6853470"
+      },
+      {
+        "claim": "price",
+        "excerpt": "Non-Members and Guests – $20.00",
+        "source_url": "https://www.a2atd.org/event-6853470"
+      }
+    ]
+  },
+  {
+    "title": "Employee Learning Week - Linked in Live Session",
+    "organizer": "ATD Detroit",
+    "event_url": "https://detroitatd.org/event-6838300",
+    "registration_url": "https://detroitatd.org/event-6838300/Registration",
+    "start_datetime": "2026-12-09T19:00:00-05:00",
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "English",
+    "price_type": "free",
+    "cost": 0,
+    "summary": "A panel reviews developments in behavioral health, workplace learning, and leadership in 2026 and discusses what practitioners can expect in 2027.",
+    "audience": [
+      "Learning and development professionals",
+      "Organizational leaders"
+    ],
+    "topics": [
+      "Learning and development",
+      "Leadership development",
+      "Behavioral health"
+    ],
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "source_urls": [
+      "https://detroitatd.org/event-6838300",
+      "https://detroitatd.org/event-6838300/Registration"
+    ],
+    "discovered_at": "2026-12-01T12:56:10Z",
+    "evidence": [
+      {
+        "claim": "date",
+        "excerpt": "Date: Wednesday, December 9, 2026",
+        "source_url": "https://detroitatd.org/event-6838300"
+      },
+      {
+        "claim": "start_datetime",
+        "excerpt": "Time: 7:00 PM Eastern",
+        "source_url": "https://detroitatd.org/event-6838300"
+      },
+      {
+        "claim": "event_format",
+        "excerpt": "Location: Virtual – LinkedIn Live",
+        "source_url": "https://detroitatd.org/event-6838300"
+      },
+      {
+        "claim": "price",
+        "excerpt": "Cost: Free",
+        "source_url": "https://detroitatd.org/event-6838300"
+      }
+    ]
+  }
+]
