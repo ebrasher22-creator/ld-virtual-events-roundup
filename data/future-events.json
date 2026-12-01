@@ -1,115 +1,240 @@
 [
   {
     "audience": [
-      "Learning and development professionals",
-      "Talent development leaders"
+      "L&D leaders",
+      "Leadership development practitioners",
+      "HR and talent leaders"
     ],
     "conflict_flags": [],
     "cost": null,
-    "discovered_at": "2026-11-24T13:00:41Z",
+    "discovered_at": "2026-11-30T20:02:19Z",
     "discovered_by": [
-      "chatgpt"
+      "antigravity"
     ],
     "editorial_score": 0,
     "editorial_status": "pending",
-    "end_datetime": "2026-12-09T13:00:00-05:00",
+    "end_datetime": "2026-12-16T14:30:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_439acdda2cad11eb",
-    "event_url": "https://tdmaryland.org/event-6907191",
+    "event_id": "evt_3e0f6ec13b7c7b69",
+    "event_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
     "evidence": [
       {
-        "claim": "date",
-        "excerpt": "Wednesday, December 09, 2026",
-        "source_url": "https://tdmaryland.org/event-6907191"
+        "claim": "datetime",
+        "excerpt": "December 16, 2026 · 2:00 pm EST · 30 Minutes",
+        "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
       },
       {
-        "claim": "start_datetime",
-        "excerpt": "2026-12-09T17:00:00Z",
-        "source_url": "https://tdmaryland.org/event-6907191"
+        "claim": "virtual_availability",
+        "excerpt": "In this 30-minute webinar, we'll draw on case studies from award-winning organizations to show you how to redefine buy-in",
+        "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
       },
       {
-        "claim": "event_format",
-        "excerpt": "Virtual",
-        "source_url": "https://tdmaryland.org/event-6907191"
+        "claim": "registration_url",
+        "excerpt": "Register: First Name*, Last Name*, Your Email*, Organization*, Country*",
+        "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
       }
     ],
     "language": "English",
     "last_verified_at": null,
-    "organizer": "ATD Maryland",
+    "organizer": "DDI",
+    "organizer_url": "https://www.ddi.com",
     "price_type": "unknown",
     "registration_aliases": [
-      "https://tdmaryland.org/event-6907191/Registration"
+      "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
     ],
-    "registration_url": "https://tdmaryland.org/event-6907191/Registration",
-    "roundup_week": "2026/RW50_2026-12-06_to_2026-12-12",
+    "registration_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
+    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
     "source_urls": [
-      "https://tdmaryland.org/event-6907191",
-      "https://tdmaryland.org/event-6907191/Registration"
+      "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
+      "https://www.ddi.com/webinars"
     ],
-    "start_datetime": "2026-12-09T12:00:00-05:00",
+    "start_datetime": "2026-12-16T14:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/chatgpt/chatgpt-2026-11-24.json",
+        "file": "intake/antigravity/antigravity-2026-11-30.json",
         "raw": {
           "audience": [
-            "Learning and development professionals",
-            "Talent development leaders"
+            "L&D leaders",
+            "Leadership development practitioners",
+            "HR and talent leaders"
           ],
           "cost": null,
-          "discovered_at": "2026-11-24T13:00:41Z",
+          "discovered_at": "2026-11-30T20:02:19Z",
           "discovered_by": [
-            "chatgpt"
+            "antigravity"
           ],
-          "end_datetime": "2026-12-09T13:00:00-05:00",
+          "end_datetime": "2026-12-16T14:30:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://tdmaryland.org/event-6907191",
+          "event_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
           "evidence": [
             {
-              "claim": "date",
-              "excerpt": "Wednesday, December 09, 2026",
-              "source_url": "https://tdmaryland.org/event-6907191"
+              "claim": "datetime",
+              "excerpt": "December 16, 2026 · 2:00 pm EST · 30 Minutes",
+              "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
             },
             {
-              "claim": "start_datetime",
-              "excerpt": "2026-12-09T17:00:00Z",
-              "source_url": "https://tdmaryland.org/event-6907191"
+              "claim": "virtual_availability",
+              "excerpt": "In this 30-minute webinar, we'll draw on case studies from award-winning organizations to show you how to redefine buy-in",
+              "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
             },
             {
-              "claim": "event_format",
-              "excerpt": "Virtual",
-              "source_url": "https://tdmaryland.org/event-6907191"
+              "claim": "registration_url",
+              "excerpt": "Register: First Name*, Last Name*, Your Email*, Organization*, Country*",
+              "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
             }
           ],
           "language": "English",
-          "organizer": "ATD Maryland",
+          "organizer": "DDI",
+          "organizer_url": "https://www.ddi.com",
           "price_type": "unknown",
-          "registration_url": "https://tdmaryland.org/event-6907191/Registration",
+          "registration_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
           "source_urls": [
-            "https://tdmaryland.org/event-6907191",
-            "https://tdmaryland.org/event-6907191/Registration"
+            "https://www.ddi.com/webinars",
+            "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
           ],
-          "start_datetime": "2026-12-09T12:00:00-05:00",
-          "summary": "Leidos learning leader Gretchen Ringer describes how the organization is building a skills taxonomy, expanding technical upskilling, and using skills information to support internal mobility.",
+          "start_datetime": "2026-12-16T14:00:00-05:00",
+          "summary": "Live 30-minute DDI webinar with Joe Sillner and Kevin Tamanini, Ph.D., sharing award-winning case studies on building executive business cases, engaging managers to reinforce leader growth, and delivering leadership development in the flow of work amid AI disruption.",
           "timezone": "America/New_York",
-          "title": "Employee Learning Week (ELW) - From Learning to Skills: Leidos' Journey Toward a Skills-Based Organization",
+          "title": "Beyond Buy-In: Win Execs Over with Leadership Development Managers Swear By",
           "topics": [
-            "Skills-based organizations",
-            "Upskilling",
-            "Career mobility"
+            "Leadership development",
+            "Executive stakeholder buy-in",
+            "Manager enablement",
+            "Learning in the flow of work"
           ]
         },
-        "sha256": "70a49d0a3099c4c2ada306b95bd05435158d3fe22ca94aba7a9d5ccbe74fa11d"
+        "sha256": "5f6f5ae267cbadb7564ca7d5bbddd7b73f7e48709812ec5f34226fc5422bb09d"
       }
     ],
-    "summary": "Leidos learning leader Gretchen Ringer describes how the organization is building a skills taxonomy, expanding technical upskilling, and using skills information to support internal mobility.",
+    "summary": "Live 30-minute DDI webinar with Joe Sillner and Kevin Tamanini, Ph.D., sharing award-winning case studies on building executive business cases, engaging managers to reinforce leader growth, and delivering leadership development in the flow of work amid AI disruption.",
     "timezone": "America/New_York",
-    "title": "Employee Learning Week (ELW) - From Learning to Skills: Leidos' Journey Toward a Skills-Based Organization",
+    "title": "Beyond Buy-In: Win Execs Over with Leadership Development Managers Swear By",
     "topics": [
-      "Skills-based organizations",
-      "Upskilling",
-      "Career mobility"
+      "Leadership development",
+      "Executive stakeholder buy-in",
+      "Manager enablement",
+      "Learning in the flow of work"
     ],
-    "updated_at": "2026-11-24T13:00:41Z",
+    "updated_at": "2026-11-30T20:02:19Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "L&D practitioners",
+      "Training managers",
+      "Frontline workforce enablement leaders"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-11-30T20:15:00Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2026-12-15T18:00:00+11:00",
+    "event_format": "virtual",
+    "event_id": "evt_7e995682b00e0a2b",
+    "event_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock",
+    "evidence": [
+      {
+        "claim": "datetime",
+        "excerpt": "Free webinar. December 15, Tuesday, 5:00 PM AEDT. 1 hour",
+        "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+      },
+      {
+        "claim": "price",
+        "excerpt": "Free webinar",
+        "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+      },
+      {
+        "claim": "relevance",
+        "excerpt": "Join a panel of L&D practitioners from different industries to hear how they fit training into busy shifts... and how an LMS saves time with automated assignments, reminders and reports.",
+        "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "iSpring Solutions",
+    "organizer_url": "https://www.ispringsolutions.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+    ],
+    "registration_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock",
+    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "source_urls": [
+      "https://www.ispringsolutions.com/webinars",
+      "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+    ],
+    "start_datetime": "2026-12-15T17:00:00+11:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-11-30.json",
+        "raw": {
+          "audience": [
+            "L&D practitioners",
+            "Training managers",
+            "Frontline workforce enablement leaders"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-11-30T20:15:00Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2026-12-15T18:00:00+11:00",
+          "event_format": "virtual",
+          "event_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock",
+          "evidence": [
+            {
+              "claim": "datetime",
+              "excerpt": "Free webinar. December 15, Tuesday, 5:00 PM AEDT. 1 hour",
+              "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+            },
+            {
+              "claim": "price",
+              "excerpt": "Free webinar",
+              "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+            },
+            {
+              "claim": "relevance",
+              "excerpt": "Join a panel of L&D practitioners from different industries to hear how they fit training into busy shifts... and how an LMS saves time with automated assignments, reminders and reports.",
+              "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+            }
+          ],
+          "language": "English",
+          "organizer": "iSpring Solutions",
+          "organizer_url": "https://www.ispringsolutions.com",
+          "price_type": "free",
+          "registration_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock",
+          "source_urls": [
+            "https://www.ispringsolutions.com/webinars",
+            "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+          ],
+          "start_datetime": "2026-12-15T17:00:00+11:00",
+          "summary": "Free one-hour iSpring practitioner panel hosted by Laura Ray examining how L&D teams deliver timely training to shift-based and frontline workforces using automated LMS assignments, reminders, and on-the-job reporting.",
+          "timezone": "Australia/Sydney",
+          "title": "Training on the Clock: How L&D Teams Keep Shift Workers Up to Speed",
+          "topics": [
+            "Frontline training",
+            "LMS automation",
+            "Workforce enablement",
+            "Operational learning"
+          ]
+        },
+        "sha256": "bb661405f5df72363b8d14aab46e767193bcedd044d10129c0d090eeef6da925"
+      }
+    ],
+    "summary": "Free one-hour iSpring practitioner panel hosted by Laura Ray examining how L&D teams deliver timely training to shift-based and frontline workforces using automated LMS assignments, reminders, and on-the-job reporting.",
+    "timezone": "Australia/Sydney",
+    "title": "Training on the Clock: How L&D Teams Keep Shift Workers Up to Speed",
+    "topics": [
+      "Frontline training",
+      "LMS automation",
+      "Workforce enablement",
+      "Operational learning"
+    ],
+    "updated_at": "2026-11-30T20:15:00Z",
     "verification_status": "pending"
   },
   {
@@ -233,104 +358,120 @@
   },
   {
     "audience": [
-      "Trainers",
-      "Facilitators",
-      "Learning and development professionals"
+      "LMS administrators",
+      "Learning technology managers",
+      "L&D operations professionals"
     ],
     "conflict_flags": [],
-    "discovered_at": "2026-11-18T12:50:33-06:00",
+    "cost": null,
+    "discovered_at": "2026-11-30T20:00:40Z",
     "discovered_by": [
-      "chatgpt"
+      "antigravity"
     ],
     "editorial_score": 0,
-    "editorial_status": "selected",
+    "editorial_status": "pending",
+    "end_datetime": "2026-12-17T14:00:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_a63bc389a99b233d",
-    "event_url": "https://www.leadstrat.com/services/facilitation-webinars/",
+    "event_id": "evt_c2f073df90e6847e",
+    "event_url": "https://eskillz.com/events/twelve-docebo-releases-2026/",
     "evidence": [
       {
-        "claim": "Official event listing and registration details",
-        "excerpt": "Official Leadership Strategies webinar page: December 10, 2026 at 1:00 PM ET; live online; free; registration link.",
-        "source_url": "https://www.leadstrat.com/services/facilitation-webinars/"
+        "claim": "datetime",
+        "excerpt": "Date: Dec 17 2026. Time: Eastern 1:00 pm - 2:00 pm",
+        "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
+      },
+      {
+        "claim": "virtual_availability",
+        "excerpt": "The Twelve Releases of Docebo 2026 | eSkillz Webinar ... Category: Best Practices Webinar, Docebo Event",
+        "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
+      },
+      {
+        "claim": "relevance",
+        "excerpt": "We’ll revisit what changed, why each update made our list, and how you can put these releases to work in your own LMS... ideas to bring into your 2027 LMS planning.",
+        "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
       }
     ],
     "language": "English",
     "last_verified_at": null,
-    "organizer": "Leadership Strategies",
-    "price_type": "free",
+    "organizer": "eSkillz",
+    "organizer_url": "https://eskillz.com",
+    "price_type": "unknown",
     "registration_aliases": [
-      "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
-      "https://www.leadstrat.com/services/facilitation-webinars"
+      "https://eskillz.com/events/twelve-docebo-releases-2026"
     ],
-    "registration_url": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
-    "resolution_notes": [
-      {
-        "after": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
-        "authority": "User-supplied session URL and subsequent authorization to advance all seven records",
-        "before": "https://www.leadstrat.com/services/facilitation-webinars/",
-        "field": "registration_url",
-        "note": "Canonical correction preserves original event_id, intake and submissions; organizer-linked destination was documented in prior source review.",
-        "source": "reports/pilots/chatgpt-2026-11-18/verification/proposed-changes.json"
-      }
-    ],
-    "roundup_week": "2026/RW50_2026-12-06_to_2026-12-12",
+    "registration_url": "https://eskillz.com/events/twelve-docebo-releases-2026",
+    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
     "source_urls": [
-      "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
-      "https://www.leadstrat.com/services/facilitation-webinars/"
+      "https://eskillz.com/events/twelve-docebo-releases-2026/"
     ],
-    "start_datetime": "2026-12-10T13:00:00-05:00",
+    "start_datetime": "2026-12-17T13:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/chatgpt/chatgpt-2026-11-18-pilot.json",
+        "file": "intake/antigravity/antigravity-2026-11-30.json",
         "raw": {
           "audience": [
-            "Trainers",
-            "Facilitators",
-            "Learning and development professionals"
+            "LMS administrators",
+            "Learning technology managers",
+            "L&D operations professionals"
           ],
-          "discovered_at": "2026-11-18T12:50:33-06:00",
+          "cost": null,
+          "discovered_at": "2026-11-30T20:00:40Z",
           "discovered_by": [
-            "chatgpt"
+            "antigravity"
           ],
+          "end_datetime": "2026-12-17T14:00:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "event_url": "https://eskillz.com/events/twelve-docebo-releases-2026/",
           "evidence": [
             {
-              "claim": "Official event listing and registration details",
-              "excerpt": "Official Leadership Strategies webinar page: December 10, 2026 at 1:00 PM ET; live online; free; registration link.",
-              "source_url": "https://www.leadstrat.com/services/facilitation-webinars/"
+              "claim": "datetime",
+              "excerpt": "Date: Dec 17 2026. Time: Eastern 1:00 pm - 2:00 pm",
+              "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
+            },
+            {
+              "claim": "virtual_availability",
+              "excerpt": "The Twelve Releases of Docebo 2026 | eSkillz Webinar ... Category: Best Practices Webinar, Docebo Event",
+              "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
+            },
+            {
+              "claim": "relevance",
+              "excerpt": "We’ll revisit what changed, why each update made our list, and how you can put these releases to work in your own LMS... ideas to bring into your 2027 LMS planning.",
+              "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
             }
           ],
           "language": "English",
-          "organizer": "Leadership Strategies",
-          "price_type": "free",
-          "registration_url": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "organizer": "eSkillz",
+          "organizer_url": "https://eskillz.com",
+          "price_type": "unknown",
+          "registration_url": "https://eskillz.com/events/twelve-docebo-releases-2026/",
           "source_urls": [
-            "https://www.leadstrat.com/services/facilitation-webinars/"
+            "https://eskillz.com/events/twelve-docebo-releases-2026/"
           ],
-          "start_datetime": "2026-12-10T13:00:00-05:00",
-          "summary": "Live introduction to group facilitation, meeting preparation and participant engagement techniques.",
+          "start_datetime": "2026-12-17T13:00:00-05:00",
+          "summary": "Live eSkillz Best Practices webinar led by Senior Consultant Julie Koroly-Steinbrecher reviewing 12 standout 2026 Docebo LMS platform releases, practical admin and learner-experience use cases, and recommendations for 2027 LMS planning.",
           "timezone": "America/New_York",
-          "title": "Intro to Facilitating Groups: The Basics",
+          "title": "The Twelve Releases of Docebo: Putting a Bow on Our 2026 Favorites",
           "topics": [
-            "Facilitation",
-            "Training delivery",
-            "Meeting design"
+            "Learning management systems",
+            "Docebo",
+            "Learning technology",
+            "LMS administration"
           ]
         },
-        "sha256": "36e5dbc7709194a6c12d5d88d0dec87656a9d241777fd6552d46e19d6b3fe871"
+        "sha256": "891ababcf0d03ff041de51c3ea734598ee577c47f89488754309bf702512273e"
       }
     ],
-    "summary": "Live introduction to group facilitation, meeting preparation and participant engagement techniques.",
+    "summary": "Live eSkillz Best Practices webinar led by Senior Consultant Julie Koroly-Steinbrecher reviewing 12 standout 2026 Docebo LMS platform releases, practical admin and learner-experience use cases, and recommendations for 2027 LMS planning.",
     "timezone": "America/New_York",
-    "title": "Intro to Facilitating Groups: The Basics",
+    "title": "The Twelve Releases of Docebo: Putting a Bow on Our 2026 Favorites",
     "topics": [
-      "Facilitation",
-      "Training delivery",
-      "Meeting design"
+      "Learning management systems",
+      "Docebo",
+      "Learning technology",
+      "LMS administration"
     ],
-    "updated_at": "2026-11-18T19:39:10+00:00",
-    "verification_status": "verified"
+    "updated_at": "2026-11-30T20:00:40Z",
+    "verification_status": "pending"
   },
   {
     "audience": [
@@ -578,430 +719,131 @@
   },
   {
     "audience": [
-      "Learning leaders",
-      "Learning strategy professionals"
+      "Instructional designers",
+      "eLearning developers",
+      "Compliance training managers"
     ],
     "conflict_flags": [],
     "cost": 0,
-    "discovered_at": "2026-11-24T13:00:41Z",
+    "discovered_at": "2026-11-30T20:00:38Z",
     "discovered_by": [
-      "chatgpt"
+      "antigravity"
     ],
     "editorial_score": 0,
     "editorial_status": "pending",
-    "end_datetime": "2026-12-08T14:00:00-05:00",
+    "end_datetime": "2026-12-16T11:00:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_e0b524ff4f54cdb8",
-    "event_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+    "event_id": "evt_eaa6ec0c6078e937",
+    "event_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
     "evidence": [
       {
-        "claim": "start_datetime",
-        "excerpt": "December 8 @ 1:00 pm – 2:00 pm EST",
-        "source_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+        "claim": "datetime",
+        "excerpt": "Free webinar. December 16, Wednesday, 10:00 AM EST. 1 hour",
+        "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
       },
       {
-        "claim": "event_format",
-        "excerpt": "Virtual Event",
-        "source_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+        "claim": "date_year_confirmation",
+        "excerpt": "startDate: 2026-12-16 ... dates=20261216T150000Z/20261216T160000Z",
+        "source_url": "https://elearningindustry.com/elearning-events/from-static-pdfs-to-scrollable-courses-a-mandatory-training-workflow-nov-27-2026"
       },
       {
         "claim": "price",
-        "excerpt": "Free",
-        "source_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+        "excerpt": "Free webinar ... Register for webinar",
+        "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
       },
       {
-        "claim": "registration_url",
-        "excerpt": "RSVP Here",
-        "source_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+        "claim": "virtual_availability",
+        "excerpt": "Join us for a live workshop to see how our L&D team at iSpring develops mandatory training more efficiently. We’ll use iSpring Cloud AI to turn a corporate AI policy into a course... Zoom's Event Participant Terms of Use",
+        "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
       }
     ],
     "language": "English",
     "last_verified_at": null,
-    "organizer": "Learning Guild",
+    "organizer": "iSpring Solutions",
+    "organizer_url": "https://www.ispringsolutions.com",
     "price_type": "free",
     "registration_aliases": [
-      "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+      "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
     ],
-    "registration_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
-    "roundup_week": "2026/RW50_2026-12-06_to_2026-12-12",
+    "registration_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
+    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
     "source_urls": [
-      "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+      "https://elearningindustry.com/elearning-events/from-static-pdfs-to-scrollable-courses-a-mandatory-training-workflow-nov-27-2026",
+      "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
     ],
-    "start_datetime": "2026-12-08T13:00:00-05:00",
+    "start_datetime": "2026-12-16T10:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/chatgpt/chatgpt-2026-11-24.json",
+        "file": "intake/antigravity/antigravity-2026-11-30.json",
         "raw": {
           "audience": [
-            "Learning leaders",
-            "Learning strategy professionals"
-          ],
-          "cost": 0,
-          "discovered_at": "2026-11-24T13:00:41Z",
-          "discovered_by": [
-            "chatgpt"
-          ],
-          "end_datetime": "2026-12-08T14:00:00-05:00",
-          "event_format": "virtual",
-          "event_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
-          "evidence": [
-            {
-              "claim": "start_datetime",
-              "excerpt": "December 8 @ 1:00 pm – 2:00 pm EST",
-              "source_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
-            },
-            {
-              "claim": "event_format",
-              "excerpt": "Virtual Event",
-              "source_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
-            },
-            {
-              "claim": "price",
-              "excerpt": "Free",
-              "source_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
-            },
-            {
-              "claim": "registration_url",
-              "excerpt": "RSVP Here",
-              "source_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
-            }
-          ],
-          "language": "English",
-          "organizer": "Learning Guild",
-          "price_type": "free",
-          "registration_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
-          "source_urls": [
-            "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
-          ],
-          "start_datetime": "2026-12-08T13:00:00-05:00",
-          "summary": "A panel with Thinkific and Articulate discusses how learning teams can connect content and AI investment decisions to business outcomes and measure the return.",
-          "timezone": "America/New_York",
-          "title": "The Learning Business Playbook: Content, AI, and Revenue in One Strategy",
-          "topics": [
-            "Learning strategy",
-            "AI in learning",
-            "Learning ROI"
-          ]
-        },
-        "sha256": "7e1724527232c40eabae014f485bdd836fb81525bda74c6cc2fac8a5edbc0bdf"
-      }
-    ],
-    "summary": "A panel with Thinkific and Articulate discusses how learning teams can connect content and AI investment decisions to business outcomes and measure the return.",
-    "timezone": "America/New_York",
-    "title": "The Learning Business Playbook: Content, AI, and Revenue in One Strategy",
-    "topics": [
-      "Learning strategy",
-      "AI in learning",
-      "Learning ROI"
-    ],
-    "updated_at": "2026-11-24T13:00:41Z",
-    "verification_status": "pending"
-  },
-  {
-    "audience": [
-      "L&D leaders",
-      "Leadership development practitioners",
-      "Talent management professionals",
-      "HR leaders"
-    ],
-    "conflict_flags": [],
-    "cost": 0,
-    "discovered_at": "2026-11-18T14:20:03-06:00",
-    "discovered_by": [
-      "gemini"
-    ],
-    "editorial_score": 0,
-    "editorial_status": "pending",
-    "end_datetime": null,
-    "event_format": "virtual",
-    "event_id": "evt_ecb7edf25c5506f2",
-    "event_url": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/",
-    "evidence": [
-      {
-        "claim": "datetime",
-        "excerpt": "[Research Spotlight] Better Leaders by Design: Updating L&D’s Approach to Leadership Development. Sponsored by Training Industry, Inc. 10 Dec 2026 1:00 pm ET.",
-        "source_url": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/"
-      },
-      {
-        "claim": "virtual_availability",
-        "excerpt": "These free virtual events feature thought leaders and practitioners covering workforce development, talent management, learning technologies, instructional design, leadership development and other critical areas of corporate learning.",
-        "source_url": "https://trainingindustry.com/webinar/"
-      },
-      {
-        "claim": "price",
-        "excerpt": "These free virtual events feature thought leaders and practitioners covering workforce development, talent management, learning technologies, instructional design, leadership development and other critical areas of corporate learning.",
-        "source_url": "https://trainingindustry.com/webinar/"
-      },
-      {
-        "claim": "registration_url",
-        "excerpt": "Reserve Your Spot -> https://trainingindustry.zoom.us/webinar/register/WN_ZopshkhsSXmT192BzgngVw",
-        "source_url": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/"
-      }
-    ],
-    "language": "en",
-    "last_verified_at": null,
-    "organizer": "Training Industry, Inc.",
-    "organizer_url": "https://trainingindustry.com",
-    "price_type": "free",
-    "registration_aliases": [
-      "https://trainingindustry.zoom.us/webinar/register/WN_ZopshkhsSXmT192BzgngVw"
-    ],
-    "registration_url": "https://trainingindustry.zoom.us/webinar/register/WN_ZopshkhsSXmT192BzgngVw",
-    "roundup_week": "2026/RW50_2026-12-06_to_2026-12-12",
-    "source_urls": [
-      "https://trainingindustry.com/webinar/",
-      "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/"
-    ],
-    "start_datetime": "2026-12-10T13:00:00-05:00",
-    "submissions": [
-      {
-        "file": "intake/gemini/gemini-2026-11-18.json",
-        "raw": {
-          "audience": [
-            "L&D leaders",
-            "Leadership development practitioners",
-            "Talent management professionals",
-            "HR leaders"
-          ],
-          "cost": 0,
-          "discovered_at": "2026-11-18T14:20:03-06:00",
-          "discovered_by": [
-            "gemini"
-          ],
-          "end_datetime": null,
-          "event_format": "virtual",
-          "event_url": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/",
-          "evidence": [
-            {
-              "claim": "datetime",
-              "excerpt": "[Research Spotlight] Better Leaders by Design: Updating L&D’s Approach to Leadership Development. Sponsored by Training Industry, Inc. 10 Dec 2026 1:00 pm ET.",
-              "source_url": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/"
-            },
-            {
-              "claim": "virtual_availability",
-              "excerpt": "These free virtual events feature thought leaders and practitioners covering workforce development, talent management, learning technologies, instructional design, leadership development and other critical areas of corporate learning.",
-              "source_url": "https://trainingindustry.com/webinar/"
-            },
-            {
-              "claim": "price",
-              "excerpt": "These free virtual events feature thought leaders and practitioners covering workforce development, talent management, learning technologies, instructional design, leadership development and other critical areas of corporate learning.",
-              "source_url": "https://trainingindustry.com/webinar/"
-            },
-            {
-              "claim": "registration_url",
-              "excerpt": "Reserve Your Spot -> https://trainingindustry.zoom.us/webinar/register/WN_ZopshkhsSXmT192BzgngVw",
-              "source_url": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/"
-            }
-          ],
-          "language": "en",
-          "organizer": "Training Industry, Inc.",
-          "organizer_url": "https://trainingindustry.com",
-          "price_type": "free",
-          "registration_url": "https://trainingindustry.zoom.us/webinar/register/WN_ZopshkhsSXmT192BzgngVw",
-          "source_urls": [
-            "https://trainingindustry.com/webinar/",
-            "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/"
-          ],
-          "start_datetime": "2026-12-10T13:00:00-05:00",
-          "summary": "Training Industry Research Spotlight sharing exclusive findings on how shifting workforce dynamics and business priorities are reshaping leadership needs across roles and organizational levels, and how L&D teams can design role- and context-specific leadership pipelines.",
-          "timezone": "America/New_York",
-          "title": "[Research Spotlight] Better Leaders by Design: Updating L&D’s Approach to Leadership Development",
-          "topics": [
-            "Leadership development research",
-            "Leadership pipeline design",
-            "Role-based capability building",
-            "L&D alignment with business context"
-          ]
-        },
-        "sha256": "4c36dc494a6248bcd08768079fd4af5c07e8e1fdd3e89e81998c6ac1dcc018ac"
-      }
-    ],
-    "summary": "Training Industry Research Spotlight sharing exclusive findings on how shifting workforce dynamics and business priorities are reshaping leadership needs across roles and organizational levels, and how L&D teams can design role- and context-specific leadership pipelines.",
-    "timezone": "America/New_York",
-    "title": "[Research Spotlight] Better Leaders by Design: Updating L&D’s Approach to Leadership Development",
-    "topics": [
-      "Leadership development research",
-      "Leadership pipeline design",
-      "Role-based capability building",
-      "L&D alignment with business context"
-    ],
-    "updated_at": "2026-11-18T14:20:03-06:00",
-    "verification_status": "pending"
-  },
-  {
-    "audience": [
-      "L&D professionals",
-      "Learning managers",
-      "AI enablement professionals"
-    ],
-    "conflict_flags": [
-      "registration_url",
-      "summary"
-    ],
-    "discovered_at": "2026-11-18T12:50:33-06:00",
-    "discovered_by": [
-      "chatgpt",
-      "gemini"
-    ],
-    "editorial_score": 0,
-    "editorial_status": "selected",
-    "event_format": "virtual",
-    "event_id": "evt_fb9c960a4c6a704d",
-    "event_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
-    "evidence": [
-      {
-        "claim": "Official event listing and registration details",
-        "excerpt": "Official Training Industry webinar page: December 8, 2026 at 11:00 am ET; Reserve Your Spot link to Zoom Events.",
-        "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
-      },
-      {
-        "claim": "datetime",
-        "excerpt": "AI in the Flow of Work: How L&D Professionals Are Working Alongside AI. Sponsored by Training Industry, Inc. 8 Dec 2026 11:00 am ET.",
-        "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
-      },
-      {
-        "claim": "price",
-        "excerpt": "These free virtual events feature thought leaders and practitioners covering workforce development, talent management, learning technologies, instructional design, leadership development and other critical areas of corporate learning.",
-        "source_url": "https://trainingindustry.com/webinar/"
-      },
-      {
-        "claim": "registration_url",
-        "excerpt": "Reserve Your Spot / Register Now -> https://events.zoom.us/ev/AndQ68MIyHT4Ce2VYC2NvGZtgQgMM0rujOxq7WmqQ7bptPp7wGUG~Ao3TbfP7o_PNJZPdIQSdRJCLnbTtbinpr6M7_M9ZaDYOIIbe6L_uKSfoPA",
-        "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
-      },
-      {
-        "claim": "virtual_availability",
-        "excerpt": "These free virtual events feature thought leaders and practitioners covering workforce development, talent management, learning technologies, instructional design, leadership development and other critical areas of corporate learning.",
-        "source_url": "https://trainingindustry.com/webinar/"
-      }
-    ],
-    "language": "English",
-    "last_verified_at": null,
-    "organizer": "Training Industry",
-    "price_type": "free",
-    "registration_aliases": [
-      "https://events.zoom.us/ev/AndQ68MIyHT4Ce2VYC2NvGZtgQgMM0rujOxq7WmqQ7bptPp7wGUG~Ao3TbfP7o_PNJZPdIQSdRJCLnbTtbinpr6M7_M9ZaDYOIIbe6L_uKSfoPA",
-      "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai"
-    ],
-    "registration_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai",
-    "roundup_week": "2026/RW50_2026-12-06_to_2026-12-12",
-    "source_urls": [
-      "https://trainingindustry.com/webinar/",
-      "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
-    ],
-    "start_datetime": "2026-12-08T11:00:00-05:00",
-    "submissions": [
-      {
-        "file": "intake/gemini/gemini-2026-11-18.json",
-        "raw": {
-          "audience": [
-            "L&D professionals",
             "Instructional designers",
-            "Learning leaders",
-            "Training managers"
+            "eLearning developers",
+            "Compliance training managers"
           ],
           "cost": 0,
-          "discovered_at": "2026-11-18T14:20:03-06:00",
+          "discovered_at": "2026-11-30T20:00:38Z",
           "discovered_by": [
-            "gemini"
+            "antigravity"
           ],
-          "end_datetime": null,
+          "end_datetime": "2026-12-16T11:00:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "event_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
           "evidence": [
             {
               "claim": "datetime",
-              "excerpt": "AI in the Flow of Work: How L&D Professionals Are Working Alongside AI. Sponsored by Training Industry, Inc. 8 Dec 2026 11:00 am ET.",
-              "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
+              "excerpt": "Free webinar. December 16, Wednesday, 10:00 AM EST. 1 hour",
+              "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
             },
             {
-              "claim": "virtual_availability",
-              "excerpt": "These free virtual events feature thought leaders and practitioners covering workforce development, talent management, learning technologies, instructional design, leadership development and other critical areas of corporate learning.",
-              "source_url": "https://trainingindustry.com/webinar/"
+              "claim": "date_year_confirmation",
+              "excerpt": "startDate: 2026-12-16 ... dates=20261216T150000Z/20261216T160000Z",
+              "source_url": "https://elearningindustry.com/elearning-events/from-static-pdfs-to-scrollable-courses-a-mandatory-training-workflow-nov-27-2026"
             },
             {
               "claim": "price",
-              "excerpt": "These free virtual events feature thought leaders and practitioners covering workforce development, talent management, learning technologies, instructional design, leadership development and other critical areas of corporate learning.",
-              "source_url": "https://trainingindustry.com/webinar/"
+              "excerpt": "Free webinar ... Register for webinar",
+              "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
             },
             {
-              "claim": "registration_url",
-              "excerpt": "Reserve Your Spot / Register Now -> https://events.zoom.us/ev/AndQ68MIyHT4Ce2VYC2NvGZtgQgMM0rujOxq7WmqQ7bptPp7wGUG~Ao3TbfP7o_PNJZPdIQSdRJCLnbTtbinpr6M7_M9ZaDYOIIbe6L_uKSfoPA",
-              "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
-            }
-          ],
-          "language": "en",
-          "organizer": "Training Industry, Inc.",
-          "organizer_url": "https://trainingindustry.com",
-          "price_type": "free",
-          "registration_url": "https://events.zoom.us/ev/AndQ68MIyHT4Ce2VYC2NvGZtgQgMM0rujOxq7WmqQ7bptPp7wGUG~Ao3TbfP7o_PNJZPdIQSdRJCLnbTtbinpr6M7_M9ZaDYOIIbe6L_uKSfoPA",
-          "source_urls": [
-            "https://trainingindustry.com/webinar/",
-            "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
-          ],
-          "start_datetime": "2026-12-08T11:00:00-05:00",
-          "summary": "Panel conversation with L&D practitioners examining day-to-day human-AI collaboration in L&D workflows, how professionals use AI to research, plan, problem-solve, and make decisions, and where human judgment remains essential.",
-          "timezone": "America/New_York",
-          "title": "AI in the Flow of Work: How L&D Professionals Are Working Alongside AI",
-          "topics": [
-            "Artificial intelligence in L&D",
-            "Human-AI workflow collaboration",
-            "AI agents in workplace learning",
-            "L&D decision-making"
-          ]
-        },
-        "sha256": "444a0ebc7b7e02ffe307ab4f5035d196185cecf1859eafbd758f41e07b415084"
-      },
-      {
-        "file": "intake/chatgpt/chatgpt-2026-11-18-pilot.json",
-        "raw": {
-          "audience": [
-            "L&D professionals",
-            "Learning managers",
-            "AI enablement professionals"
-          ],
-          "discovered_at": "2026-11-18T12:50:33-06:00",
-          "discovered_by": [
-            "chatgpt"
-          ],
-          "event_format": "virtual",
-          "event_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
-          "evidence": [
-            {
-              "claim": "Official event listing and registration details",
-              "excerpt": "Official Training Industry webinar page: December 8, 2026 at 11:00 am ET; Reserve Your Spot link to Zoom Events.",
-              "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
+              "claim": "virtual_availability",
+              "excerpt": "Join us for a live workshop to see how our L&D team at iSpring develops mandatory training more efficiently. We’ll use iSpring Cloud AI to turn a corporate AI policy into a course... Zoom's Event Participant Terms of Use",
+              "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
             }
           ],
           "language": "English",
-          "organizer": "Training Industry",
+          "organizer": "iSpring Solutions",
+          "organizer_url": "https://www.ispringsolutions.com",
           "price_type": "free",
-          "registration_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "registration_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
           "source_urls": [
-            "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
+            "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
+            "https://elearningindustry.com/elearning-events/from-static-pdfs-to-scrollable-courses-a-mandatory-training-workflow-nov-27-2026"
           ],
-          "start_datetime": "2026-12-08T11:00:00-05:00",
-          "summary": "Panel discussion on practical human-AI collaboration in L&D research, planning, problem solving and decision-making.",
+          "start_datetime": "2026-12-16T10:00:00-05:00",
+          "summary": "Free live one-hour course-building workshop led by Senior eLearning Developer Anna Poli demonstrating how to use iSpring Cloud AI to transform dense corporate policy PDFs into scrollable mandatory training courses while streamlining reviews, localization, and updates.",
           "timezone": "America/New_York",
-          "title": "AI in the Flow of Work: How L&D Professionals Are Working Alongside AI",
+          "title": "Mandatory Training: A Live Course-Building Workshop",
           "topics": [
-            "AI in L&D",
-            "Workplace learning",
-            "Human-AI collaboration"
+            "AI in course development",
+            "Mandatory training",
+            "Instructional design",
+            "eLearning authoring"
           ]
         },
-        "sha256": "9b37046bee523eccad94a293e40e8576442ec0b8c5497012be8ecfae378a21e8"
+        "sha256": "540483fcd84b4dfe9655b62ced03fc26638dcfd278394a6bc01a210248c3c024"
       }
     ],
-    "summary": "Panel discussion on practical human-AI collaboration in L&D research, planning, problem solving and decision-making.",
+    "summary": "Free live one-hour course-building workshop led by Senior eLearning Developer Anna Poli demonstrating how to use iSpring Cloud AI to transform dense corporate policy PDFs into scrollable mandatory training courses while streamlining reviews, localization, and updates.",
     "timezone": "America/New_York",
-    "title": "AI in the Flow of Work: How L&D Professionals Are Working Alongside AI",
+    "title": "Mandatory Training: A Live Course-Building Workshop",
     "topics": [
-      "AI in L&D",
-      "Workplace learning",
-      "Human-AI collaboration"
+      "AI in course development",
+      "Mandatory training",
+      "Instructional design",
+      "eLearning authoring"
     ],
-    "updated_at": "2026-11-18T14:20:03-06:00",
-    "verification_status": "verified"
+    "updated_at": "2026-11-30T20:00:38Z",
+    "verification_status": "pending"
   }
 ]
