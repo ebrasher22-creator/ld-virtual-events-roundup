@@ -1,6 +1,202 @@
 [
   {
     "audience": [
+      "HR professionals",
+      "L&D leaders",
+      "workforce planners",
+      "people leaders"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-01T14:11:50Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-13T13:30:00+00:00",
+    "event_format": "virtual",
+    "event_id": "evt_0bbaa39933453003",
+    "event_url": "https://www.cipd.org/uk/get-involved/local-branches/kent/events/13-jan-2027-team-of-ten-team-of-five-the-workforce-arithmetic-of-ai-adoption/",
+    "evidence": [
+      {
+        "claim": "Workforce planning and AI productivity scope",
+        "excerpt": "How AI-driven productivity is shrinking teams, vacancies and graduate pipelines, and what it means for workforce planning.",
+        "source_url": "https://www.cipd.org/uk/get-involved/local-branches/kent/events/13-jan-2027-team-of-ten-team-of-five-the-workforce-arithmetic-of-ai-adoption/"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "CIPD",
+    "organizer_url": "https://www.cipd.org",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.cipd.org/uk/get-involved/local-branches/kent/events/13-jan-2027-team-of-ten-team-of-five-the-workforce-arithmetic-of-ai-adoption"
+    ],
+    "registration_url": "https://www.cipd.org/uk/get-involved/local-branches/kent/events/13-jan-2027-team-of-ten-team-of-five-the-workforce-arithmetic-of-ai-adoption",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://www.cipd.org/uk/get-involved/local-branches/kent/events/13-jan-2027-team-of-ten-team-of-five-the-workforce-arithmetic-of-ai-adoption/"
+    ],
+    "start_datetime": "2027-01-13T12:30:00+00:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-01.json",
+        "raw": {
+          "audience": [
+            "HR professionals",
+            "L&D leaders",
+            "workforce planners",
+            "people leaders"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-01T14:11:50Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-13T13:30:00+00:00",
+          "event_format": "virtual",
+          "event_url": "https://www.cipd.org/uk/get-involved/local-branches/kent/events/13-jan-2027-team-of-ten-team-of-five-the-workforce-arithmetic-of-ai-adoption/",
+          "evidence": [
+            {
+              "claim": "Workforce planning and AI productivity scope",
+              "excerpt": "How AI-driven productivity is shrinking teams, vacancies and graduate pipelines, and what it means for workforce planning.",
+              "source_url": "https://www.cipd.org/uk/get-involved/local-branches/kent/events/13-jan-2027-team-of-ten-team-of-five-the-workforce-arithmetic-of-ai-adoption/"
+            }
+          ],
+          "language": "en",
+          "organizer": "CIPD",
+          "organizer_url": "https://www.cipd.org",
+          "price_type": "free",
+          "registration_url": "https://www.cipd.org/uk/get-involved/local-branches/kent/events/13-jan-2027-team-of-ten-team-of-five-the-workforce-arithmetic-of-ai-adoption/",
+          "source_urls": [
+            "https://www.cipd.org/uk/get-involved/local-branches/kent/events/13-jan-2027-team-of-ten-team-of-five-the-workforce-arithmetic-of-ai-adoption/"
+          ],
+          "start_datetime": "2027-01-13T12:30:00+00:00",
+          "summary": "Free CIPD Kent branch online Lunch & Learn with Chris Simmance examining how AI-driven productivity reshapes workforce planning, early-career pipelines, capability building, and role retention.",
+          "timezone": "Europe/London",
+          "title": "Team of ten, team of five: the workforce arithmetic of AI adoption",
+          "topics": [
+            "AI workforce impact",
+            "workforce planning",
+            "capability building",
+            "HR strategy"
+          ]
+        },
+        "sha256": "4092e2b749485497bc2deb4c16f2a6accfc411be1d3ea62056ec7049a1c66956"
+      }
+    ],
+    "summary": "Free CIPD Kent branch online Lunch & Learn with Chris Simmance examining how AI-driven productivity reshapes workforce planning, early-career pipelines, capability building, and role retention.",
+    "timezone": "Europe/London",
+    "title": "Team of ten, team of five: the workforce arithmetic of AI adoption",
+    "topics": [
+      "AI workforce impact",
+      "workforce planning",
+      "capability building",
+      "HR strategy"
+    ],
+    "updated_at": "2026-12-01T14:11:50Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "L&D professionals",
+      "instructional designers",
+      "eLearning practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-01T14:11:50Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2026-12-17T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_123e9e7d4ea7a905",
+    "event_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist",
+    "evidence": [
+      {
+        "claim": "Event description and peer L&D exchange format",
+        "excerpt": "The festive edition of iSpring's monthly networking session: look back on the year in learning, swap skills and resources in an L&D gift exchange, and build your 2027 wishlist with peers.",
+        "source_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "iSpring Learning Exchange Community",
+    "organizer_url": "https://www.ispringsolutions.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
+    ],
+    "registration_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist",
+    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "source_urls": [
+      "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
+    ],
+    "start_datetime": "2026-12-17T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-01.json",
+        "raw": {
+          "audience": [
+            "L&D professionals",
+            "instructional designers",
+            "eLearning practitioners"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-01T14:11:50Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2026-12-17T13:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist",
+          "evidence": [
+            {
+              "claim": "Event description and peer L&D exchange format",
+              "excerpt": "The festive edition of iSpring's monthly networking session: look back on the year in learning, swap skills and resources in an L&D gift exchange, and build your 2027 wishlist with peers.",
+              "source_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
+            }
+          ],
+          "language": "en",
+          "organizer": "iSpring Learning Exchange Community",
+          "organizer_url": "https://www.ispringsolutions.com",
+          "price_type": "free",
+          "registration_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist",
+          "source_urls": [
+            "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
+          ],
+          "start_datetime": "2026-12-17T12:00:00-05:00",
+          "summary": "Free interactive online networking session hosted by the iSpring Learning Exchange Community where L&D peers reflect on 2026 learning trends, exchange skills and resources, and build a 2027 L&D wishlist.",
+          "timezone": "America/New_York",
+          "title": "#iSpringNetEvent Christmas Edition: Your 2027 L&D Wishlist",
+          "topics": [
+            "L&D community",
+            "learning trends",
+            "skills exchange",
+            "professional development"
+          ]
+        },
+        "sha256": "9145a1feaaf35a23c1cc58b1797dd19dd3395f6ac70bfb6663a5ced4f43c07ed"
+      }
+    ],
+    "summary": "Free interactive online networking session hosted by the iSpring Learning Exchange Community where L&D peers reflect on 2026 learning trends, exchange skills and resources, and build a 2027 L&D wishlist.",
+    "timezone": "America/New_York",
+    "title": "#iSpringNetEvent Christmas Edition: Your 2027 L&D Wishlist",
+    "topics": [
+      "L&D community",
+      "learning trends",
+      "skills exchange",
+      "professional development"
+    ],
+    "updated_at": "2026-12-01T14:11:50Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
       "Virtual facilitators",
       "Instructional designers",
       "Trainers",
@@ -225,6 +421,107 @@
       "Learning in the flow of work"
     ],
     "updated_at": "2026-11-30T20:02:19Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "L&D professionals",
+      "instructional designers",
+      "learning architects",
+      "training managers"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-01T14:11:50Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-13T16:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_6b8cfdfef6b2be91",
+    "event_url": "https://www.trainingmagnetwork.com/events/wy3ay",
+    "evidence": [
+      {
+        "claim": "Course building vs learning design focus",
+        "excerpt": "AI can generate a course outline in seconds. That doesn't mean you've designed a learning experience. In this interactive webinar, Monica Cornetti will reveal four questions L&D professionals too often forget to ask.",
+        "source_url": "https://www.trainingmagnetwork.com/q/wy3ay"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/wy3ay"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/wy3ay",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/wy3ay",
+      "https://www.trainingmagnetwork.com/q/wy3ay"
+    ],
+    "start_datetime": "2027-01-13T15:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-01.json",
+        "raw": {
+          "audience": [
+            "L&D professionals",
+            "instructional designers",
+            "learning architects",
+            "training managers"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-01T14:11:50Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-13T16:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/wy3ay",
+          "evidence": [
+            {
+              "claim": "Course building vs learning design focus",
+              "excerpt": "AI can generate a course outline in seconds. That doesn't mean you've designed a learning experience. In this interactive webinar, Monica Cornetti will reveal four questions L&D professionals too often forget to ask.",
+              "source_url": "https://www.trainingmagnetwork.com/q/wy3ay"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/wy3ay",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/wy3ay",
+            "https://www.trainingmagnetwork.com/q/wy3ay"
+          ],
+          "start_datetime": "2027-01-13T15:00:00-05:00",
+          "summary": "Free interactive Training Magazine Network webinar with Monica Cornetti (Founder and CEO, Sententia Gamification) presenting four pre-development questions to prevent AI-accelerated course building from solving the wrong learning problem.",
+          "timezone": "America/New_York",
+          "title": "4 Questions L&D Professionals Forget to Ask Before They Build",
+          "topics": [
+            "instructional design",
+            "needs analysis",
+            "AI and learning design",
+            "learning experience design"
+          ]
+        },
+        "sha256": "39d786d297aba0c920cfca696cd0c4daf0ed291055a18fe651593222c14f7603"
+      }
+    ],
+    "summary": "Free interactive Training Magazine Network webinar with Monica Cornetti (Founder and CEO, Sententia Gamification) presenting four pre-development questions to prevent AI-accelerated course building from solving the wrong learning problem.",
+    "timezone": "America/New_York",
+    "title": "4 Questions L&D Professionals Forget to Ask Before They Build",
+    "topics": [
+      "instructional design",
+      "needs analysis",
+      "AI and learning design",
+      "learning experience design"
+    ],
+    "updated_at": "2026-12-01T14:11:50Z",
     "verification_status": "pending"
   },
   {
@@ -1676,6 +1973,105 @@
       "Performance improvement"
     ],
     "updated_at": "2026-12-01T02:18:29Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "instructional designers",
+      "learning experience designers",
+      "curriculum developers",
+      "L&D professionals"
+    ],
+    "conflict_flags": [],
+    "cost": 2199,
+    "discovered_at": "2026-12-01T14:11:50Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": null,
+    "event_format": "virtual",
+    "event_id": "evt_ff5f5eefd9e46888",
+    "event_url": "https://langevin.com/workshops/enhancing-instructional-design-with-ai/",
+    "evidence": [
+      {
+        "claim": "Workshop scope for instructional design professionals using generative AI",
+        "excerpt": "This interactive workshop will show instructional design professionals how to use AI to strategically enhance critical tasks within the instructional design process. Learn the 6-phase approach to writing a generative AI prompt, then apply it to each of those critical design tasks to generate output that meets the goals of the project.",
+        "source_url": "https://langevin.com/workshops/enhancing-instructional-design-with-ai/"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Langevin Learning Services",
+    "organizer_url": "https://langevin.com",
+    "price_type": "paid",
+    "registration_aliases": [
+      "https://langevin.com/workshops/enhancing-instructional-design-with-ai"
+    ],
+    "registration_url": "https://langevin.com/workshops/enhancing-instructional-design-with-ai",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://langevin.com/workshops/enhancing-instructional-design-with-ai/"
+    ],
+    "start_datetime": "2027-01-11T13:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-01.json",
+        "raw": {
+          "audience": [
+            "instructional designers",
+            "learning experience designers",
+            "curriculum developers",
+            "L&D professionals"
+          ],
+          "cost": 2199,
+          "discovered_at": "2026-12-01T14:11:50Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": null,
+          "event_format": "virtual",
+          "event_url": "https://langevin.com/workshops/enhancing-instructional-design-with-ai/",
+          "evidence": [
+            {
+              "claim": "Workshop scope for instructional design professionals using generative AI",
+              "excerpt": "This interactive workshop will show instructional design professionals how to use AI to strategically enhance critical tasks within the instructional design process. Learn the 6-phase approach to writing a generative AI prompt, then apply it to each of those critical design tasks to generate output that meets the goals of the project.",
+              "source_url": "https://langevin.com/workshops/enhancing-instructional-design-with-ai/"
+            }
+          ],
+          "language": "en",
+          "organizer": "Langevin Learning Services",
+          "organizer_url": "https://langevin.com",
+          "price_type": "paid",
+          "registration_url": "https://langevin.com/workshops/enhancing-instructional-design-with-ai/",
+          "source_urls": [
+            "https://langevin.com/workshops/enhancing-instructional-design-with-ai/"
+          ],
+          "start_datetime": "2027-01-11T13:00:00-05:00",
+          "summary": "Three-day live online interactive workshop (January 11–13, 2027, starting 1:00 PM ET) teaching instructional designers a 6-phase approach to generative AI prompt engineering and critical output analysis across core ID tasks. Standard tuition is $2,199 USD (10% early-bird discount available).",
+          "timezone": "America/New_York",
+          "title": "Enhancing Instructional Design with AI",
+          "topics": [
+            "AI in instructional design",
+            "prompt engineering",
+            "instructional design",
+            "generative AI"
+          ]
+        },
+        "sha256": "634b31be0aa96b6d0e0fe6cf9cefd5ca1c0e2640644d544528f9a022039f861e"
+      }
+    ],
+    "summary": "Three-day live online interactive workshop (January 11–13, 2027, starting 1:00 PM ET) teaching instructional designers a 6-phase approach to generative AI prompt engineering and critical output analysis across core ID tasks. Standard tuition is $2,199 USD (10% early-bird discount available).",
+    "timezone": "America/New_York",
+    "title": "Enhancing Instructional Design with AI",
+    "topics": [
+      "AI in instructional design",
+      "prompt engineering",
+      "instructional design",
+      "generative AI"
+    ],
+    "updated_at": "2026-12-01T14:11:50Z",
     "verification_status": "pending"
   }
 ]
