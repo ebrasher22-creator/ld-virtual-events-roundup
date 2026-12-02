@@ -508,10 +508,12 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(publication_price(free, dict(classification='confirmed', pages=[dict(free_confirmed=True)])), 'Free')
         self.assertEqual(publication_price(free, dict(classification='confirmed', pages=[])), 'Pricing not listed')
         write(self.root / 'data/canonical-events.json', [dict(event, conflict_flags=['price_type'])])
+        confirm(self.root)
         conflict = build_input(self.root, day, GENERATED_AT, 'a'*40)
         self.assertEqual(conflict['events'][0]['price_label'], 'Pricing not listed')
         self.assertIn('conflicting_pricing_reports', conflict['editorial_advisories']['pricing'][0]['warnings'])
         write(self.root / 'data/canonical-events.json', [dict(event, conflict_flags=['start_datetime'])])
+        confirm(self.root)
         self.assertEqual(build_input(self.root, day, GENERATED_AT, 'a'*40)['export_status'], 'blocked')
 
     def test_direct_editorial_missing_and_incomplete_packages(self):
