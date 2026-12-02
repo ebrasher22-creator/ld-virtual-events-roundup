@@ -98,6 +98,23 @@ def pricing_label(e):
     return 'Pricing not listed'
 
 
+def publication_price(e, check):
+    """Return the display price supported by canonical and current registration evidence."""
+    if {'price_type', 'cost'} & set(e.get('conflict_flags') or []):
+        return 'Pricing not listed'
+    label = pricing_label(e)
+    pages = check.get('pages', []) if check.get('classification') == 'confirmed' else []
+    live_prices = {re.sub(r'\s+', '', value).casefold()
+                   for page in pages for value in page.get('published_prices', [])}
+    if label == 'Free' and not any(page.get('free_confirmed') for page in pages):
+        return 'Pricing not listed'
+    if label.startswith('Paid:') and re.sub(r'\s+', '', label[5:]).casefold() not in live_prices:
+        return 'Pricing not listed'
+    if label == 'Paid (price on registration page)' and not live_prices:
+        return 'Pricing not listed'
+    return label
+
+
 # ---------------------------------------------------------------- live page checks
 
 def page_text(raw):
@@ -264,7 +281,7 @@ def qualification(e, root=ROOT, reference=None, checks=None, config=None):
     if dt(e['start_datetime']) <= reference:
         problems.append('event_started_or_past')
     flags = set(e.get('conflict_flags') or [])
-    for flag in sorted(flags & CORE_CONFLICT_FIELDS):
+    for flag in sorted(flags & (CORE_CONFLICT_FIELDS - {'price_type', 'cost'})):
         problems.append('unresolved_conflict:' + flag)
     if 'summary' in flags:
         warnings.append('description_variants_between_agents (canonical description used)')
@@ -289,18 +306,12 @@ def qualification(e, root=ROOT, reference=None, checks=None, config=None):
             warnings.append('alternate_registration_destination_reported (canonical destination confirmed live)')
         if not check.get('date_confirmed_on_page'):
             problems.append('date_not_confirmed_on_current_page')
-    if check and check.get('classification') == 'confirmed':
-        live_free = any(p.get('free_confirmed', False) for p in check.get('pages', []))
-        live_prices = [value.casefold() for p in check.get('pages', []) for value in p.get('published_prices', [])]
-        label = pricing_label(e)
-        if label == 'Free' and not live_free:
-            problems.append('free_price_not_confirmed_on_current_page')
-        if label.startswith('Paid:'):
-            original = PRICE_PATTERN.search(' '.join(i.get('excerpt', '') for i in primary_evidence(e)))
-            if original and original.group(0).casefold() not in live_prices:
-                problems.append('published_price_not_confirmed_on_current_page')
-    if pricing_label(e) == 'Pricing not listed':
+    if publication_price(e, check or {}) == 'Pricing not listed':
         warnings.append('pricing_not_listed')
+        if {'price_type', 'cost'} & flags:
+            warnings.append('conflicting_pricing_reports')
+        elif pricing_label(e) != 'Pricing not listed':
+            warnings.append('canonical_price_not_confirmed_on_current_page')
     return problems, warnings
 
 

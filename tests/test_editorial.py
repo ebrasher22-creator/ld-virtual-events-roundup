@@ -416,6 +416,119 @@ class EditorialTests(unittest.TestCase):
         (folder / 'linkedin-post.md').write_text(draft['full_caption'] + '\nA changed opening.')
         self.assertEqual(inspect(self.root, finished.date())['readiness_status'], 'not_ready_action_required')
 
+    def test_direct_editorial_rejects_incomplete_intake_and_stale_delivery(self):
+        from direct_editorial import assemble, inspect_package, intake_state, prepare
+        from editorial import sha_file
+        from pipeline import fingerprint
+        day = date(2026, 11, 25)
+        started = datetime.fromisoformat('2026-11-25T12:30:00+00:00')
+        ready = datetime.fromisoformat('2026-11-25T12:40:00+00:00')
+        with patch('direct_editorial.git', return_value='a'*40):
+            self.assertEqual(prepare(self.root, started, [])['status'], 'incomplete')
+        prs = []
+        for number, agent in enumerate(('chatgpt', 'antigravity'), 1):
+            path = f'intake/{agent}/{agent}-2026-11-24.json'
+            write(self.root / path, [self.raw])
+            prs.append(dict(agent=agent, number=number, branch=f'intake/{agent}-2026-11-24-proof',
+                            outcome='accepted', files=[dict(file=path, sha256=sha_file(self.root / path))]))
+        write(self.root / 'reports/intake-processing/cycle.json', dict(processed_at=GENERATED_AT, pull_requests=prs))
+        open_pending = [{'number': 10, 'head': {'ref': 'intake/chatgpt-2026-11-24-pending'}}]
+        self.assertEqual(intake_state(self.root, day, open_pending)['chatgpt']['pending_prs'], [10])
+
+        def fetch(url):
+            return dict(status=200, final_url=url, error=None,
+                        body=f'<h1>{self.e["title"]}</h1> Example Association online webinar December 1, 2026 12:00 PM CST')
+
+        with patch('direct_editorial.git', return_value='a'*40):
+            qualified = prepare(self.root, started, [], fetch)
+        self.assertEqual(qualified['status'], 'qualified')
+        payload = qualified['input']
+        text = f'{payload["required_heading"]}\n\nBring a design question from your work.\n\n{payload["events"][0]["required_fact_block"]}\n\nWhat would you try?'
+        draft = dict(format_version=1, roundup_identifier=payload['roundup_identifier'],
+                     editorial_input_sha256=payload['editorial_input_sha256'], full_caption=text, compact_caption=text)
+        with self.assertRaises(ValueError):
+            assemble(qualified, dict(draft, compact_caption=text.replace('12:00', '01:00')), ready)
+        package = assemble(qualified, draft, ready)
+        self.assertEqual(inspect_package(package, ready)['editorial_author'], 'chatgpt_primary')
+        with self.assertRaisesRegex(ValueError, 'Stale'):
+            inspect_package(package, ready.replace(day=26))
+        other_week = dict(package, roundup_identifier='2027/RW01')
+        with self.assertRaisesRegex(ValueError, 'incorrect roundup'):
+            inspect_package(other_week, ready)
+        altered = dict(package, full_caption='')
+        with self.assertRaisesRegex(ValueError, 'checksum'):
+            inspect_package(altered, ready)
+        altered.pop('package_id')
+        altered['package_id'] = fingerprint(altered)
+        with self.assertRaisesRegex(ValueError, 'Incomplete full_caption'):
+            inspect_package(altered, ready)
+        output = os.environ.get('DIRECT_EDITORIAL_TEST_FIXTURE')
+        if output:
+            write(output, dict(package=package, prepared=qualified, draft=draft))
+
+    def test_pricing_uncertainty_keeps_event_and_both_captions_valid(self):
+        from direct_editorial import assemble, inspect_package
+        from editorial_input import build_input
+        from pipeline import fingerprint
+        from qualification import publication_price
+        from validate_work_caption import check_submission
+        day = date(2026, 11, 25)
+        now = datetime.fromisoformat(GENERATED_AT)
+        event = dict(self.e, summary='Free workshop about designing for learning transfer. Admission is complimentary.')
+        write(self.root / 'data/canonical-events.json', [event])
+        confirm(self.root)
+        original = (self.root / 'data/canonical-events.json').read_bytes()
+        payload = build_input(self.root, day, GENERATED_AT, 'a'*40)
+        self.assertEqual(payload['export_status'], 'ready')
+        item = payload['events'][0]
+        self.assertEqual(item['price_label'], 'Pricing not listed')
+        self.assertEqual(item['summary'], 'Workshop about designing for learning transfer.')
+        self.assertEqual(item['record_sha256'], fingerprint(event))
+        self.assertIn('original_pricing_language_omitted_from_description', payload['editorial_advisories']['pricing'][0]['warnings'])
+        text = f'{payload["required_heading"]}\n\nBring a transfer question.\n\n{item["required_fact_block"]}\n\nWhat would help?'
+        draft = dict(format_version=1, roundup_identifier=payload['roundup_identifier'],
+                     editorial_input_sha256=payload['editorial_input_sha256'], full_caption=text, compact_caption=text)
+        self.assertFalse(check_submission(payload, draft, payload))
+        prepared = dict(input=payload, registration_checks=read(self.root / CHECKS_PATH), status='qualified',
+                        source_commit='a'*40, roundup_identifier=payload['roundup_identifier'],
+                        editorial_date=day.isoformat(), intake={agent: {'issues': []} for agent in ['chatgpt', 'antigravity']})
+        package = assemble(prepared, draft, now)
+        self.assertEqual(inspect_package(package, now)['package_id'], package['package_id'])
+        folder = self.gen(day)
+        validate_output(self.root, day)
+        for name in ['linkedin-post.md', 'linkedin-post-compact.md']:
+            caption = (folder / name).read_text()
+            self.assertNotIn('complimentary', caption)
+            for fact in [event['title'], item['organizer'], 'CST', item['registration_url'], 'Pricing not listed']:
+                self.assertIn(fact, caption)
+        self.assertEqual((self.root / 'data/canonical-events.json').read_bytes(), original)
+        paid = dict(event, price_type='paid', cost=49, evidence=[dict(claim='price', source_url=event['event_url'], excerpt='Registration costs $49.')])
+        free = dict(event, price_type='free', cost=0, evidence=[dict(claim='price', source_url=event['event_url'], excerpt='Free webinar.')])
+        self.assertEqual(publication_price(paid, dict(classification='confirmed', pages=[dict(published_prices=['$ 49'])])), 'Paid: $49')
+        self.assertEqual(publication_price(free, dict(classification='confirmed', pages=[dict(free_confirmed=True)])), 'Free')
+        self.assertEqual(publication_price(free, dict(classification='confirmed', pages=[])), 'Pricing not listed')
+        write(self.root / 'data/canonical-events.json', [dict(event, conflict_flags=['price_type'])])
+        confirm(self.root)
+        conflict = build_input(self.root, day, GENERATED_AT, 'a'*40)
+        self.assertEqual(conflict['events'][0]['price_label'], 'Pricing not listed')
+        self.assertIn('conflicting_pricing_reports', conflict['editorial_advisories']['pricing'][0]['warnings'])
+        write(self.root / 'data/canonical-events.json', [dict(event, conflict_flags=['start_datetime'])])
+        confirm(self.root)
+        self.assertEqual(build_input(self.root, day, GENERATED_AT, 'a'*40)['export_status'], 'blocked')
+
+    def test_direct_editorial_missing_and_incomplete_packages(self):
+        from direct_editorial import retrieve
+        from pipeline import fingerprint, target
+        now = datetime.fromisoformat(GENERATED_AT)
+        with patch('direct_editorial.read_ref', return_value=None):
+            with self.assertRaisesRegex(ValueError, 'Missing ready package'):
+                retrieve(now)
+        diagnostic = dict(status='incomplete', editorial_date='2026-11-25',
+                          roundup_identifier=target(now.date()), reason='Tuesday intake is incomplete')
+        diagnostic['package_id'] = fingerprint(diagnostic)
+        with patch('direct_editorial.read_ref', side_effect=[None, (diagnostic, 'a'*40)]):
+            self.assertEqual(retrieve(now)['status'], 'incomplete')
+
     def test_cdt_and_cst_display(self):
         for timestamp, as_of, expected in [('2026-12-01T12:00:00-06:00', AS_OF, '12:00 PM CST'), ('2026-07-01T12:00:00-05:00', date(2026, 6, 24), '12:00 PM CDT')]:
             events = read(self.root / 'data/canonical-events.json')
