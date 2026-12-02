@@ -1,8 +1,5 @@
 name: Wednesday LinkedIn preparation
 on:
-  schedule:
-    - cron: '0 7 * * 3'
-      timezone: America/Chicago
   workflow_dispatch:
     inputs:
       mode:
