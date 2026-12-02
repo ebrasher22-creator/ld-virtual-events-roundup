@@ -416,6 +416,56 @@ class EditorialTests(unittest.TestCase):
         (folder / 'linkedin-post.md').write_text(draft['full_caption'] + '\nA changed opening.')
         self.assertEqual(inspect(self.root, finished.date())['readiness_status'], 'not_ready_action_required')
 
+    def test_direct_editorial_rejects_incomplete_intake_and_stale_delivery(self):
+        from direct_editorial import assemble, inspect_package, intake_state, prepare
+        from editorial import sha_file
+        from pipeline import fingerprint
+        day = date(2026, 11, 25)
+        started = datetime.fromisoformat('2026-11-25T12:30:00+00:00')
+        ready = datetime.fromisoformat('2026-11-25T12:40:00+00:00')
+        with patch('direct_editorial.git', return_value='a'*40):
+            self.assertEqual(prepare(self.root, started, [])['status'], 'incomplete')
+        prs = []
+        for number, agent in enumerate(('chatgpt', 'antigravity'), 1):
+            path = f'intake/{agent}/{agent}-2026-11-24.json'
+            write(self.root / path, [self.raw])
+            prs.append(dict(agent=agent, number=number, branch=f'intake/{agent}-2026-11-24-proof',
+                            outcome='accepted', files=[dict(file=path, sha256=sha_file(self.root / path))]))
+        write(self.root / 'reports/intake-processing/cycle.json', dict(processed_at=GENERATED_AT, pull_requests=prs))
+        open_pending = [{'number': 10, 'head': {'ref': 'intake/chatgpt-2026-11-24-pending'}}]
+        self.assertEqual(intake_state(self.root, day, open_pending)['chatgpt']['pending_prs'], [10])
+
+        def fetch(url):
+            return dict(status=200, final_url=url, error=None,
+                        body=f'<h1>{self.e["title"]}</h1> Example Association online webinar December 1, 2026 12:00 PM CST')
+
+        with patch('direct_editorial.git', return_value='a'*40):
+            qualified = prepare(self.root, started, [], fetch)
+        self.assertEqual(qualified['status'], 'qualified')
+        payload = qualified['input']
+        text = f'{payload["required_heading"]}\n\nBring a design question from your work.\n\n{payload["events"][0]["required_fact_block"]}\n\nWhat would you try?'
+        draft = dict(format_version=1, roundup_identifier=payload['roundup_identifier'],
+                     editorial_input_sha256=payload['editorial_input_sha256'], full_caption=text, compact_caption=text)
+        with self.assertRaises(ValueError):
+            assemble(qualified, dict(draft, compact_caption=text.replace('12:00', '01:00')), ready)
+        package = assemble(qualified, draft, ready)
+        self.assertEqual(inspect_package(package, ready)['editorial_author'], 'chatgpt_primary')
+        with self.assertRaisesRegex(ValueError, 'Stale'):
+            inspect_package(package, ready.replace(day=26))
+        other_week = dict(package, roundup_identifier='2027/RW01')
+        with self.assertRaisesRegex(ValueError, 'incorrect roundup'):
+            inspect_package(other_week, ready)
+        altered = dict(package, full_caption='')
+        with self.assertRaisesRegex(ValueError, 'checksum'):
+            inspect_package(altered, ready)
+        altered.pop('package_id')
+        altered['package_id'] = fingerprint(altered)
+        with self.assertRaisesRegex(ValueError, 'Incomplete full_caption'):
+            inspect_package(altered, ready)
+        output = os.environ.get('DIRECT_EDITORIAL_TEST_FIXTURE')
+        if output:
+            write(output, dict(package=package, prepared=qualified, draft=draft))
+
     def test_cdt_and_cst_display(self):
         for timestamp, as_of, expected in [('2026-12-01T12:00:00-06:00', AS_OF, '12:00 PM CST'), ('2026-07-01T12:00:00-05:00', date(2026, 6, 24), '12:00 PM CDT')]:
             events = read(self.root / 'data/canonical-events.json')
