@@ -3,20 +3,20 @@
 Owner decision (2026-11-18): there is no per-event human approval gate. An event becomes
 publication-eligible only when deterministic rules below pass, including a *current* check of
 its primary organizer/registration pages. AI discovery evidence alone never substitutes for a
-live primary-source check: unreachable, bot-protected or mismatched pages leave the event
-unresolved (excluded and reported), never "verified" and never presumed canceled.
+live primary-source check. Event facts and registration access are assessed independently.
 """
 from datetime import datetime, timedelta, timezone
 import hashlib
 import ipaddress
 import socket
 import html
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
 import urllib.error
 import urllib.request
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 from pipeline import (ROOT, CENTRAL, CORE_CONFLICT_FIELDS, SCHEMA, read, write, dt, url,
                       normalized, validate, editorial_registration_url)
@@ -104,6 +104,9 @@ def publication_price(e, check):
         return 'Pricing not listed'
     label = pricing_label(e)
     pages = check.get('pages', []) if check.get('classification') == 'confirmed' else []
+    if 'registration_access' in check:
+        pages = [p for p in pages if p['classification'] == 'confirmed' or
+                 (p['classification'] == 'reachable_unconfirmed' and p.get('exact_title'))]
     live_prices = {re.sub(r'\s+', '', value).casefold()
                    for page in pages for value in page.get('published_prices', [])}
     if label == 'Free' and not any(page.get('free_confirmed') for page in pages):
@@ -147,7 +150,9 @@ def fetch(target, timeout=20):
             return dict(status=response.status, final_url=response.geturl(), body=body, error=None)
     except urllib.error.HTTPError as exc:
         return dict(status=exc.code, final_url=target, body='', error=f'HTTP {exc.code}')
-    except Exception as exc:
+    except ValueError:
+        return dict(status=None, final_url=target, body='', error='unsafe_destination')
+    except (OSError, UnicodeError) as exc:
         return dict(status=None, final_url=target, body='', error=type(exc).__name__)
 
 
@@ -204,7 +209,9 @@ def classify_page(result, e):
     lowered = body[:200_000].casefold()
     status = result['status']
     page = dict(status=status, final_url=result['final_url'], error=result['error'])
-    if status in (401, 403, 429, 503) or (status == 200 and any(m in lowered for m in BOT_MARKERS) and not title_matches(e['title'], page_text(body))):
+    if result['error'] == 'unsafe_destination':
+        page['classification'] = 'unsafe_destination'
+    elif status in (401, 403, 429, 503) or (status == 200 and any(m in lowered for m in BOT_MARKERS) and not title_matches(e['title'], page_text(body))):
         page['classification'] = 'inaccessible_bot_or_auth'
     elif status in (404, 410):
         page['classification'] = 'not_found'
@@ -224,37 +231,232 @@ def classify_page(result, e):
     return page
 
 
-def check_event(e, fetcher=fetch, checked_at=None):
+FACTS = ('title', 'organizer', 'date', 'time', 'timezone', 'virtual')
+REGISTER_TEXT = re.compile(r'\b(?:register|registration|sign up|reserve|book now|tickets|rsvp)\b', re.I)
+
+
+def controlled(link, hosts):
+    domain = host(link)
+    return bool(domain and any(domain == h or domain.endswith('.' + h) for h in hosts))
+
+
+class PageLinks(HTMLParser):
+    def __init__(self, raw, base):
+        super().__init__(convert_charrefs=True)
+        self.links = []
+        self.base = base
+        self.anchor = None
+        self.feed(raw)
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'a':
+            href = dict(attrs).get('href')
+            self.anchor = (href, []) if href else None
+
+    def handle_data(self, data):
+        if self.anchor:
+            self.anchor[1].append(data)
+
+    def handle_endtag(self, tag):
+        if tag != 'a' or self.anchor is None:
+            return
+        href, parts = self.anchor
+        self.anchor = None
+        if href.startswith('#') or len(self.links) >= 400:
+            return
+        try:
+            absolute = urljoin(self.base, href)
+            url(absolute)
+        except ValueError:
+            return
+        self.links.append((absolute, ' '.join(parts)))
+
+
+def page_schedule_conflict(e, text):
+    """A labeled date is attributable only on an event-specific, exact-title page."""
+    from zoneinfo import ZoneInfo
+    date = dt(e['start_datetime']).astimezone(ZoneInfo(e['timezone'])).date()
+    month = '|'.join(MONTHS + [month[:3] for month in MONTHS])
+    labeled = re.search(
+        rf'\b(?:event date|date)\s*:\s*(\d{{4}}-\d{{2}}-\d{{2}}|(?:{month})\.?\s+\d{{1,2}}[,]?\s+\d{{4}})\b',
+        text, re.I)
+    if labeled:
+        value = labeled[1].replace('.', '').replace(',', '')
+        for fmt in ('%Y-%m-%d', '%B %d %Y', '%b %d %Y'):
+            try:
+                if datetime.strptime(value, fmt).date() != date:
+                    return 'material_date_conflict'
+                break
+            except ValueError:
+                continue
+    starts = re.search(
+        r'\b(?:start time|time)\s*:\s*(\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?)(?:\s+(EST|EDT|ET|CST|CDT|CT|MST|MDT|MT|PST|PDT|PT|UTC|GMT)\b)?',
+        text, re.I)
+    if starts:
+        claims = current_claims(e, starts[0])
+        if not claims['time'] or (starts[2] and not claims['timezone']):
+            return 'material_time_conflict'
+    return None
+
+
+def inspect_live_page(e, fetcher, target, role, trusted_hosts):
+    result = fetcher(target)
+    page = classify_page(result, e)
+    page.update(role=role, url=target)
+    if not controlled(page['final_url'], trusted_hosts):
+        page['classification'] = 'untrusted_redirect'
+        return page
+    if not result['body'] or not (200 <= (page['status'] or 0) < 300):
+        return page
+    text = page_text(result['body'])
+    exact_title = bool(normalized(e['title'])) and normalized(e['title']) in normalized(text)
+    page['exact_title'] = exact_title
+    page['event_cancelled'] = exact_title and bool(re.search(
+        r'\b(?:this (?:event|webinar|session)|event) (?:has been |is )?cancel+ed\b|\bthis (?:event|webinar|session) has been postponed\b',
+        text, re.I))
+    if exact_title:
+        conflict = page_schedule_conflict(e, text)
+        if conflict:
+            page['classification'] = conflict
+    links = PageLinks(result['body'], page['final_url']).links
+    page['registration_links'] = [
+        link for link, label in links if REGISTER_TEXT.search(label)
+        or url(link) == url(editorial_registration_url(e))
+    ][:20]
+    page['organizer_links'] = [
+        link for link, label in links
+        if normalized(e['title']) in normalized(label)
+        or re.search(r'\b(events|calendar|webinars)\b', label, re.I)
+    ][:20]
+    return page
+
+
+def assess_pages(pages, original):
+    conflict = next((page['classification'] for page in pages
+                     if page['classification'] in {'material_date_conflict', 'material_time_conflict'}), None)
+    if conflict:
+        return dict(classification=conflict, registration_access='unverified', fact_sources={})
+    if any(page.get('event_cancelled') for page in pages):
+        return dict(classification='event_cancelled', registration_access='unavailable', fact_sources={})
+    if any(page['classification'] == 'cancel_or_closed_signal' and page.get('title_match')
+           for page in pages):
+        return dict(classification='cancel_or_closed_signal', registration_access='unavailable', fact_sources={})
+    supportive = [p for p in pages if p['classification'] == 'confirmed'
+                  or (p['classification'] == 'reachable_unconfirmed' and p.get('exact_title'))]
+    facts = {}
+    for p in supportive:
+        if p.get('title_match'):
+            facts.setdefault('title', p['url'])
+        for name, matched in p.get('claims', {}).items():
+            if matched:
+                facts.setdefault(name, p['url'])
+    primary = next(p for p in pages if p['role'] == 'registration')
+    access = primary['classification']
+    linked = {url(link) for p in supportive if p['role'] in {'event', 'secondary'}
+              for link in p.get('registration_links', [])}
+    destination = None
+    usable_link = access in {'inaccessible', 'inaccessible_bot_or_auth'} or (
+        access == 'reachable_unconfirmed' and (primary.get('exact_title') or url(primary['final_url']) == url(original)))
+    if access == 'confirmed' or (usable_link and url(original) in linked):
+        destination = original
+    elif access == 'not_found':
+        destination = next((p['url'] for p in pages if p['role'] == 'alternative'
+                            and p['classification'] in {'confirmed', 'reachable_unconfirmed'}
+                            and url(p['url']) in linked
+                            and p.get('exact_title')), None)
+    complete = all(fact in facts for fact in FACTS)
+    classification = ('confirmed' if complete and destination else
+                      'registration_not_found' if access == 'not_found' else
+                      'registration_unreachable' if access not in {'confirmed', 'reachable_unconfirmed'} else
+                      'event_details_unconfirmed')
+    return dict(classification=classification, registration_access=access,
+                registration_destination=destination, fact_sources=facts, event_facts_confirmed=complete)
+
+
+def check_event(e, fetcher=fetch, checked_at=None, secondary_limit=3):
     checked_at = checked_at or datetime.now(timezone.utc).isoformat(timespec='seconds')
     registration = editorial_registration_url(e)
+    organizer_hosts = {host(e[k]) for k in ('event_url', 'organizer_url') if e.get(k)}
     targets = [('registration', registration)]
     if url(e['event_url']) != url(registration):
         targets.append(('event', e['event_url']))
-    pages = []
-    for role, target in targets:
-        page = classify_page(fetcher(target), e)
-        page.update(role=role, url=target)
-        pages.append(page)
-    kinds = {p['role']: p['classification'] for p in pages}
-    if any(p['classification'] == 'cancel_or_closed_signal' for p in pages):
-        result = 'cancel_or_closed_signal'
-    elif kinds.get('registration') == 'not_found':
-        result = 'registration_not_found'
-    elif kinds.get('registration') not in ('confirmed', 'reachable_unconfirmed'):
-        result = 'registration_unreachable'
-    elif all(p['classification'] == 'confirmed' for p in pages):
-        result = 'confirmed'
-    else:
-        result = 'event_details_unconfirmed'
-    return dict(event_id=e['event_id'], record_key=check_key(e), checked_at=checked_at, classification=result,
-                date_confirmed_on_page=any(p.get('date_match') for p in pages), pages=pages)
+    pages = [inspect_live_page(e, fetcher, target, role, organizer_hosts | {host(target)})
+             for role, target in targets]
+    initial = assess_pages(pages, registration)
+    final = initial
+    if initial['classification'] not in {'confirmed', 'cancel_or_closed_signal', 'material_date_conflict', 'material_time_conflict', 'event_cancelled'}:
+        # Discovery can nominate an official URL. Only freshly fetched content supplies facts.
+        candidates = [(link, 'secondary') for p in pages if p['role'] == 'event'
+                      for link in p.get('organizer_links', [])]
+        candidates.extend((item['source_url'], 'secondary') for item in primary_evidence(e))
+        if e.get('organizer_url'):
+            candidates.append((e['organizer_url'], 'secondary'))
+        if initial['registration_access'] == 'not_found':
+            alternatives = [(link, 'alternative') for p in pages if p['role'] == 'event' and p.get('exact_title')
+                            for link in p.get('registration_links', [])]
+            candidates = alternatives + candidates
+        seen = {url(target) for _, target in targets}
+        while candidates:
+            link, role = candidates.pop(0)
+            if (role != 'alternative' and not controlled(link, organizer_hosts)) or url(link) in seen:
+                continue
+            if len(pages) - len(targets) >= secondary_limit:
+                break
+            seen.add(url(link))
+            page = inspect_live_page(e, fetcher, link, role, organizer_hosts | {host(link)})
+            pages.append(page)
+            if role == 'secondary' and initial['registration_access'] == 'not_found' and page.get('exact_title'):
+                candidates[0:0] = [(candidate, 'alternative') for candidate in page.get('registration_links', [])]
+            final = assess_pages(pages, registration)
+            if final['classification'] in {'confirmed', 'cancel_or_closed_signal', 'material_date_conflict', 'material_time_conflict', 'event_cancelled'}:
+                break
+    classified = final['classification']
+    return dict(event_id=e['event_id'], record_key=check_key(e), checked_at=checked_at, **final,
+                initial_classification=initial['classification'],
+                verification_status=('verified' if classified == 'confirmed' else
+                                     'rejected' if classified in {'material_date_conflict', 'material_time_conflict', 'event_cancelled'} else 'needs_review'),
+                official_page_registration_recovery=(
+                    classified == 'confirmed' and pages[0]['classification'] in {'inaccessible', 'inaccessible_bot_or_auth'}
+                    and len({*final['fact_sources'].values()} - {registration}) > 0),
+                date_confirmed_on_page='date' in final['fact_sources'], pages=pages)
+
+
+def assessed_check(e, check):
+    """Replay archived checks only when the stored observations prove the new rule."""
+    if not check or 'registration_access' in check or check.get('classification') == 'confirmed':
+        return check or {}
+    pages = check.get('pages', [])
+    registration = next((p for p in pages if p.get('role') == 'registration'), None)
+    if (check.get('classification') == 'event_details_unconfirmed' and registration
+            and registration.get('classification') == 'confirmed'
+            and registration.get('date_match') and all(registration.get('claims', {}).get(f) for f in FACTS[1:])):
+        return dict(check, classification='confirmed', initial_classification=check['classification'],
+                    date_confirmed_on_page=True, registration_access='confirmed',
+                    registration_destination=editorial_registration_url(e))
+    return check
+
+
+REJECTION_CODES = {'event_started_or_past', 'not_live_virtual_or_hybrid', 'not_professionally_relevant',
+                   'registration_check:material_date_conflict', 'registration_check:material_time_conflict',
+                   'registration_check:event_cancelled'}
+
+
+def verification_outcome(problems):
+    if not problems:
+        return 'verified'
+    return 'rejected' if REJECTION_CODES.intersection(problems) else 'needs_review'
+
+
+def registration_destination(e, check):
+    return check.get('registration_destination') or editorial_registration_url(e)
 
 
 def run_checks(root=ROOT, events=None, fetcher=fetch, checked_at=None):
     root = Path(root)
     checks = load_checks(root)
+    limit = min(5, max(0, load_config(root).get('secondary_verification_max_pages', 3)))
     for e in events or []:
-        checks[e['event_id']] = check_event(e, fetcher, checked_at)
+        checks[e['event_id']] = check_event(e, fetcher, checked_at, limit)
     write(root / CHECKS_PATH, dict(sorted(checks.items())))
     return checks
 
@@ -289,7 +491,7 @@ def qualification(e, root=ROOT, reference=None, checks=None, config=None):
         problems.append('not_professionally_relevant')
     if not primary_evidence(e):
         problems.append('no_primary_source_evidence')
-    check = checks.get(e['event_id'])
+    check = assessed_check(e, checks.get(e['event_id']))
     max_age = timedelta(hours=config.get('registration_check_max_age_hours', 36))
     if not check:
         problems.append('registration_not_checked')
@@ -304,6 +506,11 @@ def qualification(e, root=ROOT, reference=None, checks=None, config=None):
     else:
         if 'registration_url' in flags:
             warnings.append('alternate_registration_destination_reported (canonical destination confirmed live)')
+        access = check.get('registration_access')
+        if access and access != 'confirmed':
+            warnings.append('registration_access:' + access)
+        if registration_destination(e, check) != editorial_registration_url(e):
+            warnings.append('verified_official_registration_alternative')
         if not check.get('date_confirmed_on_page'):
             problems.append('date_not_confirmed_on_current_page')
     if publication_price(e, check or {}) == 'Pricing not listed':
