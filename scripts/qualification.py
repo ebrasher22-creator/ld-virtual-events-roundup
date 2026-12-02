@@ -163,8 +163,9 @@ def current_claims(e, text):
     clean = ' '.join(html.unescape(text).casefold().split())
     day = moment.day
     month = MONTHS[moment.month - 1]
+    month_pattern = rf'(?:{month}|{month[:3]})\.?'
     date_ok = moment.date().isoformat() in clean or bool(re.search(
-        rf'\b(?:{month}|{month[:3]})\.?\s+0?{day}(?:st|nd|rd|th)?[,]?\s+{moment.year}\b', clean))
+        rf'\b(?:{month_pattern}\s+0?{day}(?:st|nd|rd|th)?|0?{day}\s+{month_pattern})[,]?\s+{moment.year}\b', clean))
     hour = moment.hour % 12 or 12
     ampm = 'am' if moment.hour < 12 else 'pm'
     time_ok = bool(re.search(rf'(?<!\d){hour}(?::|\.){moment.minute:02d}\s*{ampm[0]}\.?m\.?\b', clean))
@@ -173,12 +174,125 @@ def current_claims(e, text):
     abbreviation = moment.tzname().casefold()
     generic = {'America/New_York': 'et', 'America/Chicago': 'ct', 'America/Denver': 'mt', 'America/Los_Angeles': 'pt'}.get(e['timezone'])
     zone_ok = any(re.search(r'\b' + re.escape(z) + r'\b', clean) for z in [abbreviation, generic, e['timezone'].casefold()] if z)
+    clocks = zoned_times(clean, moment)
+    if clocks:
+        time_ok = zone_ok = moment in clocks
     iso = moment.isoformat().casefold()
     if iso in clean:
         date_ok = time_ok = zone_ok = True
     return dict(date=bool(date_ok), time=bool(time_ok), timezone=bool(zone_ok),
                 virtual=bool(re.search(r'\b(webinar|virtual|online|zoom|webcast)\b', clean)),
                 organizer=normalized(e['organizer']) in normalized(text))
+
+
+ZONE_NAMES = {
+    'eastern': 'America/New_York', 'et': 'America/New_York', 'est': 'America/New_York', 'edt': 'America/New_York',
+    'central': 'America/Chicago', 'ct': 'America/Chicago', 'cst': 'America/Chicago', 'cdt': 'America/Chicago',
+    'mountain': 'America/Denver', 'mt': 'America/Denver', 'mst': 'America/Denver', 'mdt': 'America/Denver',
+    'pacific': 'America/Los_Angeles', 'pt': 'America/Los_Angeles', 'pst': 'America/Los_Angeles', 'pdt': 'America/Los_Angeles',
+    'cet': 'Europe/Berlin', 'cest': 'Europe/Berlin', 'utc': 'UTC', 'gmt': 'UTC',
+}
+CLOCK_ZONE = re.compile(
+    r'(?<![\d:])(1[0-2]|0?[1-9])(?::([0-5][0-9]))?\s*([ap])\.?m\.?\s*\(?('
+    + '|'.join(ZONE_NAMES) + r')\b', re.I)
+
+
+def zoned_times(text, reference):
+    from zoneinfo import ZoneInfo
+    clock = r'(?:1[0-2]|0?[1-9])(?::[0-5][0-9])?\s*[ap]\.?m\.?'
+    # An explicitly zoned range supplies a zone for the start; the end never confirms it.
+    zone = '|'.join(ZONE_NAMES)
+    text = re.sub(rf'(?<![\d:])({clock})\s*(?:[-–—]|to)\s*{clock}\s*\(?({zone})\b',
+                  r'\1 \2', text, flags=re.I)
+    moments = set()
+    for hour, minute, meridiem, name in CLOCK_ZONE.findall(text):
+        zone = ZoneInfo(ZONE_NAMES[name.casefold()])
+        local = reference.astimezone(zone)
+        candidate = local.replace(hour=int(hour) % 12 + (12 if meridiem.lower() == 'p' else 0),
+                                  minute=int(minute or 0), second=0, microsecond=0)
+        if len(name) == 3 and name.casefold() != 'gmt' and candidate.tzname().casefold() != name.casefold():
+            continue
+        moments.add(candidate)
+    return moments
+
+
+def same_event_name(observed, canonical):
+    observed = re.sub(r'\s*\(session \d+ of \d+\)\s*$', '', html.unescape(observed), flags=re.I)
+    observed, canonical = normalized(observed), normalized(canonical)
+    if observed == canonical:
+        return True
+    shorter, longer = sorted((observed, canonical), key=len)
+    return len(set(shorter.split()) - STOPWORDS) >= 4 and (longer.startswith(shorter + ' ') or longer.endswith(' ' + shorter))
+
+
+def metadata_objects(raw):
+    """Read bounded Schema.org Event and named calendar entries without running scripts."""
+    for match in re.finditer(r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', raw, re.I | re.S):
+        try:
+            value = json.loads(match[1])
+        except (ValueError, RecursionError):
+            continue
+        queue = value if isinstance(value, list) else [value]
+        for node in queue[:30]:
+            if isinstance(node, dict):
+                yield node
+                graph = node.get('@graph', [])
+                if isinstance(graph, list):
+                    yield from (item for item in graph[:80] if isinstance(item, dict))
+    for match in re.finditer(r'\{\s*"title"\s*:\s*"(?:[^"\\]|\\.)*"\s*,\s*"start"\s*:\s*"[^"]+"[^{}]{0,400}\}', raw):
+        try:
+            yield json.loads(match[0])
+        except ValueError:
+            continue
+
+
+def metadata_for_event(e, raw):
+    nodes = list(metadata_objects(raw))
+    organizations = {node['@id']: node.get('name') for node in nodes
+                     if isinstance(node.get('@id'), str) and isinstance(node.get('name'), str)}
+    matches = []
+    for node in nodes:
+        if node.get('startDate'):
+            types = node.get('@type', [])
+            types = [types] if isinstance(types, str) else types
+            if not isinstance(types, list) or not any(
+                    isinstance(kind, str) and kind.rsplit('/', 1)[-1].endswith('Event') for kind in types):
+                continue
+        elif node.get('allDay') is True or not node.get('end'):
+            continue
+        name = node.get('name') if node.get('startDate') else node.get('title')
+        start = node.get('startDate') or node.get('start')
+        if isinstance(name, str) and isinstance(start, str) and same_event_name(name, e['title']):
+            try:
+                when = dt(start)
+            except (TypeError, ValueError):
+                continue
+            organizer = node.get('organizer') or {}
+            organizer_name = (organizer.get('name') or organizations.get(str(organizer.get('@id', '')))) if isinstance(organizer, dict) else organizer
+            location = node.get('location') or {}
+            virtual = isinstance(location, dict) and (
+                location.get('@type') == 'VirtualLocation' or normalized(str(location.get('name', ''))) == 'virtual')
+            matches.append(dict(name=name, start=when, organizer=organizer_name, virtual=virtual,
+                                cancelled=str(node.get('eventStatus', '')).rstrip('/').split('/')[-1] in {'EventCancelled', 'EventPostponed'}))
+    return matches
+
+
+def event_scope(e, raw):
+    """On multi-item HTML listings, use the unique matching article rather than neighboring events."""
+    article_pattern = r'<article\b[^>]*>(.*?)</article>'
+    articles = re.findall(article_pattern, raw, re.I | re.S)
+    if len(articles) < 2:
+        return raw
+    title = normalized(e['title'])
+    matches = [article for article in articles if title in normalized(page_text(article))]
+    if len(matches) == 1:
+        return matches[0]
+    # Some event detail pages contain related-event cards but keep the primary
+    # event outside them. Only use that outer text when its heading names the event.
+    outside = re.sub(article_pattern, '', raw, flags=re.I | re.S)
+    headings = re.findall(r'<h1\b[^>]*>(.*?)</h1>', outside, re.I | re.S)
+    return outside if not matches and any(same_event_name(page_text(heading), e['title']) for heading in headings) else ''
+
 
 
 def title_matches(title, text):
@@ -218,11 +332,44 @@ def classify_page(result, e):
     elif status is None or not (200 <= status < 300):
         page['classification'] = 'inaccessible'
     else:
-        text = page_text(body)
-        page.update(title_match=title_matches(e['title'], text), date_match=current_claims(e, text)['date'], claims=current_claims(e, text),
-                    cancel_signal=bool(CANCEL_PATTERN.search(text)))
+        scoped = event_scope(e, body)
+        text = page_text(scoped)
+        claims = current_claims(e, text)
+        metadata = metadata_for_event(e, body)
+        start = dt(e['start_datetime'])
+        identity = title_matches(e['title'], text) or bool(metadata)
+        if not identity:
+            headings = re.findall(r'<(?:h1|title)\b[^>]*>(.*?)</(?:h1|title)>', scoped, re.I | re.S)
+            identity = claims['organizer'] and claims['date'] and any(
+                same_event_name(page_text(heading), e['title']) for heading in headings)
+        if identity:
+            for tag in re.findall(r'<time\b[^>]*>', scoped, re.I):
+                if not re.search(r'\bitemprop=["\']startDate["\']', tag, re.I):
+                    continue
+                instant = re.search(r'\bdatetime=["\']([^"\']+)["\']', tag, re.I)
+                if instant:
+                    try:
+                        metadata.append(dict(start=dt(instant[1]), organizer=None, virtual=False, cancelled=False))
+                    except (TypeError, ValueError):
+                        continue
+        matched = [item for item in metadata if item['start'] == start]
+        if matched:
+            claims.update(date=True, time=True, timezone=True)
+            claims['organizer'] |= any(normalized(str(item['organizer'] or '')) == normalized(e['organizer']) for item in matched)
+            claims['virtual'] |= any(item['virtual'] for item in matched)
+        conflict = None
+        if metadata and not matched:
+            # A visible schedule and a contradictory official timestamp require reconciliation.
+            conflict = 'conflicting_official_schedule' if claims['time'] and claims['timezone'] else 'material_structured_schedule_conflict'
+        structured_cancelled = any(item['cancelled'] for item in metadata)
+        page.update(title_match=identity, date_match=claims['date'], claims=claims,
+                    structured_starts=[item['start'].isoformat() for item in metadata],
+                    structured_conflict=conflict, structured_cancelled=structured_cancelled,
+                    cancel_signal=structured_cancelled or bool(CANCEL_PATTERN.search(text)))
         if page['cancel_signal']:
             page['classification'] = 'cancel_or_closed_signal'
+        elif page['structured_conflict']:
+            page['classification'] = page['structured_conflict']
         else:
             page['classification'] = 'confirmed' if page['title_match'] and all(page['claims'].values()) else 'reachable_unconfirmed'
             page['page_sha256'] = hashlib.sha256(body.encode()).hexdigest()
@@ -308,17 +455,18 @@ def inspect_live_page(e, fetcher, target, role, trusted_hosts):
         return page
     if not result['body'] or not (200 <= (page['status'] or 0) < 300):
         return page
-    text = page_text(result['body'])
+    scoped = event_scope(e, result['body'])
+    text = page_text(scoped)
     exact_title = bool(normalized(e['title'])) and normalized(e['title']) in normalized(text)
     page['exact_title'] = exact_title
-    page['event_cancelled'] = exact_title and bool(re.search(
+    page['event_cancelled'] = page.get('structured_cancelled', False) or (exact_title and bool(re.search(
         r'\b(?:this (?:event|webinar|session)|event) (?:has been |is )?cancel+ed\b|\bthis (?:event|webinar|session) has been postponed\b',
-        text, re.I))
+        text, re.I)))
     if exact_title:
         conflict = page_schedule_conflict(e, text)
         if conflict:
             page['classification'] = conflict
-    links = PageLinks(result['body'], page['final_url']).links
+    links = PageLinks(scoped, page['final_url']).links
     page['registration_links'] = [
         link for link, label in links if REGISTER_TEXT.search(label)
         or url(link) == url(editorial_registration_url(e))
@@ -333,7 +481,7 @@ def inspect_live_page(e, fetcher, target, role, trusted_hosts):
 
 def assess_pages(pages, original):
     conflict = next((page['classification'] for page in pages
-                     if page['classification'] in {'material_date_conflict', 'material_time_conflict'}), None)
+                     if page['classification'] in {'material_date_conflict', 'material_time_conflict', 'material_structured_schedule_conflict', 'conflicting_official_schedule'}), None)
     if conflict:
         return dict(classification=conflict, registration_access='unverified', fact_sources={})
     if any(page.get('event_cancelled') for page in pages):
@@ -352,7 +500,7 @@ def assess_pages(pages, original):
                 facts.setdefault(name, p['url'])
     primary = next(p for p in pages if p['role'] == 'registration')
     access = primary['classification']
-    linked = {url(link) for p in supportive if p['role'] in {'event', 'secondary'}
+    linked = {url(link) for p in supportive if p['role'] in {'event', 'secondary', 'replacement_event'}
               for link in p.get('registration_links', [])}
     destination = None
     usable_link = access in {'inaccessible', 'inaccessible_bot_or_auth'} or (
@@ -364,6 +512,18 @@ def assess_pages(pages, original):
                             and p['classification'] in {'confirmed', 'reachable_unconfirmed'}
                             and url(p['url']) in linked
                             and p.get('exact_title')), None)
+    if access == 'not_found' and not destination:
+        # A current, event-specific landing page with its own registration call to action
+        # is a usable route even when its separately inspected form is machine-blocked.
+        for page in supportive:
+            if page['role'] != 'replacement_event' or page['classification'] != 'confirmed':
+                continue
+            for form in pages:
+                if (form['role'] == 'alternative' and url(form['url']) in {url(link) for link in page.get('registration_links', [])}
+                        and form['classification'] in {'inaccessible', 'inaccessible_bot_or_auth', 'reachable_unconfirmed'}
+                        and (form['classification'] != 'reachable_unconfirmed' or url(form['final_url']) == url(form['url']))):
+                    destination = page['url']
+                    break
     complete = all(fact in facts for fact in FACTS)
     classification = ('confirmed' if complete and destination else
                       'registration_not_found' if access == 'not_found' else
@@ -373,21 +533,23 @@ def assess_pages(pages, original):
                 registration_destination=destination, fact_sources=facts, event_facts_confirmed=complete)
 
 
-def check_event(e, fetcher=fetch, checked_at=None, secondary_limit=3):
+def check_event(e, fetcher=fetch, checked_at=None, secondary_limit=3, proposed_event_pages=()):
     checked_at = checked_at or datetime.now(timezone.utc).isoformat(timespec='seconds')
     registration = editorial_registration_url(e)
     organizer_hosts = {host(e[k]) for k in ('event_url', 'organizer_url') if e.get(k)}
-    targets = [('registration', registration)]
+    targets = []
     if url(e['event_url']) != url(registration):
         targets.append(('event', e['event_url']))
+    targets.append(('registration', registration))
     pages = [inspect_live_page(e, fetcher, target, role, organizer_hosts | {host(target)})
              for role, target in targets]
     initial = assess_pages(pages, registration)
     final = initial
-    if initial['classification'] not in {'confirmed', 'cancel_or_closed_signal', 'material_date_conflict', 'material_time_conflict', 'event_cancelled'}:
+    if initial['classification'] not in {'confirmed', 'cancel_or_closed_signal', 'material_date_conflict', 'material_time_conflict', 'material_structured_schedule_conflict', 'conflicting_official_schedule', 'event_cancelled'}:
         # Discovery can nominate an official URL. Only freshly fetched content supplies facts.
-        candidates = [(link, 'secondary') for p in pages if p['role'] == 'event'
-                      for link in p.get('organizer_links', [])]
+        candidates = [(link, 'replacement_event') for link in proposed_event_pages]
+        candidates.extend((link, 'secondary') for p in pages if p['role'] == 'event'
+                      for link in p.get('organizer_links', []))
         candidates.extend((item['source_url'], 'secondary') for item in primary_evidence(e))
         if e.get('organizer_url'):
             candidates.append((e['organizer_url'], 'secondary'))
@@ -405,18 +567,18 @@ def check_event(e, fetcher=fetch, checked_at=None, secondary_limit=3):
             seen.add(url(link))
             page = inspect_live_page(e, fetcher, link, role, organizer_hosts | {host(link)})
             pages.append(page)
-            if role == 'secondary' and initial['registration_access'] == 'not_found' and page.get('exact_title'):
+            if role in {'secondary', 'replacement_event'} and initial['registration_access'] == 'not_found' and page.get('title_match'):
                 candidates[0:0] = [(candidate, 'alternative') for candidate in page.get('registration_links', [])]
             final = assess_pages(pages, registration)
-            if final['classification'] in {'confirmed', 'cancel_or_closed_signal', 'material_date_conflict', 'material_time_conflict', 'event_cancelled'}:
+            if final['classification'] in {'confirmed', 'cancel_or_closed_signal', 'material_date_conflict', 'material_time_conflict', 'material_structured_schedule_conflict', 'conflicting_official_schedule', 'event_cancelled'}:
                 break
     classified = final['classification']
     return dict(event_id=e['event_id'], record_key=check_key(e), checked_at=checked_at, **final,
                 initial_classification=initial['classification'],
                 verification_status=('verified' if classified == 'confirmed' else
-                                     'rejected' if classified in {'material_date_conflict', 'material_time_conflict', 'event_cancelled'} else 'needs_review'),
+                                     'rejected' if classified in {'material_date_conflict', 'material_time_conflict', 'material_structured_schedule_conflict', 'event_cancelled'} else 'needs_review'),
                 official_page_registration_recovery=(
-                    classified == 'confirmed' and pages[0]['classification'] in {'inaccessible', 'inaccessible_bot_or_auth'}
+                    classified == 'confirmed' and final['registration_access'] in {'inaccessible', 'inaccessible_bot_or_auth'}
                     and len({*final['fact_sources'].values()} - {registration}) > 0),
                 date_confirmed_on_page='date' in final['fact_sources'], pages=pages)
 
@@ -437,7 +599,7 @@ def assessed_check(e, check):
 
 
 REJECTION_CODES = {'event_started_or_past', 'not_live_virtual_or_hybrid', 'not_professionally_relevant',
-                   'registration_check:material_date_conflict', 'registration_check:material_time_conflict',
+                   'registration_check:material_date_conflict', 'registration_check:material_time_conflict', 'registration_check:material_structured_schedule_conflict',
                    'registration_check:event_cancelled'}
 
 
@@ -454,9 +616,10 @@ def registration_destination(e, check):
 def run_checks(root=ROOT, events=None, fetcher=fetch, checked_at=None):
     root = Path(root)
     checks = load_checks(root)
-    limit = min(5, max(0, load_config(root).get('secondary_verification_max_pages', 3)))
+    config = load_config(root)
+    limit = min(5, max(0, config.get('secondary_verification_max_pages', 3)))
     for e in events or []:
-        checks[e['event_id']] = check_event(e, fetcher, checked_at, limit)
+        checks[e['event_id']] = check_event(e, fetcher, checked_at, limit, config.get('proposed_official_event_pages', {}).get(e['event_id'], []))
     write(root / CHECKS_PATH, dict(sorted(checks.items())))
     return checks
 
