@@ -89,6 +89,8 @@ def packet_path(root, day):
 def read_current_packet(root, instant):
     packet = read(packet_path(root, instant.astimezone(CENTRAL).date()))
     payload = verify_input(packet, instant)
+    if payload.get('publication_pricing_policy') != 1:
+        raise ValueError('Editorial pricing policy changed; request fresh editorial input')
     if sha_file(root / 'data/canonical-events.json') != payload['source_versions']['canonical_sha256']:
         raise ValueError('Canonical data changed; request fresh editorial input')
     if payload['source_versions']['policy_sha256'] != {path: sha_file(root / path) for path in POLICY_PATHS}:

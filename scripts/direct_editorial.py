@@ -78,24 +78,6 @@ def open_intake_prs():
     return [json.loads(row) for row in rows.splitlines()]
 
 
-def exclude_unconfirmed_free_claims(payload):
-    """Keep unconfirmed pricing statements out of immutable caption blocks."""
-    free_claim = re.compile(r'\b(?:free|complimentary|no[- ]cost)\b', re.I)
-    excluded = [event for event in payload['events']
-                if event['price_label'] == 'Pricing not listed' and free_claim.search(event['summary'])]
-    if not excluded:
-        return payload
-    excluded_ids = {event['event_id'] for event in excluded}
-    events = [event for event in payload['events'] if event['event_id'] not in excluded_ids]
-    result = dict(payload, events=events, export_status='ready' if events else 'blocked',
-                  constraints=dict(payload['constraints'], required_event_count=len(events)),
-                  editorial_advisories=dict(payload['editorial_advisories'],
-                                           below_target=len(events) < payload['editorial_advisories']['target_min'],
-                                           excluded_unconfirmed_free_claims=sorted(excluded_ids)))
-    del result['editorial_input_sha256']
-    return dict(result, editorial_input_sha256=fingerprint(result))
-
-
 def prepare(root, instant, open_prs, fetcher=None):
     day = instant.astimezone(CENTRAL).date()
     if day.weekday() != 2:
@@ -121,7 +103,7 @@ def prepare(root, instant, open_prs, fetcher=None):
             run_checks(isolated, events, fetcher, instant.isoformat())
         if instant.astimezone(CENTRAL).date() != day:
             raise ValueError('Qualification crossed the editorial date boundary')
-        payload = exclude_unconfirmed_free_claims(build_input(isolated, day, instant.isoformat(), source))
+        payload = build_input(isolated, day, instant.isoformat(), source)
         if payload['export_status'] != 'ready':
             return dict(state, reason='No events qualified from current registration evidence')
         return dict(state, status='qualified', input=payload, registration_checks=read(isolated / CHECKS_PATH))

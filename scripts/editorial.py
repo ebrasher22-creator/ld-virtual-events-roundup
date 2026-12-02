@@ -6,10 +6,11 @@ Eddie's only recurring checkpoint is the final caption review and manual LinkedI
 from datetime import datetime, timezone, time as clock
 import hashlib
 import os
+import re
 import subprocess
 from pathlib import Path
 from pipeline import (ROOT, CENTRAL, read, write, dt, week, target, fingerprint, editorial_registration_url)
-from qualification import qualification, load_checks, load_config, pricing_label, CHECKS_PATH
+from qualification import qualification, load_checks, load_config, pricing_label, publication_price, CHECKS_PATH
 
 REPOSITORY = 'ebrasher22-creator/ld-virtual-events-roundup'
 WEEKDAYS = ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun')
@@ -40,20 +41,36 @@ def shorten(text, limit):
     return cut + '…'
 
 
-def render_event(e, description_limit=220, include_description=True):
+def publication_summary(e):
+    """Derive a factual description. The verified price belongs on the price line."""
+    summary = e['summary']
+    leading = re.match(r'^(?:free|complimentary|paid|no[- ]cost)\s+', summary, re.I)
+    if leading:
+        summary = summary[leading.end():]
+        summary = summary[:1].upper() + summary[1:]
+    price_claim = re.compile(
+        r'[$€£]\s*\d|\b(?:free|complimentary|no[- ](?:cost|charge))\b'
+        r'|\b(?:costs?|priced at|registration fee|admission fee|paid admission)\s+(?:is\s+)?\d',
+        re.I)
+    sentences = re.split(r'(?<=[.!?])\s+', summary)
+    kept = ' '.join(sentence for sentence in sentences if not price_claim.search(sentence))
+    return kept or 'See the organizer’s registration page for session details.'
+
+
+def render_event(e, description_limit=220, include_description=True, price=None):
     """Immutable fact block: title, host, Central date/time, pricing status, description, registration URL."""
-    detail = central_time(e) + ' | ' + pricing_label(e)
+    detail = central_time(e) + ' | ' + (price or pricing_label(e))
     if e['event_format'] == 'hybrid':
         detail += ' | Hybrid (virtual access)'
     lines = [e['title'], 'Hosted by ' + e['organizer'], detail]
     if include_description:
-        lines.append(shorten(e['summary'], description_limit))
+        lines.append(shorten(publication_summary(e), description_limit))
     lines.append(editorial_registration_url(e))
     return '\n'.join(lines)
 
 
-def render_events(events, description_limit=220, include_description=True):
-    return '\n\n'.join(render_event(e, description_limit, include_description) for e in events)
+def render_events(events, description_limit=220, include_description=True, prices=None):
+    return '\n\n'.join(render_event(e, description_limit, include_description, (prices or {}).get(e['event_id'])) for e in events)
 
 
 def build_caption(root, brand, label, body, intro, hashtags=True):
@@ -82,9 +99,11 @@ def evaluate_week(root, label, reference, expiry_reference):
             if dt(e['start_datetime']) <= expiry_reference and 'event_started_or_past' not in problems:
                 problems.append('event_started_or_past')
         check = checks.get(e['event_id'], {})
+        if publication_summary(e) != e['summary']:
+            warnings.append('original_pricing_language_omitted_from_description')
         outcomes.append(dict(event_id=e['event_id'], title=e['title'], eligible=not problems, problems=problems, warnings=warnings,
                              registration_check=check.get('classification', 'not_checked'), registration_checked_at=check.get('checked_at'),
-                             pricing_label=pricing_label(e), discovered_by=e.get('discovered_by')))
+                             pricing_label=publication_price(e, check), discovered_by=e.get('discovered_by')))
         if problems:
             excluded.append(dict(event_id=e['event_id'], title=e['title'], reason=problems[0], all_reasons=problems, assigned_week=e.get('roundup_week')))
         else:
@@ -108,6 +127,8 @@ def evaluate_week(root, label, reference, expiry_reference):
 
 def compose(root, brand, rules, label, included):
     """Fit the working budget, then the hard limit, shortening optional text before facts."""
+    checks = load_checks(root)
+    prices = {event['event_id']: publication_price(event, checks.get(event['event_id'], {})) for event in included}
     hard = rules['linkedin_max_characters']
     budget = rules.get('linkedin_target_characters', hard)
     long_desc = rules.get('description_max_characters', 220)
@@ -122,7 +143,7 @@ def compose(root, brand, rules, label, included):
     within_hard = None
     candidate = None
     for strategy, introduction, limit, describe, tags in attempts:
-        caption = build_caption(root, brand, label, render_events(included, limit, describe), introduction, tags)
+        caption = build_caption(root, brand, label, render_events(included, limit, describe, prices), introduction, tags)
         candidate = (strategy, caption, limit, describe)
         if len(caption) <= budget:
             within_hard = candidate
@@ -130,7 +151,7 @@ def compose(root, brand, rules, label, included):
         if within_hard is None and len(caption) <= hard:
             within_hard = candidate
     chosen = within_hard or candidate
-    compact = build_caption(root, brand, label, render_events(included, 90, True), short, False)
+    compact = build_caption(root, brand, label, render_events(included, 90, True, prices), short, False)
     return chosen, compact
 
 
@@ -183,13 +204,14 @@ def generate_week(root=ROOT, day=None, generated_at=None, *, submission=None, ed
     if os.environ.get('GITHUB_RUN_ID') and os.environ.get('GITHUB_REPOSITORY'):
         run_url = f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
     folder = root / 'weeks' / label
+    prices = {outcome['event_id']: outcome['pricing_label'] for outcome in outcomes}
     report = dict(roundup_identifier=label, as_of=day.isoformat(), generated_at=generated_at,
                   qualification_mode='automated_no_per_event_human_approval',
                   total_eligible_events_for_target_week=len(included), total_qualified_candidates=sum(o['eligible'] for o in outcomes),
-                  events_included=[dict(event_id=e['event_id'], title=e['title'], record_sha256=fingerprint(e), pricing_label=pricing_label(e)) for e in included],
+                  events_included=[dict(event_id=e['event_id'], title=e['title'], record_sha256=fingerprint(e), pricing_label=prices[e['event_id']]) for e in included],
                   events_excluded=excluded, qualification_outcomes=outcomes, unresolved_events=unresolved, event_warnings=event_warnings,
                   missing_optional_pricing=[dict(event_id=e['event_id'], title=e['title'], original_price_type=e['price_type'])
-                                            for e in included if pricing_label(e) == 'Pricing not listed'],
+                                            for e in included if prices[e['event_id']] == 'Pricing not listed'],
                   character_counts=dict(full=len(full), compact=len(compact), limit=hard, working_budget=budget), within_character_limit=within_limit,
                   caption_strategy=strategy, descriptions_included=described, editorial_author=author,
                   below_target=below_target, above_target=len(included) > rules['target_max'], target_min=rules['target_min'], target_max=rules['target_max'],

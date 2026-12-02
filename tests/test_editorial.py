@@ -466,17 +466,49 @@ class EditorialTests(unittest.TestCase):
         if output:
             write(output, dict(package=package, prepared=qualified, draft=draft))
 
-    def test_direct_editorial_excludes_unconfirmed_free_claim(self):
-        from direct_editorial import exclude_unconfirmed_free_claims
-        payload = dict(events=[dict(event_id='unconfirmed', summary='Free webinar', price_label='Pricing not listed'),
-                               dict(event_id='confirmed', summary='Free webinar', price_label='Free')],
-                       constraints={'required_event_count': 2}, editorial_advisories={'target_min': 2},
-                       export_status='ready', editorial_input_sha256='previous')
-        checked = exclude_unconfirmed_free_claims(payload)
-        self.assertEqual([e['event_id'] for e in checked['events']], ['confirmed'])
-        self.assertEqual(checked['constraints']['required_event_count'], 1)
-        self.assertTrue(checked['editorial_advisories']['below_target'])
-        self.assertNotEqual(checked['editorial_input_sha256'], payload['editorial_input_sha256'])
+    def test_pricing_uncertainty_keeps_event_and_both_captions_valid(self):
+        from direct_editorial import assemble, inspect_package
+        from editorial_input import build_input
+        from pipeline import fingerprint
+        from qualification import publication_price
+        from validate_work_caption import check_submission
+        day = date(2026, 11, 25)
+        now = datetime.fromisoformat(GENERATED_AT)
+        event = dict(self.e, summary='Free workshop about designing for learning transfer. Admission is complimentary.')
+        write(self.root / 'data/canonical-events.json', [event])
+        confirm(self.root)
+        original = (self.root / 'data/canonical-events.json').read_bytes()
+        payload = build_input(self.root, day, GENERATED_AT, 'a'*40)
+        self.assertEqual(payload['export_status'], 'ready')
+        item = payload['events'][0]
+        self.assertEqual(item['price_label'], 'Pricing not listed')
+        self.assertEqual(item['summary'], 'Workshop about designing for learning transfer.')
+        self.assertEqual(item['record_sha256'], fingerprint(event))
+        self.assertIn('original_pricing_language_omitted_from_description', payload['editorial_advisories']['pricing'][0]['warnings'])
+        text = f'{payload["required_heading"]}\n\nBring a transfer question.\n\n{item["required_fact_block"]}\n\nWhat would help?'
+        draft = dict(format_version=1, roundup_identifier=payload['roundup_identifier'],
+                     editorial_input_sha256=payload['editorial_input_sha256'], full_caption=text, compact_caption=text)
+        self.assertFalse(check_submission(payload, draft, payload))
+        prepared = dict(input=payload, registration_checks=read(self.root / CHECKS_PATH), status='qualified',
+                        source_commit='a'*40, roundup_identifier=payload['roundup_identifier'],
+                        editorial_date=day.isoformat(), intake={agent: {'issues': []} for agent in ['chatgpt', 'antigravity']})
+        package = assemble(prepared, draft, now)
+        self.assertEqual(inspect_package(package, now)['package_id'], package['package_id'])
+        folder = self.gen(day)
+        validate_output(self.root, day)
+        for name in ['linkedin-post.md', 'linkedin-post-compact.md']:
+            caption = (folder / name).read_text()
+            self.assertNotIn('complimentary', caption)
+            for fact in [event['title'], item['organizer'], 'CST', item['registration_url'], 'Pricing not listed']:
+                self.assertIn(fact, caption)
+        self.assertEqual((self.root / 'data/canonical-events.json').read_bytes(), original)
+        paid = dict(event, price_type='paid', cost=49, evidence=[dict(claim='price', source_url=event['event_url'], excerpt='Registration costs $49.')])
+        free = dict(event, price_type='free', cost=0, evidence=[dict(claim='price', source_url=event['event_url'], excerpt='Free webinar.')])
+        self.assertEqual(publication_price(paid, dict(classification='confirmed', pages=[dict(published_prices=['$ 49'])])), 'Paid: $49')
+        self.assertEqual(publication_price(free, dict(classification='confirmed', pages=[dict(free_confirmed=True)])), 'Free')
+        self.assertEqual(publication_price(free, dict(classification='confirmed', pages=[])), 'Pricing not listed')
+        write(self.root / 'data/canonical-events.json', [dict(event, conflict_flags=['start_datetime'])])
+        self.assertEqual(build_input(self.root, day, GENERATED_AT, 'a'*40)['export_status'], 'blocked')
 
     def test_cdt_and_cst_display(self):
         for timestamp, as_of, expected in [('2026-12-01T12:00:00-06:00', AS_OF, '12:00 PM CST'), ('2026-07-01T12:00:00-05:00', date(2026, 6, 24), '12:00 PM CDT')]:
