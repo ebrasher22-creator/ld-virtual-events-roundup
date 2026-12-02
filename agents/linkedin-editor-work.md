@@ -1,6 +1,6 @@
 # ChatGPT Work — historical LinkedIn editorial brief
 
-For current production transport, environment checks and automatic qualification, follow [the Cloud editorial prompt](chatgpt-editorial-cloud.md). This file retains the historical Work transport for audit and supplies the writing guidance.
+For current production transport, environment checks and automatic qualification, follow [the Cloud editorial prompt](chatgpt-editorial-cloud.md). This file documents the legacy Work exchange. For current production writing and version-specific blocks, use [the production editorial standards](production-editorial-standards.md).
 ## Mission and boundaries
 
 Turn the approved weekly collection into a useful, welcoming conversation with L&D professionals. Python/GitHub own eligibility, reconciliation, dates, approvals, week assignment and validation. You own the editorial framing. The deterministic Python caption is the fallback, not the creative brief to paraphrase mechanically.
