@@ -2,7 +2,7 @@
 import argparse
 from datetime import date, datetime, time as clock
 from pathlib import Path
-from pipeline import ROOT, CENTRAL, read, target, dt, editorial_registration_url, fingerprint
+from pipeline import ROOT, CENTRAL, read, target, dt, fingerprint
 from editorial import evaluate_week, sha_file, central_time, compose
 from qualification import CHECKS_PATH
 
@@ -48,7 +48,7 @@ def validate_output(root=ROOT, day=None):
         expected_text = {'full': chosen[1], 'compact': compact}
     else:
         raise ValueError('Unknown editorial author')
-    prices = {outcome['event_id']: outcome['pricing_label'] for outcome in outcomes}
+    outcomes_by_id = {outcome['event_id']: outcome for outcome in outcomes}
     for filename, key in [('linkedin-post.md', 'full'), ('linkedin-post-compact.md', 'compact')]:
         text = (folder / filename).read_text()
         if text != expected_text[key]:
@@ -57,7 +57,7 @@ def validate_output(root=ROOT, day=None):
             raise ValueError('Character count or limit mismatch')
         last = -1
         for e in expected:
-            for part in (e['title'], e['organizer'], editorial_registration_url(e), central_time(e), prices[e['event_id']]):
+            for part in (e['title'], e['organizer'], outcomes_by_id[e['event_id']]['registration_destination'], central_time(e), outcomes_by_id[e['event_id']]['pricing_label']):
                 if part not in text:
                     raise ValueError(f'Essential event detail missing for {e["event_id"]}: {part}')
             position = text.find(e['title'])

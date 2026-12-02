@@ -1,0 +1,1749 @@
+{
+  "audit": [
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_06d8e0fb6a957083",
+        "fact_sources": {},
+        "initial_verification": "conflicting_official_schedule",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:conflicting_official_schedule"
+        ],
+        "registration_access": "unverified",
+        "registration_check": "conflicting_official_schedule",
+        "registration_checked_at": "2026-12-02T15:23:10+00:00",
+        "registration_destination": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+        "secondary_recovery": false,
+        "title": "Book Club: From Skill Maps to Skill Building: A Conversation with Julie Dirksen",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page",
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_06d8e0fb6a957083",
+        "fact_sources": {
+          "time": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+          "timezone": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+          "title": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+          "virtual": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:48+00:00",
+        "registration_destination": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+        "secondary_recovery": true,
+        "title": "Book Club: From Skill Maps to Skill Building: A Conversation with Julie Dirksen",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page",
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      "event_id": "evt_06d8e0fb6a957083",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": false,
+            "organizer": false,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "conflicting_official_schedule",
+          "date_match": false,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+          "organizer_links": [
+            "https://www.ispringsolutions.com/webinars",
+            "https://www.ispringsolutions.com/webinars"
+          ],
+          "registration_links": [],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": "conflicting_official_schedule",
+          "structured_starts": [
+            "2026-12-10T12:00:00-06:00"
+          ],
+          "title_match": true,
+          "url": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_2bae39de5942e450",
+        "fact_sources": {},
+        "initial_verification": "conflicting_official_schedule",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:conflicting_official_schedule"
+        ],
+        "registration_access": "unverified",
+        "registration_check": "conflicting_official_schedule",
+        "registration_checked_at": "2026-12-02T15:23:10+00:00",
+        "registration_destination": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+        "secondary_recovery": false,
+        "title": "From Strategy to Action: How to Implement Skill Development Plans That Actually Work",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page",
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_2bae39de5942e450",
+        "fact_sources": {
+          "time": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+          "timezone": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+          "title": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+          "virtual": "https://www.ispringsolutions.com/webinars/from-strategy-to-action"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:53+00:00",
+        "registration_destination": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+        "secondary_recovery": true,
+        "title": "From Strategy to Action: How to Implement Skill Development Plans That Actually Work",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page",
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      "event_id": "evt_2bae39de5942e450",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": false,
+            "organizer": false,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "conflicting_official_schedule",
+          "date_match": false,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+          "organizer_links": [
+            "https://www.ispringsolutions.com/webinars",
+            "https://www.ispringsolutions.com/webinars"
+          ],
+          "registration_links": [],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": "conflicting_official_schedule",
+          "structured_starts": [
+            "2026-12-10T11:00:00-06:00"
+          ],
+          "title_match": true,
+          "url": "https://www.ispringsolutions.com/webinars/from-strategy-to-action"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "chatgpt"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_3f8c80131f5d4564",
+        "fact_sources": {
+          "date": "https://www.a2atd.org/event-6853470",
+          "organizer": "https://www.a2atd.org/event-6853470",
+          "time": "https://www.a2atd.org/event-6853470",
+          "timezone": "https://www.a2atd.org/event-6853470",
+          "title": "https://www.a2atd.org/event-6853470",
+          "virtual": "https://www.a2atd.org/event-6853470"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Paid: $20.00",
+        "problems": [],
+        "registration_access": "confirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:16+00:00",
+        "registration_destination": "https://www.a2atd.org/event-6853470/Registration",
+        "secondary_recovery": false,
+        "title": "Human Skills at Work: Employee Learning Week Virtual Series",
+        "verification_status": "verified",
+        "warnings": []
+      },
+      "before": {
+        "discovered_by": [
+          "chatgpt"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_3f8c80131f5d4564",
+        "fact_sources": {
+          "date": "https://www.a2atd.org/event-6853470",
+          "organizer": "https://www.a2atd.org/event-6853470",
+          "time": "https://www.a2atd.org/event-6853470",
+          "timezone": "https://www.a2atd.org/event-6853470",
+          "title": "https://www.a2atd.org/event-6853470",
+          "virtual": "https://www.a2atd.org/event-6853470"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Paid: $20.00",
+        "problems": [],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T14:47:54+00:00",
+        "registration_destination": "https://www.a2atd.org/event-6853470/Registration",
+        "secondary_recovery": false,
+        "title": "Human Skills at Work: Employee Learning Week Virtual Series",
+        "verification_status": "verified",
+        "warnings": [
+          "registration_access:reachable_unconfirmed"
+        ]
+      },
+      "event_id": "evt_3f8c80131f5d4564",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": false,
+          "final_url": "https://www.a2atd.org/event-6853470",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.a2atd.org/events"
+          ],
+          "page_sha256": "6d06ce55f9a8a2bb9b087267572429b139386349ee77385577e913a58947d8f4",
+          "published_prices": [
+            "$15.00",
+            "$20.00",
+            "$10",
+            "$15",
+            "$20"
+          ],
+          "registration_links": [
+            "https://www.a2atd.org/event-6853470/Registration"
+          ],
+          "role": "event",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [
+            "2026-12-08T17:00:00+00:00",
+            "2026-12-09T17:00:00+00:00",
+            "2026-12-10T17:00:00+00:00"
+          ],
+          "title_match": true,
+          "url": "https://www.a2atd.org/event-6853470"
+        },
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": false,
+          "final_url": "https://www.a2atd.org/event-6853470/Registration",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.a2atd.org/events"
+          ],
+          "page_sha256": "32491d0e4d61da4fbb5d1e290ab799dd01b5233a092568db78e86b52000dd90d",
+          "published_prices": [],
+          "registration_links": [],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [
+            "2026-12-08T17:00:00+00:00",
+            "2026-12-09T17:00:00+00:00",
+            "2026-12-10T17:00:00+00:00"
+          ],
+          "title_match": true,
+          "url": "https://www.a2atd.org/event-6853470/Registration"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "chatgpt"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_439acdda2cad11eb",
+        "fact_sources": {
+          "date": "https://tdmaryland.org/event-6907191",
+          "organizer": "https://tdmaryland.org/event-6907191",
+          "time": "https://tdmaryland.org/event-6907191",
+          "timezone": "https://tdmaryland.org/event-6907191",
+          "title": "https://tdmaryland.org/event-6907191",
+          "virtual": "https://tdmaryland.org/event-6907191"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "confirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:16+00:00",
+        "registration_destination": "https://tdmaryland.org/event-6907191/Registration",
+        "secondary_recovery": false,
+        "title": "Employee Learning Week (ELW) - From Learning to Skills: Leidos' Journey Toward a Skills-Based Organization",
+        "verification_status": "verified",
+        "warnings": [
+          "pricing_not_listed"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "chatgpt"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_439acdda2cad11eb",
+        "fact_sources": {
+          "date": "https://tdmaryland.org/event-6907191/Registration",
+          "organizer": "https://tdmaryland.org/event-6907191/Registration",
+          "time": "https://tdmaryland.org/event-6907191/Registration",
+          "title": "https://tdmaryland.org/event-6907191/Registration",
+          "virtual": "https://tdmaryland.org/event-6907191/Registration"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:54+00:00",
+        "registration_destination": "https://tdmaryland.org/event-6907191/Registration",
+        "secondary_recovery": true,
+        "title": "Employee Learning Week (ELW) - From Learning to Skills: Leidos' Journey Toward a Skills-Based Organization",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed"
+        ]
+      },
+      "event_id": "evt_439acdda2cad11eb",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://tdmaryland.org/event-6907191",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://tdmaryland.org/events",
+            "https://tdmaryland.org/events"
+          ],
+          "page_sha256": "78804f2ab4d4a638b71005ffd9741cec13f4670437c750757c64e5fdf457c538",
+          "published_prices": [
+            "$5.00"
+          ],
+          "registration_links": [
+            "https://tdmaryland.org/event-6907191/Registration"
+          ],
+          "role": "event",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [
+            "2026-12-09T17:00:00+00:00"
+          ],
+          "title_match": true,
+          "url": "https://tdmaryland.org/event-6907191"
+        },
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://tdmaryland.org/event-6907191/Registration",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://tdmaryland.org/events",
+            "https://tdmaryland.org/events",
+            "https://tdmaryland.org/event-6907191"
+          ],
+          "page_sha256": "261884253fc209dcc0b16a74506fb218086ee9bc7b73aa72c43bd12d1b47e078",
+          "published_prices": [],
+          "registration_links": [],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [
+            "2026-12-09T17:00:00+00:00"
+          ],
+          "title_match": true,
+          "url": "https://tdmaryland.org/event-6907191/Registration"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_44884d2b16e7d1bb",
+        "fact_sources": {
+          "date": "https://www.trainingmagnetwork.com/events/4661",
+          "organizer": "https://www.trainingmagnetwork.com/events/4661",
+          "time": "https://www.trainingmagnetwork.com/events/4661",
+          "timezone": "https://www.trainingmagnetwork.com/events/4661",
+          "title": "https://www.trainingmagnetwork.com/events/4661",
+          "virtual": "https://www.trainingmagnetwork.com/events/4661"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "confirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:16+00:00",
+        "registration_destination": "https://www.trainingmagnetwork.com/events/4661",
+        "secondary_recovery": false,
+        "title": "Untrain Your Brain: Breaking Bad L&D Thinking Habits",
+        "verification_status": "verified",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_44884d2b16e7d1bb",
+        "fact_sources": {
+          "date": "https://www.trainingmagnetwork.com/events/4661",
+          "organizer": "https://www.trainingmagnetwork.com/events/4661",
+          "time": "https://www.trainingmagnetwork.com/events/4661",
+          "title": "https://www.trainingmagnetwork.com/events/4661",
+          "virtual": "https://www.trainingmagnetwork.com/events/4661"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:54+00:00",
+        "registration_destination": "https://www.trainingmagnetwork.com/events/4661",
+        "secondary_recovery": true,
+        "title": "Untrain Your Brain: Breaking Bad L&D Thinking Habits",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page"
+        ]
+      },
+      "event_id": "evt_44884d2b16e7d1bb",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.trainingmagnetwork.com/events/4661",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.trainingmagnetwork.com/calendar",
+            "https://www.trainingmagnetwork.com/calendar",
+            "https://www.trainingmagnetwork.com/all_resources/event_category/666",
+            "https://www.trainingmagnetwork.com/calendar"
+          ],
+          "page_sha256": "2f346d8a2d5638caad0780597277570027f86d5c20fc3bcd360e7bb8ca5018e1",
+          "published_prices": [
+            "$0"
+          ],
+          "registration_links": [
+            "https://www.trainingmagnetwork.com/login?event_id=4661",
+            "https://www.trainingmagnetwork.com/login?event_id=4661",
+            "https://www.trainingmagnetwork.com/login?event_id=4661"
+          ],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [],
+          "title_match": true,
+          "url": "https://www.trainingmagnetwork.com/events/4661"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_74e19fe02447bf5c",
+        "fact_sources": {
+          "date": "https://www.trainingmagnetwork.com/events/4606",
+          "organizer": "https://www.trainingmagnetwork.com/events/4606",
+          "time": "https://www.trainingmagnetwork.com/events/4606",
+          "timezone": "https://www.trainingmagnetwork.com/events/4606",
+          "title": "https://www.trainingmagnetwork.com/events/4606",
+          "virtual": "https://www.trainingmagnetwork.com/events/4606"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "confirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:16+00:00",
+        "registration_destination": "https://www.trainingmagnetwork.com/events/4606",
+        "secondary_recovery": false,
+        "title": "Expect a Lot, Care a Lot. - How 6 Critical Practices Create High-Performing Teams - Exclusive Discussion with the Authors",
+        "verification_status": "verified",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_74e19fe02447bf5c",
+        "fact_sources": {
+          "date": "https://www.trainingmagnetwork.com/events/4606",
+          "organizer": "https://www.trainingmagnetwork.com/events/4606",
+          "time": "https://www.trainingmagnetwork.com/events/4606",
+          "title": "https://www.trainingmagnetwork.com/events/4606",
+          "virtual": "https://www.trainingmagnetwork.com/events/4606"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:54+00:00",
+        "registration_destination": "https://www.trainingmagnetwork.com/events/4606",
+        "secondary_recovery": true,
+        "title": "Expect a Lot, Care a Lot. - How 6 Critical Practices Create High-Performing Teams - Exclusive Discussion with the Authors",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page"
+        ]
+      },
+      "event_id": "evt_74e19fe02447bf5c",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.trainingmagnetwork.com/events/4606",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.trainingmagnetwork.com/calendar",
+            "https://www.trainingmagnetwork.com/calendar",
+            "https://www.trainingmagnetwork.com/all_resources/event_category/666",
+            "https://www.trainingmagnetwork.com/calendar"
+          ],
+          "page_sha256": "0d2dcc2b4f6f95a77dab008462188dd465f1be96753ac8b227d4f8d61ee18714",
+          "published_prices": [
+            "$0"
+          ],
+          "registration_links": [
+            "https://www.trainingmagnetwork.com/login?event_id=4606",
+            "https://www.trainingmagnetwork.com/login?event_id=4606",
+            "https://www.trainingmagnetwork.com/login?event_id=4606"
+          ],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [],
+          "title_match": true,
+          "url": "https://www.trainingmagnetwork.com/events/4606"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_795eb4062bad97ab",
+        "fact_sources": {
+          "date": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+          "organizer": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+          "time": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+          "timezone": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+          "title": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+          "virtual": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:16+00:00",
+        "registration_destination": "https://events.ringcentral.com/events/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning",
+        "secondary_recovery": false,
+        "title": "Where Does Your Organization Stand on AI? A Benchmark of AI Maturity and Learning",
+        "verification_status": "verified",
+        "warnings": [
+          "registration_access:reachable_unconfirmed",
+          "pricing_not_listed"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_795eb4062bad97ab",
+        "fact_sources": {
+          "organizer": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+          "time": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+          "title": "https://events.ringcentral.com/events/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning",
+          "virtual": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:54+00:00",
+        "registration_destination": "https://events.ringcentral.com/events/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning",
+        "secondary_recovery": true,
+        "title": "Where Does Your Organization Stand on AI? A Benchmark of AI Maturity and Learning",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed"
+        ]
+      },
+      "event_id": "evt_795eb4062bad97ab",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.chieflearningofficer.com/events",
+            "https://www.chieflearningofficer.com/events/",
+            "https://www.chieflearningofficer.com/events/",
+            "https://www.chieflearningofficer.com/events/month/",
+            "https://www.chieflearningofficer.com/events/",
+            "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261208T120000/20261208T130000&text=Where%20Does%20Your%20Organization%20Stand%20on%20AI%3F%20A%20Benchmark%20of%20AI%20Maturity%20and%20Learning&details=AI+Adoption+amongst+Incumbents+and+non-AI-Native+organizations+varies+between+those+just+getting+started%2C+to+named+ownership+of+internal+tools.+However%2C+in+a+rapidly+changing+business+environment%2C+most+organizations+we+studied+are+still+trying+to+understand+how+best+to+govern%2C+scale%2C+and+demonstrate+the+ROI+on+their+investment+in+AI.Join+us+for+a+60-minute+session+built+on+original+Degreed+benchmark+research+into+how+organizations+are+deploying+AI%2C+how+they+operate+it%2C+and+how+they+are+learning+their+way+into+it.+You+will+see+where+organizations+actually+fall+on+the+AI+maturity+matrix%2C+what+the+leaders+do+differently+when+it+comes+to+upskilling+and+tooling%2C+and+the+specific+next+move+that+gets+you+to+the+next+level%2C+wherever+you+are+today.What+we+will+cover%3A-Where+organizations+fall+across+AI+deployment+scope%2C+operating+model%2C+and+published+ROI%2C+and+why+naming+AI+leadership+or+deploying+tools+is+no+longer+the+differentiator-How+AI+leaders+learn+differently%2C+includin+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fwww.chieflearningofficer.com%2Fevent%2Fwhere-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning%2F%29&location=Webinar&trp=false&ctz=America/New_York&sprop=website:https://www.chieflearningofficer.com",
+            "https://www.chieflearningofficer.com/events/category/clo-webinar/",
+            "https://events.ringcentral.com/events/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning?utm_source=CLO&utm_campaign=CLOWeb",
+            "https://www.chieflearningofficer.com/events/month/",
+            "https://www.chieflearningofficer.com/events/",
+            "https://www.chieflearningofficer.com/events/month/"
+          ],
+          "page_sha256": "2e2a16cc5a01777bad6df257d2c3b6d79dc8902643accc06c9a3545571308f53",
+          "published_prices": [],
+          "registration_links": [
+            "https://events.chieflearningofficer.com/2024-chief-learning-officer-symposium",
+            "https://www.chieflearningofficer.com/#subscribe",
+            "https://events.ringcentral.com/events/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning?utm_source=CLO&utm_campaign=CLOWeb"
+          ],
+          "role": "event",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [
+            "2026-12-08T12:00:00-05:00"
+          ],
+          "title_match": true,
+          "url": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/"
+        },
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": false,
+            "organizer": false,
+            "time": false,
+            "timezone": false,
+            "virtual": false
+          },
+          "classification": "reachable_unconfirmed",
+          "date_match": false,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://events.ringcentral.com/events/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/registration",
+          "free_confirmed": false,
+          "organizer_links": [],
+          "page_sha256": "b3c76227e9fc62508cb6552006d41de547498c550b699d5e225ad7b052d69057",
+          "published_prices": [],
+          "registration_links": [],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [],
+          "title_match": true,
+          "url": "https://events.ringcentral.com/events/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_8942212b7a1d9bdd",
+        "fact_sources": {
+          "date": "https://www.docebo.com/events/",
+          "organizer": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+          "time": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+          "timezone": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+          "title": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+          "virtual": "https://www.docebo.com/events/"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:16+00:00",
+        "registration_destination": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+        "secondary_recovery": false,
+        "title": "L&D's Future in an AI World",
+        "verification_status": "verified",
+        "warnings": [
+          "registration_access:reachable_unconfirmed",
+          "pricing_not_listed"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_8942212b7a1d9bdd",
+        "fact_sources": {
+          "organizer": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+          "time": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+          "timezone": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+          "title": "https://webinar.docebo.com/ld-future-in-an-ai-world"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:55+00:00",
+        "registration_destination": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+        "secondary_recovery": true,
+        "title": "L&D's Future in an AI World",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed"
+        ]
+      },
+      "event_id": "evt_8942212b7a1d9bdd",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": false,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": false
+          },
+          "classification": "reachable_unconfirmed",
+          "date_match": false,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+          "free_confirmed": false,
+          "organizer_links": [],
+          "page_sha256": "efab97f5705faa0647e1dabcb2912478a62097562bbda580105303221f621baf",
+          "published_prices": [],
+          "registration_links": [],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [],
+          "title_match": true,
+          "url": "https://webinar.docebo.com/ld-future-in-an-ai-world"
+        },
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": false,
+            "timezone": false,
+            "virtual": true
+          },
+          "classification": "reachable_unconfirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.docebo.com/events/",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.docebo.com/events/",
+            "https://webinar.docebo.com/ld-future-in-an-ai-world",
+            "https://www.docebo.com/events/"
+          ],
+          "page_sha256": "51e8cb314efc0dfbb60b509b6c18a6682877dce974ca40fc1785b862dd511118",
+          "published_prices": [],
+          "registration_links": [
+            "https://webinar.docebo.com/ld-future-in-an-ai-world"
+          ],
+          "role": "replacement_event",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [],
+          "title_match": true,
+          "url": "https://www.docebo.com/events/"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "chatgpt"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_a63bc389a99b233d",
+        "fact_sources": {
+          "date": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "organizer": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "time": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "timezone": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "title": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "virtual": "https://www.leadstrat.com/services/facilitation-webinars/"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:16+00:00",
+        "registration_destination": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+        "secondary_recovery": false,
+        "title": "Intro to Facilitating Groups: The Basics",
+        "verification_status": "verified",
+        "warnings": [
+          "registration_access:reachable_unconfirmed",
+          "pricing_not_listed"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "chatgpt"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_a63bc389a99b233d",
+        "fact_sources": {
+          "date": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "organizer": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "time": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "timezone": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "title": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+          "virtual": "https://www.leadstrat.com/services/facilitation-webinars/"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T14:47:55+00:00",
+        "registration_destination": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+        "secondary_recovery": false,
+        "title": "Intro to Facilitating Groups: The Basics",
+        "verification_status": "verified",
+        "warnings": [
+          "registration_access:reachable_unconfirmed",
+          "pricing_not_listed"
+        ]
+      },
+      "event_id": "evt_a63bc389a99b233d",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "free_confirmed": true,
+          "organizer_links": [],
+          "page_sha256": "eee85d2c3c26b54aa59de3c646b87a84ecd62a91162d48ae51b3d19644beefb0",
+          "published_prices": [],
+          "registration_links": [
+            "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c?utm_source=website&utm_medium=referral&utm_campaign=webinar-ef"
+          ],
+          "role": "event",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [
+            "2026-12-10T13:00:00-05:00"
+          ],
+          "title_match": true,
+          "url": "https://www.leadstrat.com/services/facilitation-webinars/"
+        },
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": false,
+            "organizer": false,
+            "time": false,
+            "timezone": false,
+            "virtual": false
+          },
+          "classification": "reachable_unconfirmed",
+          "date_match": false,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+          "free_confirmed": false,
+          "organizer_links": [],
+          "page_sha256": "73bdf6e9b83a7cc0aef3fcaff9cadfc5b7ed9581a806c1b48138563d44700bb3",
+          "published_prices": [],
+          "registration_links": [],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [],
+          "title_match": true,
+          "url": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_b4ff72d56a071013",
+        "fact_sources": {},
+        "initial_verification": "material_structured_schedule_conflict",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:material_structured_schedule_conflict"
+        ],
+        "registration_access": "unverified",
+        "registration_check": "material_structured_schedule_conflict",
+        "registration_checked_at": "2026-12-02T15:23:17+00:00",
+        "registration_destination": "https://www.learningguild.com/online-conferences/",
+        "secondary_recovery": false,
+        "title": "Everyday Tools in Learning Development Online Conference",
+        "verification_status": "rejected",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page",
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_b4ff72d56a071013",
+        "fact_sources": {
+          "organizer": "https://www.learningguild.com/online-conferences/",
+          "timezone": "https://www.learningguild.com/online-conferences/",
+          "title": "https://www.learningguild.com/online-conferences/",
+          "virtual": "https://www.learningguild.com/online-conferences/"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:56+00:00",
+        "registration_destination": "https://www.learningguild.com/online-conferences/",
+        "secondary_recovery": true,
+        "title": "Everyday Tools in Learning Development Online Conference",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page",
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      "event_id": "evt_b4ff72d56a071013",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": false,
+            "organizer": true,
+            "time": false,
+            "timezone": false,
+            "virtual": true
+          },
+          "classification": "material_structured_schedule_conflict",
+          "date_match": false,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.learningguild.com/online-conferences",
+          "organizer_links": [
+            "https://www.learningguild.com/category/online-events-archive",
+            "https://www.learningguild.com/events/",
+            "https://www.learningguild.com/webinars",
+            "https://www.learningguild.com/event/everyday-tools-in-learning-development-online-conference",
+            "https://www.learningguild.com/events/list/?pagename=online-conferences&shortcode=e3679ed1&eventDisplay=past",
+            "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.learningguild.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist%26tribe_events_cat%3Dvirtual-conferences"
+          ],
+          "registration_links": [
+            "https://www.learningguild.com/online-conferences",
+            "https://www.learningguild.com/event/everyday-tools-in-learning-development-online-conference#tribe-tickets__tickets-form"
+          ],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": "material_structured_schedule_conflict",
+          "structured_starts": [
+            "2026-12-09T11:25:00-05:00"
+          ],
+          "title_match": true,
+          "url": "https://www.learningguild.com/online-conferences/"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_cd3942b69741d1ba",
+        "fact_sources": {
+          "date": "https://www.trainingmagnetwork.com/events/4631",
+          "organizer": "https://www.trainingmagnetwork.com/events/4631",
+          "time": "https://www.trainingmagnetwork.com/events/4631",
+          "timezone": "https://www.trainingmagnetwork.com/events/4631",
+          "title": "https://www.trainingmagnetwork.com/events/4631",
+          "virtual": "https://www.trainingmagnetwork.com/events/4631"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "confirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:17+00:00",
+        "registration_destination": "https://www.trainingmagnetwork.com/events/4631",
+        "secondary_recovery": false,
+        "title": "Year-End Playbook: A Roadmap for Finishing Strong and Starting Right with Your Team",
+        "verification_status": "verified",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_cd3942b69741d1ba",
+        "fact_sources": {
+          "date": "https://www.trainingmagnetwork.com/events/4631",
+          "organizer": "https://www.trainingmagnetwork.com/events/4631",
+          "time": "https://www.trainingmagnetwork.com/events/4631",
+          "title": "https://www.trainingmagnetwork.com/events/4631",
+          "virtual": "https://www.trainingmagnetwork.com/events/4631"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:56+00:00",
+        "registration_destination": "https://www.trainingmagnetwork.com/events/4631",
+        "secondary_recovery": true,
+        "title": "Year-End Playbook: A Roadmap for Finishing Strong and Starting Right with Your Team",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page"
+        ]
+      },
+      "event_id": "evt_cd3942b69741d1ba",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.trainingmagnetwork.com/events/4631",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.trainingmagnetwork.com/calendar",
+            "https://www.trainingmagnetwork.com/calendar",
+            "https://www.trainingmagnetwork.com/all_resources/event_category/666",
+            "https://www.trainingmagnetwork.com/calendar"
+          ],
+          "page_sha256": "53a461cd16cd6d21a7ac0f9bbbb3ba98d515f82a1f2df3639f13f81a69fb47a3",
+          "published_prices": [
+            "$0"
+          ],
+          "registration_links": [
+            "https://www.trainingmagnetwork.com/login?event_id=4631",
+            "https://www.trainingmagnetwork.com/login?event_id=4631",
+            "https://www.trainingmagnetwork.com/login?event_id=4631"
+          ],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [],
+          "title_match": true,
+          "url": "https://www.trainingmagnetwork.com/events/4631"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity",
+          "chatgpt"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_e0b524ff4f54cdb8",
+        "fact_sources": {
+          "date": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "organizer": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "time": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "timezone": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "title": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "virtual": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "confirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:17+00:00",
+        "registration_destination": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+        "secondary_recovery": false,
+        "title": "The Learning Business Playbook: Content, AI, and Revenue in One Strategy",
+        "verification_status": "verified",
+        "warnings": [
+          "description_variants_between_agents (canonical description used)",
+          "pricing_not_listed"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity",
+          "chatgpt"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_e0b524ff4f54cdb8",
+        "fact_sources": {
+          "organizer": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "time": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "timezone": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "title": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "virtual": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:56+00:00",
+        "registration_destination": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+        "secondary_recovery": false,
+        "title": "The Learning Business Playbook: Content, AI, and Revenue in One Strategy",
+        "verification_status": "needs_review",
+        "warnings": [
+          "description_variants_between_agents (canonical description used)",
+          "pricing_not_listed"
+        ]
+      },
+      "event_id": "evt_e0b524ff4f54cdb8",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.learningguild.com/category/online-events-archive",
+            "https://www.learningguild.com/events/",
+            "https://www.learningguild.com/webinars",
+            "https://www.learningguild.com/events/"
+          ],
+          "page_sha256": "cf98e7a2bbde6254b6327eda73e1420cd77b92918edf096b9b0b1e667e9472f7",
+          "published_prices": [],
+          "registration_links": [],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [
+            "2026-12-08T13:00:00-05:00"
+          ],
+          "title_match": true,
+          "url": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_e3e004030434ca69",
+        "fact_sources": {
+          "date": "https://www.trainingmagnetwork.com/events/4660",
+          "organizer": "https://www.trainingmagnetwork.com/events/4660",
+          "time": "https://www.trainingmagnetwork.com/events/4660",
+          "timezone": "https://www.trainingmagnetwork.com/events/4660",
+          "title": "https://www.trainingmagnetwork.com/events/4660",
+          "virtual": "https://www.trainingmagnetwork.com/events/4660"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "confirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:18+00:00",
+        "registration_destination": "https://www.trainingmagnetwork.com/events/4660",
+        "secondary_recovery": false,
+        "title": "AI Made Course Building Easy. Now What?",
+        "verification_status": "verified",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_e3e004030434ca69",
+        "fact_sources": {
+          "date": "https://www.trainingmagnetwork.com/events/4660",
+          "organizer": "https://www.trainingmagnetwork.com/events/4660",
+          "time": "https://www.trainingmagnetwork.com/events/4660",
+          "title": "https://www.trainingmagnetwork.com/events/4660",
+          "virtual": "https://www.trainingmagnetwork.com/events/4660"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:57+00:00",
+        "registration_destination": "https://www.trainingmagnetwork.com/events/4660",
+        "secondary_recovery": true,
+        "title": "AI Made Course Building Easy. Now What?",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "canonical_price_not_confirmed_on_current_page"
+        ]
+      },
+      "event_id": "evt_e3e004030434ca69",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://www.trainingmagnetwork.com/events/4660",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.trainingmagnetwork.com/calendar",
+            "https://www.trainingmagnetwork.com/calendar",
+            "https://www.trainingmagnetwork.com/all_resources/event_category/666",
+            "https://www.trainingmagnetwork.com/calendar"
+          ],
+          "page_sha256": "4ee4c8ad3edba8df4c2f4145191f476e01500485feaeb83c1606314b93c7cf42",
+          "published_prices": [
+            "$0"
+          ],
+          "registration_links": [
+            "https://www.trainingmagnetwork.com/login?event_id=4660",
+            "https://www.trainingmagnetwork.com/login?event_id=4660",
+            "https://www.trainingmagnetwork.com/login?event_id=4660"
+          ],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [],
+          "title_match": true,
+          "url": "https://www.trainingmagnetwork.com/events/4660"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "chatgpt",
+          "gemini"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_fb9c960a4c6a704d",
+        "fact_sources": {
+          "date": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "organizer": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "time": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "timezone": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "title": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "virtual": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
+        },
+        "initial_verification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "confirmed",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:20+00:00",
+        "registration_destination": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+        "secondary_recovery": false,
+        "title": "AI in the Flow of Work: How L&D Professionals Are Working Alongside AI",
+        "verification_status": "verified",
+        "warnings": [
+          "description_variants_between_agents (canonical description used)",
+          "alternate_registration_destination_reported (canonical destination confirmed live)",
+          "pricing_not_listed"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "chatgpt",
+          "gemini"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_fb9c960a4c6a704d",
+        "fact_sources": {
+          "organizer": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "time": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "timezone": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "title": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "virtual": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
+        },
+        "initial_verification": "event_details_unconfirmed",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:event_details_unconfirmed"
+        ],
+        "registration_access": "reachable_unconfirmed",
+        "registration_check": "event_details_unconfirmed",
+        "registration_checked_at": "2026-12-02T14:47:58+00:00",
+        "registration_destination": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+        "secondary_recovery": true,
+        "title": "AI in the Flow of Work: How L&D Professionals Are Working Alongside AI",
+        "verification_status": "needs_review",
+        "warnings": [
+          "description_variants_between_agents (canonical description used)",
+          "pricing_not_listed"
+        ]
+      },
+      "event_id": "evt_fb9c960a4c6a704d",
+      "pages": [
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": true,
+          "final_url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+          "free_confirmed": false,
+          "organizer_links": [],
+          "page_sha256": "c2b7f2a790fd98366d430e4a71048916a81a8517d0045149dbfb29aa50c00fd0",
+          "published_prices": [],
+          "registration_links": [
+            "https://events.zoom.us/ev/AndQ68MIyHT4Ce2VYC2NvGZtgQgMM0rujOxq7WmqQ7bptPp7wGUG~Ao3TbfP7o_PNJZPdIQSdRJCLnbTtbinpr6M7_M9ZaDYOIIbe6L_uKSfoPA",
+            "https://events.zoom.us/ev/AndQ68MIyHT4Ce2VYC2NvGZtgQgMM0rujOxq7WmqQ7bptPp7wGUG~Ao3TbfP7o_PNJZPdIQSdRJCLnbTtbinpr6M7_M9ZaDYOIIbe6L_uKSfoPA"
+          ],
+          "role": "registration",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [],
+          "title_match": true,
+          "url": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
+        }
+      ]
+    },
+    {
+      "after": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_e25fa13abe6fc78b",
+        "fact_sources": {
+          "date": "https://www.lcld.com/event/the-talk-framework-the-science-of-conversation/",
+          "organizer": "https://www.lcld.com/event/the-talk-framework-the-science-of-conversation/",
+          "time": "https://www.lcld.com/event/the-talk-framework-the-science-of-conversation/",
+          "timezone": "https://www.lcld.com/event/the-talk-framework-the-science-of-conversation/",
+          "title": "https://www.lcld.com/event/the-talk-framework-the-science-of-conversation/",
+          "virtual": "https://www.lcld.com/event/the-talk-framework-the-science-of-conversation/"
+        },
+        "initial_verification": "registration_not_found",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [],
+        "registration_access": "not_found",
+        "registration_check": "confirmed",
+        "registration_checked_at": "2026-12-02T15:23:18+00:00",
+        "registration_destination": "https://www.lcld.com/event/the-talk-framework-the-science-of-conversation/",
+        "secondary_recovery": true,
+        "title": "The TALK Framework: The Science of Conversation and the Art of Being Ourselves",
+        "verification_status": "verified",
+        "warnings": [
+          "registration_access:not_found",
+          "verified_official_registration_alternative",
+          "pricing_not_listed",
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      "before": {
+        "discovered_by": [
+          "antigravity"
+        ],
+        "eligible": false,
+        "event_facts_confirmed": false,
+        "event_id": "evt_e25fa13abe6fc78b",
+        "fact_sources": {},
+        "initial_verification": "registration_not_found",
+        "official_page_registration_recovery": false,
+        "pricing_label": "Pricing not listed",
+        "problems": [
+          "registration_check:registration_not_found"
+        ],
+        "registration_access": "not_found",
+        "registration_check": "registration_not_found",
+        "registration_checked_at": "2026-12-02T14:47:56+00:00",
+        "registration_destination": "https://www.lcld.com/events/the-talk-framework-the-science-of-conversation/",
+        "secondary_recovery": true,
+        "title": "The TALK Framework: The Science of Conversation and the Art of Being Ourselves",
+        "verification_status": "needs_review",
+        "warnings": [
+          "pricing_not_listed",
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      "event_id": "evt_e25fa13abe6fc78b",
+      "pages": [
+        {
+          "classification": "not_found",
+          "error": "HTTP 404",
+          "final_url": "https://www.lcld.com/events/the-talk-framework-the-science-of-conversation/",
+          "role": "registration",
+          "status": 404,
+          "url": "https://www.lcld.com/events/the-talk-framework-the-science-of-conversation/"
+        },
+        {
+          "cancel_signal": false,
+          "claims": {
+            "date": true,
+            "organizer": true,
+            "time": true,
+            "timezone": true,
+            "virtual": true
+          },
+          "classification": "confirmed",
+          "date_match": true,
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": false,
+          "final_url": "https://www.lcld.com/event/the-talk-framework-the-science-of-conversation/",
+          "free_confirmed": false,
+          "organizer_links": [
+            "https://www.lcld.com/events",
+            "https://www.lcld.com/events",
+            "https://www.lcld.com/events",
+            "https://www.lcld.com/events",
+            "https://www.lcld.com/events",
+            "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261209T130000/20261209T140000&text=The%20TALK%20Framework%3A%20The%20Science%20of%20Conversation&details=For+questions+about+the+event%2C+please+contact%3A&location=Virtual,%20Virtual&trp=false&ctz=America/New_York&sprop=website:https://www.lcld.com"
+          ],
+          "page_sha256": "ed8009491a2855d72f6729bf3d22ddc0315accdc4b62dd2cead4ab7db2aa6af7",
+          "published_prices": [],
+          "registration_links": [
+            "https://zoom.us/webinar/register/WN_kxuqwaC_Qwelki9pLaI5yQ"
+          ],
+          "role": "replacement_event",
+          "status": 200,
+          "structured_cancelled": false,
+          "structured_conflict": null,
+          "structured_starts": [
+            "2026-12-09T13:00:00-05:00"
+          ],
+          "title_match": true,
+          "url": "https://www.lcld.com/event/the-talk-framework-the-science-of-conversation/"
+        },
+        {
+          "classification": "inaccessible_bot_or_auth",
+          "error": null,
+          "event_cancelled": false,
+          "exact_title": false,
+          "final_url": "https://zoom.us/webinar/register/WN_kxuqwaC_Qwelki9pLaI5yQ",
+          "organizer_links": [],
+          "registration_links": [],
+          "role": "alternative",
+          "status": 200,
+          "url": "https://zoom.us/webinar/register/WN_kxuqwaC_Qwelki9pLaI5yQ"
+        }
+      ]
+    }
+  ],
+  "checked_at": "2026-12-02T09:23:27.701715-06:00",
+  "editorial_input_sha256": "185405d647486fbc157a5eb2f47acd20fc2f56dea8d15e34181624be8de5bc30",
+  "sample_package_id": "f26352150c6e66d6c27fde5c304db03df1b7f2d5da95c620eaffe4aa6f2fb068",
+  "source_checks_sha256": "bfc680bb47639ee3c1ae382b0d7cb68970b0b08dd7f50b27cd6864307f6f73d9",
+  "summary": {
+    "discovered": 29,
+    "editorially_eligible": 18,
+    "initially_verified": 16,
+    "needs_review": 12,
+    "recovered": 1,
+    "recovered_from_archived_evidence": 1,
+    "rejected": 1,
+    "selected": 9,
+    "still_unresolved": 10,
+    "verified_with_inaccessible_registration": 2
+  },
+  "verified_not_selected": [
+    "Employee Learning Week (ELW) - From Learning to Skills: Leidos' Journey Toward a Skills-Based Organization",
+    "Expect a Lot, Care a Lot. - How 6 Critical Practices Create High-Performing Teams - Exclusive Discussion with the Authors",
+    "Intro to Facilitating Groups: The Basics",
+    "Year-End Playbook: A Roadmap for Finishing Strong and Starting Right with Your Team",
+    "Is Your Recruiting Process Still Fair?",
+    "The TALK Framework: The Science of Conversation and the Art of Being Ourselves",
+    "Leading from the Middle: Developing Staff and Future Leaders",
+    "[Research Spotlight] Better Leaders by Design: Updating L&D’s Approach to Leadership Development",
+    "Elevating Your Leadership Style from Good to Great"
+  ]
+}
