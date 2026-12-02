@@ -41,3 +41,20 @@ The one-time real-data acceptance task `Automation_ce72e1b576a48191b79f73acebb27
 Live Cloud submission, both protected persistence stages, stage timings and native Jarvis receipt are pending the Wednesday run. The 90-minute nominal window is measured against the 08:00 briefing. The existing 07:00 deterministic schedule remains in service during acceptance, so a rehearsal that loses the race to an already-valid fallback cannot pass. Manual fallback remains labeled `deterministic_fallback`.
 
 The current integration received HTTP 403 when listing repository Actions variables. No cutover variable change was attempted before acceptance. A supported credential or authorized repository settings surface may be required after acceptance. Weekly execution may only be enabled after the real run and native Jarvis receipt pass and `CHATGPT_EDITORIAL_PRIMARY=true` can be set and verified.
+
+## December 2 one-time production rehearsal
+
+**Outcome: blocked at editorial input review.** The approved Cloud configuration and repository binding were verified. Current-cycle writing input passed the production checks for date, checksum and canonical source, and its protected persistence completed. The input contains a fact block that cannot be accurately reproduced under the current editorial contract.
+
+| Stage | December 2, 2026 Central time and evidence |
+| --- | --- |
+| Clean checkout and initial verification | 06:26:59 at `3e38439d9be943eb2fed1883e0135ec72753cd21`. The prior main handoff was stale and the RW50 input packet did not exist. |
+| Input dispatch | GitHub recorded creation at 06:27:04. [Run 46881209909](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/actions/runs/46881209909) |
+| Live qualification | At 06:28:04 the input captured three candidates for December 6–12, checksum `6a7997e1869bfdbfb1c816a817678b2e73474bcd44dd3b807ed519325d30c1b8`. |
+| Protected input persistence | PR #34 opened at 06:28:07. Explicit validation of exact head `cb35387e940e54f1c991c51aee8dde99228a42b9` passed and its required status was recorded at 06:28:32. Merge at 06:28:38 produced `b0f68c9d19c72d1507832bc74b2c9695ed9433ed`. The input run concluded successfully at 06:28:45. [PR #34](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/pull/34) · [Required validation 46881396640](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/actions/runs/46881396640) |
+| Retrieval and review | At 06:28:54 the fresh checkout verified the input from immutable main. This was 1 minute 55 seconds after initial checkout, with 1 hour 31 minutes 6 seconds until the 08:00 handoff. That margin applies only to input verification. |
+| Captions, final protected persistence, and Jarvis | Editorial drafting was stopped at the factual gate. There was no source PR, process dispatch, final protected merge, or native Jarvis receipt of a ChatGPT package. |
+
+The Seramount event “Is Your Recruiting Process Still Fair?” was labeled “Pricing not listed” while its required description called it free. The canonical evidence excerpt is topical and does not substantiate free admission. The captured registration check contains a page-level free flag, while the governing price-label rule requires explicit canonical primary-source evidence for a free label. The current validator requires each complete fact block verbatim, so quoting it or silently dropping or editing the event would fail the editorial contract. PR #33 separately has a direct-path guard for unconfirmed free claims. It was not merged or activated during this rehearsal.
+
+The existing 07:00 fallback and 08:00 Jarvis schedule remain in place. No fallback was manually invoked, no variable or recurring task was changed, and no LinkedIn publication occurred. This is evidence from the legacy protected editorial rehearsal, not acceptance of the direct handoff.
