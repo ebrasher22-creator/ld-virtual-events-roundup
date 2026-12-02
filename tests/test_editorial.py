@@ -466,6 +466,18 @@ class EditorialTests(unittest.TestCase):
         if output:
             write(output, dict(package=package, prepared=qualified, draft=draft))
 
+    def test_direct_editorial_excludes_unconfirmed_free_claim(self):
+        from direct_editorial import exclude_unconfirmed_free_claims
+        payload = dict(events=[dict(event_id='unconfirmed', summary='Free webinar', price_label='Pricing not listed'),
+                               dict(event_id='confirmed', summary='Free webinar', price_label='Free')],
+                       constraints={'required_event_count': 2}, editorial_advisories={'target_min': 2},
+                       export_status='ready', editorial_input_sha256='previous')
+        checked = exclude_unconfirmed_free_claims(payload)
+        self.assertEqual([e['event_id'] for e in checked['events']], ['confirmed'])
+        self.assertEqual(checked['constraints']['required_event_count'], 1)
+        self.assertTrue(checked['editorial_advisories']['below_target'])
+        self.assertNotEqual(checked['editorial_input_sha256'], payload['editorial_input_sha256'])
+
     def test_cdt_and_cst_display(self):
         for timestamp, as_of, expected in [('2026-12-01T12:00:00-06:00', AS_OF, '12:00 PM CST'), ('2026-07-01T12:00:00-05:00', date(2026, 6, 24), '12:00 PM CDT')]:
             events = read(self.root / 'data/canonical-events.json')
