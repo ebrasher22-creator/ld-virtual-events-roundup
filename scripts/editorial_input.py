@@ -62,7 +62,7 @@ def build_input(root=ROOT, day=None, generated_at=None, source_commit=None):
             dict(event_id=e['event_id'], title=e['title'], warnings=[
                 warning for warning in by_id[e['event_id']]['warnings']
                 if warning in {'pricing_not_listed', 'canonical_price_not_confirmed_on_current_page',
-                               'original_pricing_language_omitted_from_description'}])
+                               'original_pricing_language_omitted_from_description', 'conflicting_pricing_reports'}])
             for e in events if e['price_label'] == 'Pricing not listed'
             or 'original_pricing_language_omitted_from_description' in by_id[e['event_id']]['warnings']
         ]

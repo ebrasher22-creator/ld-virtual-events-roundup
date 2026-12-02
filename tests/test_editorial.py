@@ -507,8 +507,25 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(publication_price(paid, dict(classification='confirmed', pages=[dict(published_prices=['$ 49'])])), 'Paid: $49')
         self.assertEqual(publication_price(free, dict(classification='confirmed', pages=[dict(free_confirmed=True)])), 'Free')
         self.assertEqual(publication_price(free, dict(classification='confirmed', pages=[])), 'Pricing not listed')
+        write(self.root / 'data/canonical-events.json', [dict(event, conflict_flags=['price_type'])])
+        conflict = build_input(self.root, day, GENERATED_AT, 'a'*40)
+        self.assertEqual(conflict['events'][0]['price_label'], 'Pricing not listed')
+        self.assertIn('conflicting_pricing_reports', conflict['editorial_advisories']['pricing'][0]['warnings'])
         write(self.root / 'data/canonical-events.json', [dict(event, conflict_flags=['start_datetime'])])
         self.assertEqual(build_input(self.root, day, GENERATED_AT, 'a'*40)['export_status'], 'blocked')
+
+    def test_direct_editorial_missing_and_incomplete_packages(self):
+        from direct_editorial import retrieve
+        from pipeline import fingerprint, target
+        now = datetime.fromisoformat(GENERATED_AT)
+        with patch('direct_editorial.read_ref', return_value=None):
+            with self.assertRaisesRegex(ValueError, 'Missing ready package'):
+                retrieve(now)
+        diagnostic = dict(status='incomplete', editorial_date='2026-11-25',
+                          roundup_identifier=target(now.date()), reason='Tuesday intake is incomplete')
+        diagnostic['package_id'] = fingerprint(diagnostic)
+        with patch('direct_editorial.read_ref', side_effect=[None, (diagnostic, 'a'*40)]):
+            self.assertEqual(retrieve(now)['status'], 'incomplete')
 
     def test_cdt_and_cst_display(self):
         for timestamp, as_of, expected in [('2026-12-01T12:00:00-06:00', AS_OF, '12:00 PM CST'), ('2026-07-01T12:00:00-05:00', date(2026, 6, 24), '12:00 PM CDT')]:
