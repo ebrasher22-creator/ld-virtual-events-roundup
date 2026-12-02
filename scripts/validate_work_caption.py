@@ -9,7 +9,7 @@ from editorial_input import build_input
 DRAFT_SCHEMA=read(ROOT/'schemas/editorial-submission.schema.json')
 
 
-def check_caption(text, payload):
+def check_caption(text, payload, version=None):
     errors=[]
     if '\r' in text: errors.append('Use LF line endings')
     if '```' in text: errors.append('Caption must be plain text, without Markdown fences')
@@ -17,9 +17,30 @@ def check_caption(text, payload):
     heading=payload['required_heading']
     if text.count(heading)!=1: errors.append('Exact roundup heading required once')
     remaining=text.replace(heading,'',1)
+    if payload['format_version'] == 3:
+        from editorial_presentation import terms
+        blocks = [event['caption_blocks'][version] for event in payload['events']]
+        paragraphs = text.strip().split('\n\n')
+        expected_length = len(blocks) + 3
+        if (len(paragraphs) not in {expected_length, expected_length + 1}
+                or paragraphs[0] != heading or paragraphs[2:2 + len(blocks)] != blocks):
+            errors.append('Use the exact heading, one opening, ordered version-specific event blocks and one closing')
+        else:
+            introduction = paragraphs[1]
+            closing = paragraphs[2 + len(blocks)]
+            vocabulary = {term for event in payload['events'] for term in event['theme_terms']}
+            if not terms(introduction) & vocabulary:
+                errors.append('Connect the opening to a topic from the roundup')
+            if closing.count('?') != 1 or not closing.endswith('?'):
+                errors.append('Close with one question')
+            elif not terms(closing) & vocabulary:
+                errors.append('Connect the closing question to readers’ work on a roundup topic')
+            if len(paragraphs) > expected_length and not re.fullmatch(r'#[\w]+(?: +#[\w]+)*', paragraphs[-1]):
+                errors.append('Only optional hashtags may follow the closing question')
+    else:
+        blocks = [event['required_fact_block'] for event in payload['events']]
     previous=-1
-    for e in payload['events']:
-        block=e['required_fact_block']
+    for e, block in zip(payload['events'], blocks, strict=True):
         count=text.count(block)
         if count!=1:
             errors.append(f'{e["event_id"]}: required title/organizer/date/time/zone/URL/price block must occur exactly once (found {count})')
@@ -62,7 +83,7 @@ def check_submission(payload, draft, expected):
     if draft['roundup_identifier'] != payload['roundup_identifier']:
         errors.append('Draft roundup week mismatch')
     for field in ('full_caption', 'compact_caption'):
-        errors.extend(f'{field}: {reason}' for reason in check_caption(draft[field], expected))
+        errors.extend(f'{field}: {reason}' for reason in check_caption(draft[field], expected, field.removesuffix('_caption')))
     return errors
 
 def validate_submission(root, input_path, draft_path, output_dir):

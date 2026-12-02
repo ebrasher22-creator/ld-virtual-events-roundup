@@ -20,5 +20,11 @@
     "free": "Free only with explicit primary-source evidence",
     "paid": "Paid with published price and currency when available",
     "unknown": "Pricing not listed"
+  },
+  "direct_presentation": {
+    "full_description_limit": 155,
+    "compact_description_limit": 80,
+    "maximum_hashtags": 5,
+    "prose_reserve": 215
   }
 }
