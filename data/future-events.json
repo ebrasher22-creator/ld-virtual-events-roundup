@@ -100,327 +100,1334 @@
   },
   {
     "audience": [
-      "L&D professionals",
-      "instructional designers",
-      "eLearning practitioners"
+      "L&D leaders",
+      "learning analytics practitioners",
+      "training managers",
+      "evaluators"
     ],
     "conflict_flags": [],
     "cost": 0,
-    "discovered_at": "2026-12-01T14:11:50Z",
+    "discovered_at": "2026-12-08T16:16:28Z",
     "discovered_by": [
       "antigravity"
     ],
     "editorial_score": 0,
     "editorial_status": "pending",
-    "end_datetime": "2026-12-17T13:00:00-05:00",
+    "end_datetime": "2027-01-12T13:00:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_123e9e7d4ea7a905",
-    "event_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist",
+    "event_id": "evt_0c6cd15bfe964b39",
+    "event_url": "https://www.trainingmagnetwork.com/events/4671",
     "evidence": [
       {
-        "claim": "Event description and peer L&D exchange format",
-        "excerpt": "The festive edition of iSpring's monthly networking session: look back on the year in learning, swap skills and resources in an L&D gift exchange, and build your 2027 wishlist with peers.",
-        "source_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
-      }
-    ],
-    "language": "en",
-    "last_verified_at": null,
-    "organizer": "iSpring Learning Exchange Community",
-    "organizer_url": "https://www.ispringsolutions.com",
-    "price_type": "free",
-    "registration_aliases": [
-      "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
-    ],
-    "registration_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
-    "source_urls": [
-      "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
-    ],
-    "start_datetime": "2026-12-17T12:00:00-05:00",
-    "submissions": [
-      {
-        "file": "intake/antigravity/antigravity-2026-12-01.json",
-        "raw": {
-          "audience": [
-            "L&D professionals",
-            "instructional designers",
-            "eLearning practitioners"
-          ],
-          "cost": 0,
-          "discovered_at": "2026-12-01T14:11:50Z",
-          "discovered_by": [
-            "antigravity"
-          ],
-          "end_datetime": "2026-12-17T13:00:00-05:00",
-          "event_format": "virtual",
-          "event_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist",
-          "evidence": [
-            {
-              "claim": "Event description and peer L&D exchange format",
-              "excerpt": "The festive edition of iSpring's monthly networking session: look back on the year in learning, swap skills and resources in an L&D gift exchange, and build your 2027 wishlist with peers.",
-              "source_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
-            }
-          ],
-          "language": "en",
-          "organizer": "iSpring Learning Exchange Community",
-          "organizer_url": "https://www.ispringsolutions.com",
-          "price_type": "free",
-          "registration_url": "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist",
-          "source_urls": [
-            "https://elearningindustry.com/iview/ispringnetevent-christmas-edition-your-2027-ld-wishlist"
-          ],
-          "start_datetime": "2026-12-17T12:00:00-05:00",
-          "summary": "Free interactive online networking session hosted by the iSpring Learning Exchange Community where L&D peers reflect on 2026 learning trends, exchange skills and resources, and build a 2027 L&D wishlist.",
-          "timezone": "America/New_York",
-          "title": "#iSpringNetEvent Christmas Edition: Your 2027 L&D Wishlist",
-          "topics": [
-            "L&D community",
-            "learning trends",
-            "skills exchange",
-            "professional development"
-          ]
-        },
-        "sha256": "9145a1feaaf35a23c1cc58b1797dd19dd3395f6ac70bfb6663a5ced4f43c07ed"
-      }
-    ],
-    "summary": "Free interactive online networking session hosted by the iSpring Learning Exchange Community where L&D peers reflect on 2026 learning trends, exchange skills and resources, and build a 2027 L&D wishlist.",
-    "timezone": "America/New_York",
-    "title": "#iSpringNetEvent Christmas Edition: Your 2027 L&D Wishlist",
-    "topics": [
-      "L&D community",
-      "learning trends",
-      "skills exchange",
-      "professional development"
-    ],
-    "updated_at": "2026-12-01T14:11:50Z",
-    "verification_status": "pending"
-  },
-  {
-    "audience": [
-      "Virtual facilitators",
-      "Instructional designers",
-      "Trainers",
-      "L&D practitioners"
-    ],
-    "conflict_flags": [],
-    "cost": 0,
-    "discovered_at": "2026-12-01T02:18:29Z",
-    "discovered_by": [
-      "antigravity"
-    ],
-    "editorial_score": 0,
-    "editorial_status": "pending",
-    "end_datetime": "2026-12-16T13:00:00-05:00",
-    "event_format": "virtual",
-    "event_id": "evt_29beb8a3ccb28324",
-    "event_url": "https://www.trainingmagnetwork.com/events/4617",
-    "evidence": [
-      {
-        "claim": "Title, date, start time, duration, virtual webinar format, and free pricing",
-        "excerpt": "AI Generated the Content. Now What? How to Be the Part of the Experience AI Can’t Replace ... Date and Time Wed, Dec 16, 2026 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
-        "source_url": "https://www.trainingmagnetwork.com/events/4617"
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Tue, Jan 12, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4671"
       },
       {
-        "claim": "Learning objectives",
-        "excerpt": "Explain the role of the human when working with AI-generated content. Apply techniques to bring AI-generated content to life.",
-        "source_url": "https://www.trainingmagnetwork.com/events/4617"
+        "claim": "Title and D4D framework description",
+        "excerpt": "The Data for Decision-making (D4D™) framework brings that same flywheel momentum to training data, so decision-making gets stronger with every turn.",
+        "source_url": "https://www.trainingmagnetwork.com/events/4671"
       }
     ],
     "language": "en",
     "last_verified_at": null,
     "organizer": "Training Magazine Network",
-    "organizer_url": "https://www.trainingmagnetwork.com/calendar",
+    "organizer_url": "https://www.trainingmagnetwork.com",
     "price_type": "free",
     "registration_aliases": [
-      "https://www.trainingmagnetwork.com/events/4617"
+      "https://www.trainingmagnetwork.com/events/4671"
     ],
-    "registration_url": "https://www.trainingmagnetwork.com/events/4617",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "registration_url": "https://www.trainingmagnetwork.com/events/4671",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
     "source_urls": [
-      "https://www.trainingmagnetwork.com/events/4617"
+      "https://www.trainingmagnetwork.com/events/4671"
     ],
-    "start_datetime": "2026-12-16T12:00:00-05:00",
+    "start_datetime": "2027-01-12T12:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/antigravity/antigravity-2026-11-30-202207-cb8c8c29.json",
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
         "raw": {
           "audience": [
-            "Virtual facilitators",
-            "Instructional designers",
-            "Trainers",
-            "L&D practitioners"
+            "L&D leaders",
+            "learning analytics practitioners",
+            "training managers",
+            "evaluators"
           ],
           "cost": 0,
-          "discovered_at": "2026-12-01T02:18:29Z",
+          "discovered_at": "2026-12-08T16:16:28Z",
           "discovered_by": [
             "antigravity"
           ],
-          "end_datetime": "2026-12-16T13:00:00-05:00",
+          "end_datetime": "2027-01-12T13:00:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://www.trainingmagnetwork.com/events/4617",
+          "event_url": "https://www.trainingmagnetwork.com/events/4671",
           "evidence": [
             {
-              "claim": "Title, date, start time, duration, virtual webinar format, and free pricing",
-              "excerpt": "AI Generated the Content. Now What? How to Be the Part of the Experience AI Can’t Replace ... Date and Time Wed, Dec 16, 2026 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
-              "source_url": "https://www.trainingmagnetwork.com/events/4617"
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Tue, Jan 12, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4671"
             },
             {
-              "claim": "Learning objectives",
-              "excerpt": "Explain the role of the human when working with AI-generated content. Apply techniques to bring AI-generated content to life.",
-              "source_url": "https://www.trainingmagnetwork.com/events/4617"
+              "claim": "Title and D4D framework description",
+              "excerpt": "The Data for Decision-making (D4D™) framework brings that same flywheel momentum to training data, so decision-making gets stronger with every turn.",
+              "source_url": "https://www.trainingmagnetwork.com/events/4671"
             }
           ],
           "language": "en",
           "organizer": "Training Magazine Network",
-          "organizer_url": "https://www.trainingmagnetwork.com/calendar",
+          "organizer_url": "https://www.trainingmagnetwork.com",
           "price_type": "free",
-          "registration_url": "https://www.trainingmagnetwork.com/events/4617",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4671",
           "source_urls": [
-            "https://www.trainingmagnetwork.com/events/4617"
+            "https://www.trainingmagnetwork.com/events/4671"
           ],
-          "start_datetime": "2026-12-16T12:00:00-05:00",
-          "summary": "Interactive Training Magazine Network webinar with virtual facilitation expert Kassy LaBorie on directing AI-generated learning content, bringing it to life with facilitator presence, and designing meaningful learner participation.",
+          "start_datetime": "2027-01-12T12:00:00-05:00",
+          "summary": "One-hour Training Magazine Network webinar with Scott Nutter (Touch & Go Solutions) introducing the Data for Decision-making (D4D) framework for turning training and operational performance data into continuous L&D improvements and executive-ready business results.",
           "timezone": "America/New_York",
-          "title": "AI Generated the Content. Now What? How to Be the Part of the Experience AI Can’t Replace",
+          "title": "Turning Training Data into Results: The Flywheel Effect",
           "topics": [
-            "Virtual facilitation",
-            "AI-enabled learning",
-            "Learner engagement",
-            "Instructional design"
+            "learning analytics",
+            "training measurement",
+            "data-driven decision making",
+            "performance improvement"
           ]
         },
-        "sha256": "a3bcc304791e87f467fefd163b4fe254f0dad031955bff32837bcb4704856121"
+        "sha256": "1f93da018f138b7507b5e39d522b23d8d17a4d709f90169d6690f4cbba5ddd7a"
       }
     ],
-    "summary": "Interactive Training Magazine Network webinar with virtual facilitation expert Kassy LaBorie on directing AI-generated learning content, bringing it to life with facilitator presence, and designing meaningful learner participation.",
+    "summary": "One-hour Training Magazine Network webinar with Scott Nutter (Touch & Go Solutions) introducing the Data for Decision-making (D4D) framework for turning training and operational performance data into continuous L&D improvements and executive-ready business results.",
     "timezone": "America/New_York",
-    "title": "AI Generated the Content. Now What? How to Be the Part of the Experience AI Can’t Replace",
+    "title": "Turning Training Data into Results: The Flywheel Effect",
     "topics": [
-      "Virtual facilitation",
-      "AI-enabled learning",
-      "Learner engagement",
-      "Instructional design"
+      "learning analytics",
+      "training measurement",
+      "data-driven decision making",
+      "performance improvement"
     ],
-    "updated_at": "2026-12-01T02:18:29Z",
+    "updated_at": "2026-12-08T16:16:28Z",
     "verification_status": "pending"
   },
   {
     "audience": [
-      "L&D leaders",
-      "Leadership development practitioners",
-      "HR and talent leaders"
+      "executives",
+      "senior leaders",
+      "L&D and strategy leaders",
+      "people managers"
     ],
     "conflict_flags": [],
-    "cost": null,
-    "discovered_at": "2026-11-30T20:02:19Z",
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
     "discovered_by": [
       "antigravity"
     ],
     "editorial_score": 0,
     "editorial_status": "pending",
-    "end_datetime": "2026-12-16T14:30:00-05:00",
+    "end_datetime": "2027-01-22T13:00:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_3e0f6ec13b7c7b69",
-    "event_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
+    "event_id": "evt_0e13c3b109e58110",
+    "event_url": "https://www.franklincovey.com/events/webcast-series/set-and-execute-goals/",
     "evidence": [
       {
-        "claim": "datetime",
-        "excerpt": "December 16, 2026 · 2:00 pm EST · 30 Minutes",
-        "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
+        "claim": "Title and presenters on FranklinCovey page",
+        "excerpt": "Set and Execute Your 2027 Strategic Goals Clear goals. Disciplined execution. Real results.",
+        "source_url": "https://www.franklincovey.com/events/webcast-series/set-and-execute-goals/"
       },
       {
-        "claim": "virtual_availability",
-        "excerpt": "In this 30-minute webinar, we'll draw on case studies from award-winning organizations to show you how to redefine buy-in",
-        "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
+        "claim": "Date, start/end time, and Eastern Time on registration page",
+        "excerpt": "January 22, 2027 12:00 pm - 1:00 pm ET",
+        "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=902851"
       },
       {
-        "claim": "registration_url",
-        "excerpt": "Register: First Name*, Last Name*, Your Email*, Organization*, Country*",
-        "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
+        "claim": "Zero-cost admission",
+        "excerpt": "Total Cost $ 0.00",
+        "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=902851"
       }
     ],
-    "language": "English",
+    "language": "en",
     "last_verified_at": null,
-    "organizer": "DDI",
-    "organizer_url": "https://www.ddi.com",
-    "price_type": "unknown",
+    "organizer": "FranklinCovey",
+    "organizer_url": "https://www.franklincovey.com",
+    "price_type": "free",
     "registration_aliases": [
-      "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
+      "https://na.eventscloud.com/ereg/newreg.php?eventid=902851"
     ],
-    "registration_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "registration_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=902851",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
     "source_urls": [
-      "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
-      "https://www.ddi.com/webinars"
+      "https://na.eventscloud.com/ereg/newreg.php?eventid=902851",
+      "https://www.franklincovey.com/events/webcast-series/set-and-execute-goals/"
     ],
-    "start_datetime": "2026-12-16T14:00:00-05:00",
+    "start_datetime": "2027-01-22T12:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/antigravity/antigravity-2026-11-30.json",
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
         "raw": {
           "audience": [
-            "L&D leaders",
-            "Leadership development practitioners",
-            "HR and talent leaders"
+            "executives",
+            "senior leaders",
+            "L&D and strategy leaders",
+            "people managers"
           ],
-          "cost": null,
-          "discovered_at": "2026-11-30T20:02:19Z",
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
           "discovered_by": [
             "antigravity"
           ],
-          "end_datetime": "2026-12-16T14:30:00-05:00",
+          "end_datetime": "2027-01-22T13:00:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
+          "event_url": "https://www.franklincovey.com/events/webcast-series/set-and-execute-goals/",
           "evidence": [
             {
-              "claim": "datetime",
-              "excerpt": "December 16, 2026 · 2:00 pm EST · 30 Minutes",
-              "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
+              "claim": "Title and presenters on FranklinCovey page",
+              "excerpt": "Set and Execute Your 2027 Strategic Goals Clear goals. Disciplined execution. Real results.",
+              "source_url": "https://www.franklincovey.com/events/webcast-series/set-and-execute-goals/"
             },
             {
-              "claim": "virtual_availability",
-              "excerpt": "In this 30-minute webinar, we'll draw on case studies from award-winning organizations to show you how to redefine buy-in",
-              "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
+              "claim": "Date, start/end time, and Eastern Time on registration page",
+              "excerpt": "January 22, 2027 12:00 pm - 1:00 pm ET",
+              "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=902851"
             },
             {
-              "claim": "registration_url",
-              "excerpt": "Register: First Name*, Last Name*, Your Email*, Organization*, Country*",
-              "source_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
+              "claim": "Zero-cost admission",
+              "excerpt": "Total Cost $ 0.00",
+              "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=902851"
             }
           ],
-          "language": "English",
-          "organizer": "DDI",
-          "organizer_url": "https://www.ddi.com",
-          "price_type": "unknown",
-          "registration_url": "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by",
+          "language": "en",
+          "organizer": "FranklinCovey",
+          "organizer_url": "https://www.franklincovey.com",
+          "price_type": "free",
+          "registration_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=902851",
           "source_urls": [
-            "https://www.ddi.com/webinars",
-            "https://events.ddi.com/ddi/beyond-buy-in-win-execs-over-with-leadership-development-managers-swear-by"
+            "https://www.franklincovey.com/events/webcast-series/set-and-execute-goals/",
+            "https://na.eventscloud.com/ereg/newreg.php?eventid=902851"
           ],
-          "start_datetime": "2026-12-16T14:00:00-05:00",
-          "summary": "Live 30-minute DDI webinar with Joe Sillner and Kevin Tamanini, Ph.D., sharing award-winning case studies on building executive business cases, engaging managers to reinforce leader growth, and delivering leadership development in the flow of work amid AI disruption.",
+          "start_datetime": "2027-01-22T12:00:00-05:00",
+          "summary": "One-hour FranklinCovey live webcast with Chris McChesney and Scott Thele (co-authors of The 4 Disciplines of Execution) sharing practical disciplines to align organizational priorities, maintain ownership on AI and strategic initiatives, and sustain weekly execution accountability. Registration page lists Total Cost $ 0.00.",
           "timezone": "America/New_York",
-          "title": "Beyond Buy-In: Win Execs Over with Leadership Development Managers Swear By",
+          "title": "Set and Execute Your 2027 Strategic Goals",
           "topics": [
-            "Leadership development",
-            "Executive stakeholder buy-in",
-            "Manager enablement",
-            "Learning in the flow of work"
+            "strategy execution",
+            "goal setting",
+            "leadership alignment",
+            "accountability"
           ]
         },
-        "sha256": "5f6f5ae267cbadb7564ca7d5bbddd7b73f7e48709812ec5f34226fc5422bb09d"
+        "sha256": "9b8e72320569f38550eb4cd3ca7f78321cbaf67bcc9faec00bd3b47f99cd3f3c"
       }
     ],
-    "summary": "Live 30-minute DDI webinar with Joe Sillner and Kevin Tamanini, Ph.D., sharing award-winning case studies on building executive business cases, engaging managers to reinforce leader growth, and delivering leadership development in the flow of work amid AI disruption.",
+    "summary": "One-hour FranklinCovey live webcast with Chris McChesney and Scott Thele (co-authors of The 4 Disciplines of Execution) sharing practical disciplines to align organizational priorities, maintain ownership on AI and strategic initiatives, and sustain weekly execution accountability. Registration page lists Total Cost $ 0.00.",
     "timezone": "America/New_York",
-    "title": "Beyond Buy-In: Win Execs Over with Leadership Development Managers Swear By",
+    "title": "Set and Execute Your 2027 Strategic Goals",
     "topics": [
-      "Leadership development",
-      "Executive stakeholder buy-in",
-      "Manager enablement",
-      "Learning in the flow of work"
+      "strategy execution",
+      "goal setting",
+      "leadership alignment",
+      "accountability"
     ],
-    "updated_at": "2026-11-30T20:02:19Z",
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "instructional designers",
+      "learning developers",
+      "L&D leaders"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-21T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_150112a7a0900cbd",
+    "event_url": "https://www.trainingmagnetwork.com/events/4648",
+    "evidence": [
+      {
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Thu, Jan 21, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4648"
+      },
+      {
+        "claim": "Title and Articulate/performance-support scope",
+        "excerpt": "You'll see examples of what teams can create by pairing AI-written code with authoring tools like Articulate Storyline and Rise, how AI changes the path from an idea to a working prototype, and what to consider before putting an AI-generated solution in front of learners.",
+        "source_url": "https://www.trainingmagnetwork.com/events/4648"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4648"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4648",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4648"
+    ],
+    "start_datetime": "2027-01-21T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "instructional designers",
+            "learning developers",
+            "L&D leaders"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-21T13:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4648",
+          "evidence": [
+            {
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Thu, Jan 21, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4648"
+            },
+            {
+              "claim": "Title and Articulate/performance-support scope",
+              "excerpt": "You'll see examples of what teams can create by pairing AI-written code with authoring tools like Articulate Storyline and Rise, how AI changes the path from an idea to a working prototype, and what to consider before putting an AI-generated solution in front of learners.",
+              "source_url": "https://www.trainingmagnetwork.com/events/4648"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4648",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4648"
+          ],
+          "start_datetime": "2027-01-21T12:00:00-05:00",
+          "summary": "Practical one-hour Training Magazine Network webinar with Garima Gupta (Founder & CEO, Artha Learning) showing instructional designers and L&D teams how to pair AI-generated code with Articulate Storyline and Rise for interactive scenarios, simulations, and performance-support tools while safeguarding accessibility and instructional quality.",
+          "timezone": "America/New_York",
+          "title": "Vibe Coding for Training and L&D",
+          "topics": [
+            "vibe coding",
+            "AI in L&D",
+            "Articulate Storyline",
+            "performance support",
+            "instructional design"
+          ]
+        },
+        "sha256": "adf25d3f218f1d4e6a4bed3afdb59766c97a3f94e68d22d0ab7aae83a1f5679c"
+      }
+    ],
+    "summary": "Practical one-hour Training Magazine Network webinar with Garima Gupta (Founder & CEO, Artha Learning) showing instructional designers and L&D teams how to pair AI-generated code with Articulate Storyline and Rise for interactive scenarios, simulations, and performance-support tools while safeguarding accessibility and instructional quality.",
+    "timezone": "America/New_York",
+    "title": "Vibe Coding for Training and L&D",
+    "topics": [
+      "vibe coding",
+      "AI in L&D",
+      "Articulate Storyline",
+      "performance support",
+      "instructional design"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "sales managers",
+      "people managers",
+      "leadership coaches",
+      "enablement practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-15T12:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_1711f2d5acb8e297",
+    "event_url": "https://www.trainingmagnetwork.com/events/4686",
+    "evidence": [
+      {
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Fri, Jan 15, 2027 at 8AM Pacific / 11AM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4686"
+      },
+      {
+        "claim": "Title and speaker",
+        "excerpt": "AI Help That Fits You: A Practical Session for Sales Managers Speaker Kevin Eikenberry Chief Potential Officer, The Kevin Eikenberry Group and Co-Founder of Claridus",
+        "source_url": "https://www.trainingmagnetwork.com/events/4686"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4686"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4686",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4686"
+    ],
+    "start_datetime": "2027-01-15T11:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "sales managers",
+            "people managers",
+            "leadership coaches",
+            "enablement practitioners"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-15T12:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4686",
+          "evidence": [
+            {
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Fri, Jan 15, 2027 at 8AM Pacific / 11AM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4686"
+            },
+            {
+              "claim": "Title and speaker",
+              "excerpt": "AI Help That Fits You: A Practical Session for Sales Managers Speaker Kevin Eikenberry Chief Potential Officer, The Kevin Eikenberry Group and Co-Founder of Claridus",
+              "source_url": "https://www.trainingmagnetwork.com/events/4686"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4686",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4686"
+          ],
+          "start_datetime": "2027-01-15T11:00:00-05:00",
+          "summary": "Practical one-hour Training Magazine Network webinar with leadership expert Kevin Eikenberry showing managers how to give AI the leadership context it needs, decide when to delegate or keep judgment calls human, and prepare for tough coaching conversations.",
+          "timezone": "America/New_York",
+          "title": "AI Help That Fits You: A Practical Session for Sales Managers",
+          "topics": [
+            "AI coaching",
+            "leadership development",
+            "management skills",
+            "decision making"
+          ]
+        },
+        "sha256": "1c1edf4407eeb904cd4b9b034725c0855be6a0caa593e644ad3ff5effb6e53f0"
+      }
+    ],
+    "summary": "Practical one-hour Training Magazine Network webinar with leadership expert Kevin Eikenberry showing managers how to give AI the leadership context it needs, decide when to delegate or keep judgment calls human, and prepare for tough coaching conversations.",
+    "timezone": "America/New_York",
+    "title": "AI Help That Fits You: A Practical Session for Sales Managers",
+    "topics": [
+      "AI coaching",
+      "leadership development",
+      "management skills",
+      "decision making"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "performance consultants",
+      "L&D practitioners",
+      "facilitators",
+      "learning leaders"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-14T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_1f9520892020b399",
+    "event_url": "https://www.trainingmagnetwork.com/events/4678",
+    "evidence": [
+      {
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Thu, Jan 14, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4678"
+      },
+      {
+        "claim": "Title and speaker",
+        "excerpt": "Five Techniques for Navigating Context, Culture, and Relationships Speaker Judith Hale, Ph.D., CPT, AIM IBSTPI Fellow, President of Hale Associates",
+        "source_url": "https://www.trainingmagnetwork.com/events/4678"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4678"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4678",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4678"
+    ],
+    "start_datetime": "2027-01-14T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "performance consultants",
+            "L&D practitioners",
+            "facilitators",
+            "learning leaders"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-14T13:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4678",
+          "evidence": [
+            {
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Thu, Jan 14, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4678"
+            },
+            {
+              "claim": "Title and speaker",
+              "excerpt": "Five Techniques for Navigating Context, Culture, and Relationships Speaker Judith Hale, Ph.D., CPT, AIM IBSTPI Fellow, President of Hale Associates",
+              "source_url": "https://www.trainingmagnetwork.com/events/4678"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4678",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4678"
+          ],
+          "start_datetime": "2027-01-14T12:00:00-05:00",
+          "summary": "One-hour Training Magazine Network webinar with performance consultant Dr. Judith Hale (President, Hale Associates) sharing five practical techniques for shifting stakeholder conversations toward shared assets, complementary value, and collaborative performance improvement.",
+          "timezone": "America/New_York",
+          "title": "Five Techniques for Navigating Context, Culture, and Relationships",
+          "topics": [
+            "performance consulting",
+            "stakeholder alignment",
+            "facilitation",
+            "organizational culture"
+          ]
+        },
+        "sha256": "c8c44445df01e440316fa7d7984f947cd3dcad618d571295017d8f99751fb946"
+      }
+    ],
+    "summary": "One-hour Training Magazine Network webinar with performance consultant Dr. Judith Hale (President, Hale Associates) sharing five practical techniques for shifting stakeholder conversations toward shared assets, complementary value, and collaborative performance improvement.",
+    "timezone": "America/New_York",
+    "title": "Five Techniques for Navigating Context, Culture, and Relationships",
+    "topics": [
+      "performance consulting",
+      "stakeholder alignment",
+      "facilitation",
+      "organizational culture"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "instructional designers",
+      "eLearning developers",
+      "L&D practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-20T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_21b13f2a01b7b5e8",
+    "event_url": "https://www.trainingmagnetwork.com/events/4553",
+    "evidence": [
+      {
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Wed, Jan 20, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4553"
+      },
+      {
+        "claim": "Title and speaker",
+        "excerpt": "Where AI Speeds Me Up and Where It Still Slows Me Down Speaker Dr.Pooja Jaisingh Founder and CEO, Digital Learning Nook",
+        "source_url": "https://www.trainingmagnetwork.com/events/4553"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4553"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4553",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4553"
+    ],
+    "start_datetime": "2027-01-20T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "instructional designers",
+            "eLearning developers",
+            "L&D practitioners"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-20T13:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4553",
+          "evidence": [
+            {
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Wed, Jan 20, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4553"
+            },
+            {
+              "claim": "Title and speaker",
+              "excerpt": "Where AI Speeds Me Up and Where It Still Slows Me Down Speaker Dr.Pooja Jaisingh Founder and CEO, Digital Learning Nook",
+              "source_url": "https://www.trainingmagnetwork.com/events/4553"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4553",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4553"
+          ],
+          "start_datetime": "2027-01-20T12:00:00-05:00",
+          "summary": "Candid one-hour Training Magazine Network webinar with Dr. Pooja Jaisingh (Founder & CEO, Digital Learning Nook) walking phase-by-phase through an instructional design workflow to show where generative AI accelerates delivery and where human craft remains faster and stronger.",
+          "timezone": "America/New_York",
+          "title": "Where AI Speeds Me Up and Where It Still Slows Me Down",
+          "topics": [
+            "AI in instructional design",
+            "eLearning workflows",
+            "learning technology",
+            "productivity"
+          ]
+        },
+        "sha256": "1febb85fd3000f5b757617130623f39180f422181de251235ea286ebad68f8ed"
+      }
+    ],
+    "summary": "Candid one-hour Training Magazine Network webinar with Dr. Pooja Jaisingh (Founder & CEO, Digital Learning Nook) walking phase-by-phase through an instructional design workflow to show where generative AI accelerates delivery and where human craft remains faster and stronger.",
+    "timezone": "America/New_York",
+    "title": "Where AI Speeds Me Up and Where It Still Slows Me Down",
+    "topics": [
+      "AI in instructional design",
+      "eLearning workflows",
+      "learning technology",
+      "productivity"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "facilitators",
+      "virtual trainers",
+      "instructional designers",
+      "L&D practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-12T16:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_32ba0ba6ff4744f3",
+    "event_url": "https://www.trainingmagnetwork.com/events/4688",
+    "evidence": [
+      {
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Tue, Jan 12, 2027 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4688"
+      },
+      {
+        "claim": "Title and live virtual facilitation focus",
+        "excerpt": "In this session, you'll learn how to design for the Kaleidoscope moment: which question types trigger it, how to make collective thinking visible, and why the most powerful thing a facilitator can do is sometimes get out of the way and let the room teach itself.",
+        "source_url": "https://www.trainingmagnetwork.com/events/4688"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4688"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4688",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4688"
+    ],
+    "start_datetime": "2027-01-12T15:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "facilitators",
+            "virtual trainers",
+            "instructional designers",
+            "L&D practitioners"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-12T16:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4688",
+          "evidence": [
+            {
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Tue, Jan 12, 2027 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4688"
+            },
+            {
+              "claim": "Title and live virtual facilitation focus",
+              "excerpt": "In this session, you'll learn how to design for the Kaleidoscope moment: which question types trigger it, how to make collective thinking visible, and why the most powerful thing a facilitator can do is sometimes get out of the way and let the room teach itself.",
+              "source_url": "https://www.trainingmagnetwork.com/events/4688"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4688",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4688"
+          ],
+          "start_datetime": "2027-01-12T15:00:00-05:00",
+          "summary": "One-hour Training Magazine Network webinar with StreamAlive founder Lux Narayan exploring how facilitators in live virtual and hybrid workshops can design for simultaneous collective visibility so peer responses spark collaborative learning.",
+          "timezone": "America/New_York",
+          "title": "The Kaleidoscope Principle: How Learners Learn From Each Other — Not Just From You",
+          "topics": [
+            "virtual facilitation",
+            "peer learning",
+            "learner engagement",
+            "instructional design"
+          ]
+        },
+        "sha256": "277c1484971a1cf7cf36d76b1283f0d4a9364030aeb0dd5cc94da641bbd0436e"
+      }
+    ],
+    "summary": "One-hour Training Magazine Network webinar with StreamAlive founder Lux Narayan exploring how facilitators in live virtual and hybrid workshops can design for simultaneous collective visibility so peer responses spark collaborative learning.",
+    "timezone": "America/New_York",
+    "title": "The Kaleidoscope Principle: How Learners Learn From Each Other — Not Just From You",
+    "topics": [
+      "virtual facilitation",
+      "peer learning",
+      "learner engagement",
+      "instructional design"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "leadership development leaders",
+      "talent management practitioners",
+      "people managers",
+      "strategists"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-26T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_33eb20c7f73b194c",
+    "event_url": "https://www.trainingmagnetwork.com/events/4672",
+    "evidence": [
+      {
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Tue, Jan 26, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4672"
+      },
+      {
+        "claim": "Title and speaker",
+        "excerpt": "Embracing Premortem Thinking to Combat an Uncertain World Speaker Matt Confer Chief Strategy Officer, Abilitie",
+        "source_url": "https://www.trainingmagnetwork.com/events/4672"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4672"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4672",
+    "roundup_week": "2027/RW04_2027-01-24_to_2027-01-30",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4672"
+    ],
+    "start_datetime": "2027-01-26T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "leadership development leaders",
+            "talent management practitioners",
+            "people managers",
+            "strategists"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-26T13:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4672",
+          "evidence": [
+            {
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Tue, Jan 26, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4672"
+            },
+            {
+              "claim": "Title and speaker",
+              "excerpt": "Embracing Premortem Thinking to Combat an Uncertain World Speaker Matt Confer Chief Strategy Officer, Abilitie",
+              "source_url": "https://www.trainingmagnetwork.com/events/4672"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4672",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4672"
+          ],
+          "start_datetime": "2027-01-26T12:00:00-05:00",
+          "summary": "One-hour Training Magazine Network webinar with Abilitie Chief Strategy Officer Matt Confer demonstrating how leaders and talent teams use premortem thinking exercises to surface hidden vulnerabilities, challenge assumptions, and strengthen strategic decision-making.",
+          "timezone": "America/New_York",
+          "title": "Embracing Premortem Thinking to Combat an Uncertain World",
+          "topics": [
+            "leadership development",
+            "strategic thinking",
+            "decision making",
+            "talent management"
+          ]
+        },
+        "sha256": "8a186ee756937a0818fb53964222c2a8a4970b5fc018023f17fbbc7fc6758b70"
+      }
+    ],
+    "summary": "One-hour Training Magazine Network webinar with Abilitie Chief Strategy Officer Matt Confer demonstrating how leaders and talent teams use premortem thinking exercises to surface hidden vulnerabilities, challenge assumptions, and strengthen strategic decision-making.",
+    "timezone": "America/New_York",
+    "title": "Embracing Premortem Thinking to Combat an Uncertain World",
+    "topics": [
+      "leadership development",
+      "strategic thinking",
+      "decision making",
+      "talent management"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "L&D leaders",
+      "learning technology buyers",
+      "instructional designers",
+      "training managers"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-02-08T14:30:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_3d9a1e89d1cc6f4b",
+    "event_url": "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7/",
+    "evidence": [
+      {
+        "claim": "Title, sponsor, date, and start time",
+        "excerpt": "[Learning Tech Showcase] AI in Training Sponsored by Training Industry, Inc. 8 Feb 2027 11:00 am ET Reserve Your Spot",
+        "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7/"
+      },
+      {
+        "claim": "Agenda window and AI in training focus",
+        "excerpt": "AGENDA 11:00 – 11:30 a.m. ET Stay Tuned For More Details 11:45 – 12:15 p.m. ET Stay Tuned For More Details 12:30 – 1:00 p.m. ET Stay Tuned For More Details 1:15 – 1:45 p.m. ET Stay Tuned For More Details 2:00 – 2:30 p.m. ET Stay Tuned For More Details",
+        "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7/"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Industry, Inc.",
+    "organizer_url": "https://trainingindustry.com",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7"
+    ],
+    "registration_url": "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7",
+    "roundup_week": "2027/RW06_2027-02-07_to_2027-02-13",
+    "source_urls": [
+      "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7/"
+    ],
+    "start_datetime": "2027-02-08T11:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "L&D leaders",
+            "learning technology buyers",
+            "instructional designers",
+            "training managers"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-02-08T14:30:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7/",
+          "evidence": [
+            {
+              "claim": "Title, sponsor, date, and start time",
+              "excerpt": "[Learning Tech Showcase] AI in Training Sponsored by Training Industry, Inc. 8 Feb 2027 11:00 am ET Reserve Your Spot",
+              "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7/"
+            },
+            {
+              "claim": "Agenda window and AI in training focus",
+              "excerpt": "AGENDA 11:00 – 11:30 a.m. ET Stay Tuned For More Details 11:45 – 12:15 p.m. ET Stay Tuned For More Details 12:30 – 1:00 p.m. ET Stay Tuned For More Details 1:15 – 1:45 p.m. ET Stay Tuned For More Details 2:00 – 2:30 p.m. ET Stay Tuned For More Details",
+              "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7/"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Industry, Inc.",
+          "organizer_url": "https://trainingindustry.com",
+          "price_type": "unknown",
+          "registration_url": "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7/",
+          "source_urls": [
+            "https://trainingindustry.com/webinar/artificial-intelligence/learning-tech-showcase-ai-in-training-7/"
+          ],
+          "start_datetime": "2027-02-08T11:00:00-05:00",
+          "summary": "Half-day Training Industry Learning Tech Showcase featuring five live provider demonstrations and Q&A sessions on applying AI to streamline L&D workflows, personalize learning experiences, support skills development, and generate actionable insights. Admission cost is not stated on the public event page.",
+          "timezone": "America/New_York",
+          "title": "[Learning Tech Showcase] AI in Training",
+          "topics": [
+            "learning technology",
+            "AI in training",
+            "skills development",
+            "workflow automation"
+          ]
+        },
+        "sha256": "1da5d6ba5dc1a8e3d986c56ad6e0a80996527984de93e93488aa68fb2afb8f10"
+      }
+    ],
+    "summary": "Half-day Training Industry Learning Tech Showcase featuring five live provider demonstrations and Q&A sessions on applying AI to streamline L&D workflows, personalize learning experiences, support skills development, and generate actionable insights. Admission cost is not stated on the public event page.",
+    "timezone": "America/New_York",
+    "title": "[Learning Tech Showcase] AI in Training",
+    "topics": [
+      "learning technology",
+      "AI in training",
+      "skills development",
+      "workflow automation"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "L&D leaders",
+      "talent development managers",
+      "leadership development practitioners",
+      "HR leaders"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-07T14:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_47454d6093ab6c4b",
+    "event_url": "https://www.franklincovey.com/events/webcast-series/the-7-habits-effect/",
+    "evidence": [
+      {
+        "claim": "Title and date/time on registration page",
+        "excerpt": "Webcast Date/Time January 7, 2027 1:00 pm-2:00 pm ET",
+        "source_url": "https://www.fcevents.com/ehome/index.php?eventid=895583"
+      },
+      {
+        "claim": "Complimentary admission and skill scope",
+        "excerpt": "During this complimentary webcast, you will learn how you can: Help individuals be more proactive, prioritize more effectively, manage time better, collaborate and communicate more clearly and efficiently.",
+        "source_url": "https://www.fcevents.com/ehome/index.php?eventid=895583"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "FranklinCovey",
+    "organizer_url": "https://www.franklincovey.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.fcevents.com/ehome/index.php?eventid=895583"
+    ],
+    "registration_url": "https://www.fcevents.com/ehome/index.php?eventid=895583",
+    "roundup_week": "2027/RW01_2027-01-03_to_2027-01-09",
+    "source_urls": [
+      "https://www.fcevents.com/ehome/index.php?eventid=895583",
+      "https://www.franklincovey.com/events/webcast-series/the-7-habits-effect/"
+    ],
+    "start_datetime": "2027-01-07T13:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "L&D leaders",
+            "talent development managers",
+            "leadership development practitioners",
+            "HR leaders"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-07T14:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.franklincovey.com/events/webcast-series/the-7-habits-effect/",
+          "evidence": [
+            {
+              "claim": "Title and date/time on registration page",
+              "excerpt": "Webcast Date/Time January 7, 2027 1:00 pm-2:00 pm ET",
+              "source_url": "https://www.fcevents.com/ehome/index.php?eventid=895583"
+            },
+            {
+              "claim": "Complimentary admission and skill scope",
+              "excerpt": "During this complimentary webcast, you will learn how you can: Help individuals be more proactive, prioritize more effectively, manage time better, collaborate and communicate more clearly and efficiently.",
+              "source_url": "https://www.fcevents.com/ehome/index.php?eventid=895583"
+            }
+          ],
+          "language": "en",
+          "organizer": "FranklinCovey",
+          "organizer_url": "https://www.franklincovey.com",
+          "price_type": "free",
+          "registration_url": "https://www.fcevents.com/ehome/index.php?eventid=895583",
+          "source_urls": [
+            "https://www.franklincovey.com/events/webcast-series/the-7-habits-effect/",
+            "https://www.fcevents.com/ehome/index.php?eventid=895583"
+          ],
+          "start_datetime": "2027-01-07T13:00:00-05:00",
+          "summary": "Complimentary one-hour FranklinCovey webcast introducing the updated 7 Habits framework for developing foundational interpersonal, prioritization, and collaboration skills across multi-modality workforce deployments in an AI-accelerated workplace.",
+          "timezone": "America/New_York",
+          "title": "The 7 Habits Effect",
+          "topics": [
+            "leadership development",
+            "workplace skills",
+            "collaboration",
+            "culture"
+          ]
+        },
+        "sha256": "b3ff0268d1ee24f5172331cd1aa230b887e4be0c16e4a201f10115181f7c1210"
+      }
+    ],
+    "summary": "Complimentary one-hour FranklinCovey webcast introducing the updated 7 Habits framework for developing foundational interpersonal, prioritization, and collaboration skills across multi-modality workforce deployments in an AI-accelerated workplace.",
+    "timezone": "America/New_York",
+    "title": "The 7 Habits Effect",
+    "topics": [
+      "leadership development",
+      "workplace skills",
+      "collaboration",
+      "culture"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "leaders",
+      "people managers",
+      "HR and L&D leaders",
+      "talent development professionals"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-13T12:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_53f9703333447276",
+    "event_url": "https://www.franklincovey.com/events/webcast-series/raise-the-bar-raise-your-people/",
+    "evidence": [
+      {
+        "claim": "Title and organizer on FranklinCovey page",
+        "excerpt": "Webcasts Raise the Bar. Raise Your People. High Expectations Don’t Have to Burn Teams Out.",
+        "source_url": "https://www.franklincovey.com/events/webcast-series/raise-the-bar-raise-your-people/"
+      },
+      {
+        "claim": "Date, start/end time, and zero cost on registration page",
+        "excerpt": "January 13, 2027 11:00 am - 12:00 pm ET",
+        "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900198"
+      },
+      {
+        "claim": "Zero-cost admission",
+        "excerpt": "Total Cost $ 0.00",
+        "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900198"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "FranklinCovey",
+    "organizer_url": "https://www.franklincovey.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://na.eventscloud.com/ereg/newreg.php?eventid=900198"
+    ],
+    "registration_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900198",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://na.eventscloud.com/ereg/newreg.php?eventid=900198",
+      "https://www.franklincovey.com/events/webcast-series/raise-the-bar-raise-your-people/"
+    ],
+    "start_datetime": "2027-01-13T11:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "leaders",
+            "people managers",
+            "HR and L&D leaders",
+            "talent development professionals"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-13T12:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.franklincovey.com/events/webcast-series/raise-the-bar-raise-your-people/",
+          "evidence": [
+            {
+              "claim": "Title and organizer on FranklinCovey page",
+              "excerpt": "Webcasts Raise the Bar. Raise Your People. High Expectations Don’t Have to Burn Teams Out.",
+              "source_url": "https://www.franklincovey.com/events/webcast-series/raise-the-bar-raise-your-people/"
+            },
+            {
+              "claim": "Date, start/end time, and zero cost on registration page",
+              "excerpt": "January 13, 2027 11:00 am - 12:00 pm ET",
+              "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900198"
+            },
+            {
+              "claim": "Zero-cost admission",
+              "excerpt": "Total Cost $ 0.00",
+              "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900198"
+            }
+          ],
+          "language": "en",
+          "organizer": "FranklinCovey",
+          "organizer_url": "https://www.franklincovey.com",
+          "price_type": "free",
+          "registration_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900198",
+          "source_urls": [
+            "https://www.franklincovey.com/events/webcast-series/raise-the-bar-raise-your-people/",
+            "https://na.eventscloud.com/ereg/newreg.php?eventid=900198"
+          ],
+          "start_datetime": "2027-01-13T11:00:00-05:00",
+          "summary": "One-hour FranklinCovey live webcast examining how leaders establish scalable leadership standards, align daily behaviors to strategic goals, and lead AI and organizational transformations without triggering burnout. Registration page lists Total Cost $ 0.00.",
+          "timezone": "America/New_York",
+          "title": "Raise the Bar. Raise Your People.",
+          "topics": [
+            "leadership development",
+            "employee engagement",
+            "burnout prevention",
+            "change management"
+          ]
+        },
+        "sha256": "77e2753fb4953689c4475d830bc1a286d940206319eb42307ccf275187db70fc"
+      }
+    ],
+    "summary": "One-hour FranklinCovey live webcast examining how leaders establish scalable leadership standards, align daily behaviors to strategic goals, and lead AI and organizational transformations without triggering burnout. Registration page lists Total Cost $ 0.00.",
+    "timezone": "America/New_York",
+    "title": "Raise the Bar. Raise Your People.",
+    "topics": [
+      "leadership development",
+      "employee engagement",
+      "burnout prevention",
+      "change management"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "L&D leaders",
+      "instructional designers",
+      "learning technologists",
+      "performance support practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": 395,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-02-11T15:30:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_6b3b4286ca340230",
+    "event_url": "https://www.learningguild.com/event/ai-enablement-online-conference",
+    "evidence": [
+      {
+        "claim": "Title, dates, EST schedule, and standard price",
+        "excerpt": "Virtual Event AI Enablement Online Conference Virtual Event February 10, 2027 @ 11:25 am – February 11, 2027 @ 3:30 pm EST $395.00",
+        "source_url": "https://www.learningguild.com/event/ai-enablement-online-conference"
+      },
+      {
+        "claim": "Pricing tiers and AI workflow enablement scope",
+        "excerpt": "AI Enablement Online Conference Registration Standard Price: $395 Professional and Enterprise members: Free",
+        "source_url": "https://www.learningguild.com/event/ai-enablement-online-conference"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Learning Guild",
+    "organizer_url": "https://www.learningguild.com",
+    "price_type": "paid",
+    "registration_aliases": [
+      "https://www.learningguild.com/event/ai-enablement-online-conference"
+    ],
+    "registration_url": "https://www.learningguild.com/event/ai-enablement-online-conference",
+    "roundup_week": "2027/RW06_2027-02-07_to_2027-02-13",
+    "source_urls": [
+      "https://www.learningguild.com/event/ai-enablement-online-conference"
+    ],
+    "start_datetime": "2027-02-10T11:25:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "L&D leaders",
+            "instructional designers",
+            "learning technologists",
+            "performance support practitioners"
+          ],
+          "cost": 395,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-02-11T15:30:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.learningguild.com/event/ai-enablement-online-conference",
+          "evidence": [
+            {
+              "claim": "Title, dates, EST schedule, and standard price",
+              "excerpt": "Virtual Event AI Enablement Online Conference Virtual Event February 10, 2027 @ 11:25 am – February 11, 2027 @ 3:30 pm EST $395.00",
+              "source_url": "https://www.learningguild.com/event/ai-enablement-online-conference"
+            },
+            {
+              "claim": "Pricing tiers and AI workflow enablement scope",
+              "excerpt": "AI Enablement Online Conference Registration Standard Price: $395 Professional and Enterprise members: Free",
+              "source_url": "https://www.learningguild.com/event/ai-enablement-online-conference"
+            }
+          ],
+          "language": "en",
+          "organizer": "Learning Guild",
+          "organizer_url": "https://www.learningguild.com",
+          "price_type": "paid",
+          "registration_url": "https://www.learningguild.com/event/ai-enablement-online-conference",
+          "source_urls": [
+            "https://www.learningguild.com/event/ai-enablement-online-conference"
+          ],
+          "start_datetime": "2027-02-10T11:25:00-05:00",
+          "summary": "Two-day Learning Guild virtual online conference exploring how organizations bring AI into everyday workflows to help employees find answers, build skills, and improve individual and team performance. Standard registration is $395.00 (free for Professional and Enterprise members).",
+          "timezone": "America/New_York",
+          "title": "AI Enablement Online Conference",
+          "topics": [
+            "AI enablement",
+            "workflow learning",
+            "performance support",
+            "productivity"
+          ]
+        },
+        "sha256": "f42770c8208b0b6c1273f1e9910059c4be81f4b15fbb5f7cf9273a1bc12cd8e0"
+      }
+    ],
+    "summary": "Two-day Learning Guild virtual online conference exploring how organizations bring AI into everyday workflows to help employees find answers, build skills, and improve individual and team performance. Standard registration is $395.00 (free for Professional and Enterprise members).",
+    "timezone": "America/New_York",
+    "title": "AI Enablement Online Conference",
+    "topics": [
+      "AI enablement",
+      "workflow learning",
+      "performance support",
+      "productivity"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
     "verification_status": "pending"
   },
   {
@@ -526,232 +1533,442 @@
   },
   {
     "audience": [
-      "Leadership development leaders",
-      "Chief Learning Officers",
-      "Succession planning professionals",
-      "Talent management leaders"
+      "training managers",
+      "L&D practitioners",
+      "coaches",
+      "talent development leaders"
     ],
     "conflict_flags": [],
-    "cost": null,
-    "discovered_at": "2026-12-01T02:19:14Z",
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
     "discovered_by": [
       "antigravity"
     ],
     "editorial_score": 0,
     "editorial_status": "pending",
-    "end_datetime": "2026-12-16T15:00:00-06:00",
+    "end_datetime": "2027-01-14T15:00:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_7d1bbc7054b85ce6",
-    "event_url": "https://www.chieflearningofficer.com/event/what-employees-want-from-their-leaders-insights-from-hogans-global-research/",
+    "event_id": "evt_70c9b0242c34cb4d",
+    "event_url": "https://www.trainingmagnetwork.com/events/4673",
     "evidence": [
       {
-        "claim": "Title, date, time, webinar format, and focus",
-        "excerpt": "What Employees Want From Their Leaders: Insights From Hogan’s Global Research Dec. 16 @ 2:00 pm – 3:00 pm ... In this webinar, Hogan Assessments will share findings from The Leadership Divide",
-        "source_url": "https://www.chieflearningofficer.com/event/what-employees-want-from-their-leaders-insights-from-hogans-global-research/"
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Thu, Jan 14, 2027 at 11AM Pacific / 2PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4673"
       },
       {
-        "claim": "Year, IANA timezone, and RingCentral virtual registration URL",
-        "excerpt": "start_date: 2026-12-16 14:00:00, end_date: 2026-12-16 15:00:00, timezone: America/Chicago, categories=clo-webinar",
-        "source_url": "https://www.chieflearningofficer.com/wp-json/tribe/events/v1/events/?categories=clo-webinar&per_page=10"
+        "claim": "Title and learning-based coaching description",
+        "excerpt": "Learning-based coaching actually facilitates greater reinforcement for training while not requiring leaders to solely coach.",
+        "source_url": "https://www.trainingmagnetwork.com/events/4673"
       }
     ],
     "language": "en",
     "last_verified_at": null,
-    "organizer": "Chief Learning Officer",
-    "organizer_url": "https://www.chieflearningofficer.com/events/category/clo-webinar/",
-    "price_type": "unknown",
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
     "registration_aliases": [
-      "https://events.ringcentral.com/events/what-employees-want-from-their-leaders-insights-from-hogan-s-global-research"
+      "https://www.trainingmagnetwork.com/events/4673"
     ],
-    "registration_url": "https://events.ringcentral.com/events/what-employees-want-from-their-leaders-insights-from-hogan-s-global-research",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "registration_url": "https://www.trainingmagnetwork.com/events/4673",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
     "source_urls": [
-      "https://www.chieflearningofficer.com/event/what-employees-want-from-their-leaders-insights-from-hogans-global-research/",
-      "https://www.chieflearningofficer.com/wp-json/tribe/events/v1/events/?categories=clo-webinar&per_page=10"
+      "https://www.trainingmagnetwork.com/events/4673"
     ],
-    "start_datetime": "2026-12-16T14:00:00-06:00",
+    "start_datetime": "2027-01-14T14:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/antigravity/antigravity-2026-11-30-202207-cb8c8c29.json",
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
         "raw": {
           "audience": [
-            "Leadership development leaders",
-            "Chief Learning Officers",
-            "Succession planning professionals",
-            "Talent management leaders"
+            "training managers",
+            "L&D practitioners",
+            "coaches",
+            "talent development leaders"
           ],
-          "cost": null,
-          "discovered_at": "2026-12-01T02:19:14Z",
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
           "discovered_by": [
             "antigravity"
           ],
-          "end_datetime": "2026-12-16T15:00:00-06:00",
+          "end_datetime": "2027-01-14T15:00:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://www.chieflearningofficer.com/event/what-employees-want-from-their-leaders-insights-from-hogans-global-research/",
+          "event_url": "https://www.trainingmagnetwork.com/events/4673",
           "evidence": [
             {
-              "claim": "Title, date, time, webinar format, and focus",
-              "excerpt": "What Employees Want From Their Leaders: Insights From Hogan’s Global Research Dec. 16 @ 2:00 pm – 3:00 pm ... In this webinar, Hogan Assessments will share findings from The Leadership Divide",
-              "source_url": "https://www.chieflearningofficer.com/event/what-employees-want-from-their-leaders-insights-from-hogans-global-research/"
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Thu, Jan 14, 2027 at 11AM Pacific / 2PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4673"
             },
             {
-              "claim": "Year, IANA timezone, and RingCentral virtual registration URL",
-              "excerpt": "start_date: 2026-12-16 14:00:00, end_date: 2026-12-16 15:00:00, timezone: America/Chicago, categories=clo-webinar",
-              "source_url": "https://www.chieflearningofficer.com/wp-json/tribe/events/v1/events/?categories=clo-webinar&per_page=10"
+              "claim": "Title and learning-based coaching description",
+              "excerpt": "Learning-based coaching actually facilitates greater reinforcement for training while not requiring leaders to solely coach.",
+              "source_url": "https://www.trainingmagnetwork.com/events/4673"
             }
           ],
           "language": "en",
-          "organizer": "Chief Learning Officer",
-          "organizer_url": "https://www.chieflearningofficer.com/events/category/clo-webinar/",
-          "price_type": "unknown",
-          "registration_url": "https://events.ringcentral.com/events/what-employees-want-from-their-leaders-insights-from-hogan-s-global-research",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4673",
           "source_urls": [
-            "https://www.chieflearningofficer.com/event/what-employees-want-from-their-leaders-insights-from-hogans-global-research/",
-            "https://www.chieflearningofficer.com/wp-json/tribe/events/v1/events/?categories=clo-webinar&per_page=10"
+            "https://www.trainingmagnetwork.com/events/4673"
           ],
-          "start_datetime": "2026-12-16T14:00:00-06:00",
-          "summary": "Chief Learning Officer webinar featuring Hogan Assessments sharing global study findings from The Leadership Divide on comparing executive personality data with employee leadership expectations to inform succession and leadership development.",
-          "timezone": "America/Chicago",
-          "title": "What Employees Want From Their Leaders: Insights From Hogan’s Global Research",
+          "start_datetime": "2027-01-14T14:00:00-05:00",
+          "summary": "One-hour Training Magazine Network webinar with Tim Hagen (President, Progress Coaching) demonstrating a replicable learning-based coaching methodology that aligns coaching with training deliverables to reinforce learning transfer without placing the full coaching burden on managers.",
+          "timezone": "America/New_York",
+          "title": "How Learning-based Coaching Solves the Training Reinforcement Problem",
           "topics": [
-            "Leadership development",
-            "Leadership assessment",
-            "Succession planning",
-            "Organizational research"
+            "training reinforcement",
+            "coaching",
+            "learning transfer",
+            "leadership development"
           ]
         },
-        "sha256": "6611f7d0f64e2bbbc0dac64146c59ab6f326ca407f44380362ae1cb6976d1425"
+        "sha256": "79b4785a791b33e543cf51c84560bfb1307569855f7457355e3aee720374cfa5"
       }
     ],
-    "summary": "Chief Learning Officer webinar featuring Hogan Assessments sharing global study findings from The Leadership Divide on comparing executive personality data with employee leadership expectations to inform succession and leadership development.",
-    "timezone": "America/Chicago",
-    "title": "What Employees Want From Their Leaders: Insights From Hogan’s Global Research",
+    "summary": "One-hour Training Magazine Network webinar with Tim Hagen (President, Progress Coaching) demonstrating a replicable learning-based coaching methodology that aligns coaching with training deliverables to reinforce learning transfer without placing the full coaching burden on managers.",
+    "timezone": "America/New_York",
+    "title": "How Learning-based Coaching Solves the Training Reinforcement Problem",
     "topics": [
-      "Leadership development",
-      "Leadership assessment",
-      "Succession planning",
-      "Organizational research"
+      "training reinforcement",
+      "coaching",
+      "learning transfer",
+      "leadership development"
     ],
-    "updated_at": "2026-12-01T02:19:14Z",
+    "updated_at": "2026-12-08T16:16:28Z",
     "verification_status": "pending"
   },
   {
     "audience": [
-      "L&D practitioners",
-      "Training managers",
-      "Frontline workforce enablement leaders"
+      "HR leaders",
+      "People leaders"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-08T18:29:41+00:00",
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-19T12:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_73fc9dc9bebde16c",
+    "event_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity",
+    "evidence": [
+      {
+        "claim": "datetime",
+        "excerpt": "January 19, 2027 11:00 AM - 12:00 PM ET Register",
+        "source_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+      },
+      {
+        "claim": "topic",
+        "excerpt": "Strengthening employee support, organizational trust and the capacity for change.",
+        "source_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "The Conference Board",
+    "organizer_url": "https://www.conference-board.org",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+    ],
+    "registration_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
+    "source_urls": [
+      "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+    ],
+    "start_datetime": "2027-01-19T11:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/chatgpt/chatgpt-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "HR leaders",
+            "People leaders"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-08T18:29:41+00:00",
+          "discovered_by": [
+            "chatgpt"
+          ],
+          "end_datetime": "2027-01-19T12:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity",
+          "evidence": [
+            {
+              "claim": "datetime",
+              "excerpt": "January 19, 2027 11:00 AM - 12:00 PM ET Register",
+              "source_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+            },
+            {
+              "claim": "topic",
+              "excerpt": "Strengthening employee support, organizational trust and the capacity for change.",
+              "source_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+            }
+          ],
+          "language": "en",
+          "organizer": "The Conference Board",
+          "organizer_url": "https://www.conference-board.org",
+          "price_type": "unknown",
+          "registration_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity#registerSection",
+          "source_urls": [
+            "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+          ],
+          "start_datetime": "2027-01-19T11:00:00-05:00",
+          "summary": "An online webcast on the systems and resources that support employees through disruption and organizational change.",
+          "timezone": "America/New_York",
+          "title": "People Continuity: Building a Resilient Workforce in 2027",
+          "topics": [
+            "workforce development",
+            "change management",
+            "employee engagement"
+          ]
+        },
+        "sha256": "ec310935ac00ea10f765a8f9b3dc84e3e9d03b9a13ef49e87a98da12b25aaad7"
+      }
+    ],
+    "summary": "An online webcast on the systems and resources that support employees through disruption and organizational change.",
+    "timezone": "America/New_York",
+    "title": "People Continuity: Building a Resilient Workforce in 2027",
+    "topics": [
+      "workforce development",
+      "change management",
+      "employee engagement"
+    ],
+    "updated_at": "2026-12-08T18:29:41+00:00",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "instructional designers",
+      "learning experience designers",
+      "eLearning developers"
     ],
     "conflict_flags": [],
     "cost": 0,
-    "discovered_at": "2026-11-30T20:15:00Z",
+    "discovered_at": "2026-12-08T16:16:28Z",
     "discovered_by": [
       "antigravity"
     ],
     "editorial_score": 0,
     "editorial_status": "pending",
-    "end_datetime": "2026-12-15T18:00:00+11:00",
+    "end_datetime": "2027-01-07T16:00:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_7e995682b00e0a2b",
-    "event_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock",
+    "event_id": "evt_77fef29d907e16cd",
+    "event_url": "https://www.trainingmagnetwork.com/events/4662",
     "evidence": [
       {
-        "claim": "datetime",
-        "excerpt": "Free webinar. December 15, Tuesday, 5:00 PM AEDT. 1 hour",
-        "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Thu, Jan 07, 2027 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4662"
       },
       {
-        "claim": "price",
-        "excerpt": "Free webinar",
-        "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
-      },
-      {
-        "claim": "relevance",
-        "excerpt": "Join a panel of L&D practitioners from different industries to hear how they fit training into busy shifts... and how an LMS saves time with automated assignments, reminders and reports.",
-        "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+        "claim": "Title and learning outcomes",
+        "excerpt": "Design Custom and Cohesive AI Icons and Illustrations Speaker Christy Tucker Learning Experience Design (LXD) Consultant",
+        "source_url": "https://www.trainingmagnetwork.com/events/4662"
       }
     ],
-    "language": "English",
+    "language": "en",
     "last_verified_at": null,
-    "organizer": "iSpring Solutions",
-    "organizer_url": "https://www.ispringsolutions.com",
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
     "price_type": "free",
     "registration_aliases": [
-      "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+      "https://www.trainingmagnetwork.com/events/4662"
     ],
-    "registration_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "registration_url": "https://www.trainingmagnetwork.com/events/4662",
+    "roundup_week": "2027/RW01_2027-01-03_to_2027-01-09",
     "source_urls": [
-      "https://www.ispringsolutions.com/webinars",
-      "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+      "https://www.trainingmagnetwork.com/events/4662"
     ],
-    "start_datetime": "2026-12-15T17:00:00+11:00",
+    "start_datetime": "2027-01-07T15:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/antigravity/antigravity-2026-11-30.json",
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
         "raw": {
           "audience": [
-            "L&D practitioners",
-            "Training managers",
-            "Frontline workforce enablement leaders"
+            "instructional designers",
+            "learning experience designers",
+            "eLearning developers"
           ],
           "cost": 0,
-          "discovered_at": "2026-11-30T20:15:00Z",
+          "discovered_at": "2026-12-08T16:16:28Z",
           "discovered_by": [
             "antigravity"
           ],
-          "end_datetime": "2026-12-15T18:00:00+11:00",
+          "end_datetime": "2027-01-07T16:00:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock",
+          "event_url": "https://www.trainingmagnetwork.com/events/4662",
           "evidence": [
             {
-              "claim": "datetime",
-              "excerpt": "Free webinar. December 15, Tuesday, 5:00 PM AEDT. 1 hour",
-              "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Thu, Jan 07, 2027 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4662"
             },
             {
-              "claim": "price",
-              "excerpt": "Free webinar",
-              "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
-            },
-            {
-              "claim": "relevance",
-              "excerpt": "Join a panel of L&D practitioners from different industries to hear how they fit training into busy shifts... and how an LMS saves time with automated assignments, reminders and reports.",
-              "source_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+              "claim": "Title and learning outcomes",
+              "excerpt": "Design Custom and Cohesive AI Icons and Illustrations Speaker Christy Tucker Learning Experience Design (LXD) Consultant",
+              "source_url": "https://www.trainingmagnetwork.com/events/4662"
             }
           ],
-          "language": "English",
-          "organizer": "iSpring Solutions",
-          "organizer_url": "https://www.ispringsolutions.com",
+          "language": "en",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
           "price_type": "free",
-          "registration_url": "https://www.ispringsolutions.com/webinars/training-on-the-clock",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4662",
           "source_urls": [
-            "https://www.ispringsolutions.com/webinars",
-            "https://www.ispringsolutions.com/webinars/training-on-the-clock"
+            "https://www.trainingmagnetwork.com/events/4662"
           ],
-          "start_datetime": "2026-12-15T17:00:00+11:00",
-          "summary": "Free one-hour iSpring practitioner panel hosted by Laura Ray examining how L&D teams deliver timely training to shift-based and frontline workforces using automated LMS assignments, reminders, and on-the-job reporting.",
-          "timezone": "Australia/Sydney",
-          "title": "Training on the Clock: How L&D Teams Keep Shift Workers Up to Speed",
+          "start_datetime": "2027-01-07T15:00:00-05:00",
+          "summary": "Hands-on one-hour Training Magazine Network webinar with learning experience design consultant Christy Tucker demonstrating a tool-agnostic AI image prompt framework and reference-image workflow for creating visually cohesive icon and illustration sets for training.",
+          "timezone": "America/New_York",
+          "title": "Design Custom and Cohesive AI Icons and Illustrations",
           "topics": [
-            "Frontline training",
-            "LMS automation",
-            "Workforce enablement",
-            "Operational learning"
+            "learning experience design",
+            "AI image generation",
+            "visual design",
+            "eLearning development"
           ]
         },
-        "sha256": "bb661405f5df72363b8d14aab46e767193bcedd044d10129c0d090eeef6da925"
+        "sha256": "d6b93e717bfe2fa581ec21e7aff80372d994bea09ee584c9b7b2fa304faf50cb"
       }
     ],
-    "summary": "Free one-hour iSpring practitioner panel hosted by Laura Ray examining how L&D teams deliver timely training to shift-based and frontline workforces using automated LMS assignments, reminders, and on-the-job reporting.",
-    "timezone": "Australia/Sydney",
-    "title": "Training on the Clock: How L&D Teams Keep Shift Workers Up to Speed",
+    "summary": "Hands-on one-hour Training Magazine Network webinar with learning experience design consultant Christy Tucker demonstrating a tool-agnostic AI image prompt framework and reference-image workflow for creating visually cohesive icon and illustration sets for training.",
+    "timezone": "America/New_York",
+    "title": "Design Custom and Cohesive AI Icons and Illustrations",
     "topics": [
-      "Frontline training",
-      "LMS automation",
-      "Workforce enablement",
-      "Operational learning"
+      "learning experience design",
+      "AI image generation",
+      "visual design",
+      "eLearning development"
     ],
-    "updated_at": "2026-11-30T20:15:00Z",
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "leaders",
+      "L&D leaders",
+      "AI transformation leads",
+      "people managers"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-15T12:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_7ed5bc69d59d7ed2",
+    "event_url": "https://www.franklincovey.com/events/webcast-series/beyond-ai-adoption/",
+    "evidence": [
+      {
+        "claim": "Title and workflow redesign objectives on FranklinCovey page",
+        "excerpt": "Beyond AI Adoption How Great Leaders Turn AI Use Into Breakthrough Results",
+        "source_url": "https://www.franklincovey.com/events/webcast-series/beyond-ai-adoption/"
+      },
+      {
+        "claim": "Date, time, and Eastern Time on registration page",
+        "excerpt": "January 15, 2027 11:00 am - 12:00 pm ET",
+        "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900584"
+      },
+      {
+        "claim": "Zero-cost admission",
+        "excerpt": "Total Cost $ 0.00",
+        "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900584"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "FranklinCovey",
+    "organizer_url": "https://www.franklincovey.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://na.eventscloud.com/ereg/newreg.php?eventid=900584"
+    ],
+    "registration_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900584",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://na.eventscloud.com/ereg/newreg.php?eventid=900584",
+      "https://www.franklincovey.com/events/webcast-series/beyond-ai-adoption/"
+    ],
+    "start_datetime": "2027-01-15T11:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "leaders",
+            "L&D leaders",
+            "AI transformation leads",
+            "people managers"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-15T12:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.franklincovey.com/events/webcast-series/beyond-ai-adoption/",
+          "evidence": [
+            {
+              "claim": "Title and workflow redesign objectives on FranklinCovey page",
+              "excerpt": "Beyond AI Adoption How Great Leaders Turn AI Use Into Breakthrough Results",
+              "source_url": "https://www.franklincovey.com/events/webcast-series/beyond-ai-adoption/"
+            },
+            {
+              "claim": "Date, time, and Eastern Time on registration page",
+              "excerpt": "January 15, 2027 11:00 am - 12:00 pm ET",
+              "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900584"
+            },
+            {
+              "claim": "Zero-cost admission",
+              "excerpt": "Total Cost $ 0.00",
+              "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900584"
+            }
+          ],
+          "language": "en",
+          "organizer": "FranklinCovey",
+          "organizer_url": "https://www.franklincovey.com",
+          "price_type": "free",
+          "registration_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900584",
+          "source_urls": [
+            "https://www.franklincovey.com/events/webcast-series/beyond-ai-adoption/",
+            "https://na.eventscloud.com/ereg/newreg.php?eventid=900584"
+          ],
+          "start_datetime": "2027-01-15T11:00:00-05:00",
+          "summary": "One-hour FranklinCovey live webcast examining how leaders build trust, safety, and redesigned human-plus-agent workflows so organizations move beyond basic AI experimentation into measurable performance breakthroughs. Registration page lists Total Cost $ 0.00.",
+          "timezone": "America/New_York",
+          "title": "Beyond AI Adoption",
+          "topics": [
+            "AI adoption",
+            "workflow redesign",
+            "leadership development",
+            "human-AI collaboration"
+          ]
+        },
+        "sha256": "7ee5d8c4956f1be6c357a6ff76209fa851034fc127b2dd6de9d6b6e13cdb6d47"
+      }
+    ],
+    "summary": "One-hour FranklinCovey live webcast examining how leaders build trust, safety, and redesigned human-plus-agent workflows so organizations move beyond basic AI experimentation into measurable performance breakthroughs. Registration page lists Total Cost $ 0.00.",
+    "timezone": "America/New_York",
+    "title": "Beyond AI Adoption",
+    "topics": [
+      "AI adoption",
+      "workflow redesign",
+      "leadership development",
+      "human-AI collaboration"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
     "verification_status": "pending"
   },
   {
@@ -861,6 +2078,113 @@
       "Emerging learning technology"
     ],
     "updated_at": "2026-12-01T02:18:30Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "L&D leaders",
+      "performance improvement practitioners",
+      "training managers"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-02-18T15:45:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_8ded15a2c10223c6",
+    "event_url": "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap/",
+    "evidence": [
+      {
+        "claim": "Title, sponsor, date, and start time",
+        "excerpt": "[Leader Talk] Closing the Learning-to-Performance Gap Sponsored by Training Industry, Inc. 18 Feb 2027 11:00 am ET Reserve Your Spot",
+        "source_url": "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap/"
+      },
+      {
+        "claim": "Agenda window",
+        "excerpt": "AGENDA 11:00 – 11:45 a.m. ET Stay Tuned For More Details 12:00 – 12:45 p.m. ET Stay Tuned For More Details 1:00 – 1:45 p.m. ET Stay Tuned For More Details 2:00 – 2:45 p.m. ET Stay Tuned For More Details 3:00 – 3:45 p.m. ET Stay Tuned For More Details",
+        "source_url": "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap/"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Industry, Inc.",
+    "organizer_url": "https://trainingindustry.com",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap"
+    ],
+    "registration_url": "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap",
+    "roundup_week": "2027/RW07_2027-02-14_to_2027-02-20",
+    "source_urls": [
+      "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap/"
+    ],
+    "start_datetime": "2027-02-18T11:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "L&D leaders",
+            "performance improvement practitioners",
+            "training managers"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-02-18T15:45:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap/",
+          "evidence": [
+            {
+              "claim": "Title, sponsor, date, and start time",
+              "excerpt": "[Leader Talk] Closing the Learning-to-Performance Gap Sponsored by Training Industry, Inc. 18 Feb 2027 11:00 am ET Reserve Your Spot",
+              "source_url": "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap/"
+            },
+            {
+              "claim": "Agenda window",
+              "excerpt": "AGENDA 11:00 – 11:45 a.m. ET Stay Tuned For More Details 12:00 – 12:45 p.m. ET Stay Tuned For More Details 1:00 – 1:45 p.m. ET Stay Tuned For More Details 2:00 – 2:45 p.m. ET Stay Tuned For More Details 3:00 – 3:45 p.m. ET Stay Tuned For More Details",
+              "source_url": "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap/"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Industry, Inc.",
+          "organizer_url": "https://trainingindustry.com",
+          "price_type": "unknown",
+          "registration_url": "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap/",
+          "source_urls": [
+            "https://trainingindustry.com/webinar/performance-management/leader-talk-closing-the-learning-to-performance-gap/"
+          ],
+          "start_datetime": "2027-02-18T11:00:00-05:00",
+          "summary": "Training Industry Leader Talk virtual event exploring practical strategies for knowledge transfer, skill reinforcement, and manager coaching before, during, and after training so L&D moves beyond completion metrics to measurable workplace performance. Admission cost is not listed on the public event page.",
+          "timezone": "America/New_York",
+          "title": "[Leader Talk] Closing the Learning-to-Performance Gap",
+          "topics": [
+            "performance improvement",
+            "learning transfer",
+            "skill reinforcement",
+            "measurement"
+          ]
+        },
+        "sha256": "50aae0187ceccbcf8bb52bdce59dfae9f3cc7ac77c0a4eae37185b3e564f2476"
+      }
+    ],
+    "summary": "Training Industry Leader Talk virtual event exploring practical strategies for knowledge transfer, skill reinforcement, and manager coaching before, during, and after training so L&D moves beyond completion metrics to measurable workplace performance. Admission cost is not listed on the public event page.",
+    "timezone": "America/New_York",
+    "title": "[Leader Talk] Closing the Learning-to-Performance Gap",
+    "topics": [
+      "performance improvement",
+      "learning transfer",
+      "skill reinforcement",
+      "measurement"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
     "verification_status": "pending"
   },
   {
@@ -984,416 +2308,111 @@
   },
   {
     "audience": [
-      "L&D leaders",
-      "Training managers",
-      "Performance support specialists",
-      "Workforce upskilling teams"
+      "change leaders",
+      "training managers",
+      "leadership practitioners",
+      "organizational development specialists"
     ],
     "conflict_flags": [],
     "cost": 0,
-    "discovered_at": "2026-12-01T02:18:30Z",
+    "discovered_at": "2026-12-08T16:16:28Z",
     "discovered_by": [
       "antigravity"
     ],
     "editorial_score": 0,
     "editorial_status": "pending",
-    "end_datetime": "2026-12-16T16:00:00-05:00",
+    "end_datetime": "2027-01-27T13:00:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_93b5f49a6cd8a50d",
-    "event_url": "https://www.trainingmagnetwork.com/events/4647",
+    "event_id": "evt_cb154e885a41a05f",
+    "event_url": "https://www.trainingmagnetwork.com/events/4610",
     "evidence": [
       {
-        "claim": "Title, date, start time, duration, virtual webinar format, and free pricing",
-        "excerpt": "How Do You Build AI Fluency Inside the Actual Work? ... Date and Time Wed, Dec 16, 2026 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
-        "source_url": "https://www.trainingmagnetwork.com/events/4647"
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Wed, Jan 27, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4610"
       },
       {
-        "claim": "Practical workflow learning focus",
-        "excerpt": "Joe and Markus walk through how to turn that picture into fluency, role by role: choosing the first tasks to work on, helping people learn inside the work rather than around it",
-        "source_url": "https://www.trainingmagnetwork.com/events/4647"
+        "claim": "Title and speaker",
+        "excerpt": "Five Keys for Turning Change into Lasting Results Speaker Dr. Mary Lippitt Founder, Enterprise Management Limited",
+        "source_url": "https://www.trainingmagnetwork.com/events/4610"
       }
     ],
     "language": "en",
     "last_verified_at": null,
     "organizer": "Training Magazine Network",
-    "organizer_url": "https://www.trainingmagnetwork.com/calendar",
+    "organizer_url": "https://www.trainingmagnetwork.com",
     "price_type": "free",
     "registration_aliases": [
-      "https://www.trainingmagnetwork.com/events/4647"
+      "https://www.trainingmagnetwork.com/events/4610"
     ],
-    "registration_url": "https://www.trainingmagnetwork.com/events/4647",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "registration_url": "https://www.trainingmagnetwork.com/events/4610",
+    "roundup_week": "2027/RW04_2027-01-24_to_2027-01-30",
     "source_urls": [
-      "https://www.trainingmagnetwork.com/events/4647"
+      "https://www.trainingmagnetwork.com/events/4610"
     ],
-    "start_datetime": "2026-12-16T15:00:00-05:00",
+    "start_datetime": "2027-01-27T12:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/antigravity/antigravity-2026-11-30-202207-cb8c8c29.json",
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
         "raw": {
           "audience": [
-            "L&D leaders",
-            "Training managers",
-            "Performance support specialists",
-            "Workforce upskilling teams"
+            "change leaders",
+            "training managers",
+            "leadership practitioners",
+            "organizational development specialists"
           ],
           "cost": 0,
-          "discovered_at": "2026-12-01T02:18:30Z",
+          "discovered_at": "2026-12-08T16:16:28Z",
           "discovered_by": [
             "antigravity"
           ],
-          "end_datetime": "2026-12-16T16:00:00-05:00",
+          "end_datetime": "2027-01-27T13:00:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://www.trainingmagnetwork.com/events/4647",
+          "event_url": "https://www.trainingmagnetwork.com/events/4610",
           "evidence": [
             {
-              "claim": "Title, date, start time, duration, virtual webinar format, and free pricing",
-              "excerpt": "How Do You Build AI Fluency Inside the Actual Work? ... Date and Time Wed, Dec 16, 2026 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
-              "source_url": "https://www.trainingmagnetwork.com/events/4647"
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Wed, Jan 27, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4610"
             },
             {
-              "claim": "Practical workflow learning focus",
-              "excerpt": "Joe and Markus walk through how to turn that picture into fluency, role by role: choosing the first tasks to work on, helping people learn inside the work rather than around it",
-              "source_url": "https://www.trainingmagnetwork.com/events/4647"
+              "claim": "Title and speaker",
+              "excerpt": "Five Keys for Turning Change into Lasting Results Speaker Dr. Mary Lippitt Founder, Enterprise Management Limited",
+              "source_url": "https://www.trainingmagnetwork.com/events/4610"
             }
           ],
           "language": "en",
           "organizer": "Training Magazine Network",
-          "organizer_url": "https://www.trainingmagnetwork.com/calendar",
+          "organizer_url": "https://www.trainingmagnetwork.com",
           "price_type": "free",
-          "registration_url": "https://www.trainingmagnetwork.com/events/4647",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4610",
           "source_urls": [
-            "https://www.trainingmagnetwork.com/events/4647"
+            "https://www.trainingmagnetwork.com/events/4610"
           ],
-          "start_datetime": "2026-12-16T15:00:00-05:00",
-          "summary": "Practitioner-led Training Magazine Network webinar with Joe Leslie (VP of Global AI L&D, Golin) and Markus Bernhardt, Ph.D., on turning AI adoption bottlenecks into role-by-role fluency inside real daily workflows.",
+          "start_datetime": "2027-01-27T12:00:00-05:00",
+          "summary": "Interactive one-hour Training Magazine Network webinar with Dr. Mary Lippitt (Enterprise Management Ltd.) exploring five evidence-backed factors for bridging the gap between change plans and sustained organizational execution while overcoming four sources of resistance.",
           "timezone": "America/New_York",
-          "title": "How Do You Build AI Fluency Inside the Actual Work?",
+          "title": "Five Keys for Turning Change into Lasting Results",
           "topics": [
-            "AI fluency",
-            "Learning in the flow of work",
-            "Performance support",
-            "Workforce capability building"
+            "change management",
+            "leadership effectiveness",
+            "execution",
+            "organizational development"
           ]
         },
-        "sha256": "72485be4dd9316d2e7b52cc56143ce0a8daae5c7170768409db53a028d2fcd99"
+        "sha256": "6eba09c6fae7171859413cdf0aea13deaa4113dccc4cbb4f999e4d3a3af3a4ef"
       }
     ],
-    "summary": "Practitioner-led Training Magazine Network webinar with Joe Leslie (VP of Global AI L&D, Golin) and Markus Bernhardt, Ph.D., on turning AI adoption bottlenecks into role-by-role fluency inside real daily workflows.",
+    "summary": "Interactive one-hour Training Magazine Network webinar with Dr. Mary Lippitt (Enterprise Management Ltd.) exploring five evidence-backed factors for bridging the gap between change plans and sustained organizational execution while overcoming four sources of resistance.",
     "timezone": "America/New_York",
-    "title": "How Do You Build AI Fluency Inside the Actual Work?",
+    "title": "Five Keys for Turning Change into Lasting Results",
     "topics": [
-      "AI fluency",
-      "Learning in the flow of work",
-      "Performance support",
-      "Workforce capability building"
+      "change management",
+      "leadership effectiveness",
+      "execution",
+      "organizational development"
     ],
-    "updated_at": "2026-12-01T02:18:30Z",
-    "verification_status": "pending"
-  },
-  {
-    "audience": [
-      "LMS administrators",
-      "Learning technology managers",
-      "L&D operations professionals"
-    ],
-    "conflict_flags": [],
-    "cost": null,
-    "discovered_at": "2026-11-30T20:00:40Z",
-    "discovered_by": [
-      "antigravity"
-    ],
-    "editorial_score": 0,
-    "editorial_status": "pending",
-    "end_datetime": "2026-12-17T14:00:00-05:00",
-    "event_format": "virtual",
-    "event_id": "evt_c2f073df90e6847e",
-    "event_url": "https://eskillz.com/events/twelve-docebo-releases-2026/",
-    "evidence": [
-      {
-        "claim": "datetime",
-        "excerpt": "Date: Dec 17 2026. Time: Eastern 1:00 pm - 2:00 pm",
-        "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
-      },
-      {
-        "claim": "virtual_availability",
-        "excerpt": "The Twelve Releases of Docebo 2026 | eSkillz Webinar ... Category: Best Practices Webinar, Docebo Event",
-        "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
-      },
-      {
-        "claim": "relevance",
-        "excerpt": "We’ll revisit what changed, why each update made our list, and how you can put these releases to work in your own LMS... ideas to bring into your 2027 LMS planning.",
-        "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
-      }
-    ],
-    "language": "English",
-    "last_verified_at": null,
-    "organizer": "eSkillz",
-    "organizer_url": "https://eskillz.com",
-    "price_type": "unknown",
-    "registration_aliases": [
-      "https://eskillz.com/events/twelve-docebo-releases-2026"
-    ],
-    "registration_url": "https://eskillz.com/events/twelve-docebo-releases-2026",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
-    "source_urls": [
-      "https://eskillz.com/events/twelve-docebo-releases-2026/"
-    ],
-    "start_datetime": "2026-12-17T13:00:00-05:00",
-    "submissions": [
-      {
-        "file": "intake/antigravity/antigravity-2026-11-30.json",
-        "raw": {
-          "audience": [
-            "LMS administrators",
-            "Learning technology managers",
-            "L&D operations professionals"
-          ],
-          "cost": null,
-          "discovered_at": "2026-11-30T20:00:40Z",
-          "discovered_by": [
-            "antigravity"
-          ],
-          "end_datetime": "2026-12-17T14:00:00-05:00",
-          "event_format": "virtual",
-          "event_url": "https://eskillz.com/events/twelve-docebo-releases-2026/",
-          "evidence": [
-            {
-              "claim": "datetime",
-              "excerpt": "Date: Dec 17 2026. Time: Eastern 1:00 pm - 2:00 pm",
-              "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
-            },
-            {
-              "claim": "virtual_availability",
-              "excerpt": "The Twelve Releases of Docebo 2026 | eSkillz Webinar ... Category: Best Practices Webinar, Docebo Event",
-              "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
-            },
-            {
-              "claim": "relevance",
-              "excerpt": "We’ll revisit what changed, why each update made our list, and how you can put these releases to work in your own LMS... ideas to bring into your 2027 LMS planning.",
-              "source_url": "https://eskillz.com/events/twelve-docebo-releases-2026/"
-            }
-          ],
-          "language": "English",
-          "organizer": "eSkillz",
-          "organizer_url": "https://eskillz.com",
-          "price_type": "unknown",
-          "registration_url": "https://eskillz.com/events/twelve-docebo-releases-2026/",
-          "source_urls": [
-            "https://eskillz.com/events/twelve-docebo-releases-2026/"
-          ],
-          "start_datetime": "2026-12-17T13:00:00-05:00",
-          "summary": "Live eSkillz Best Practices webinar led by Senior Consultant Julie Koroly-Steinbrecher reviewing 12 standout 2026 Docebo LMS platform releases, practical admin and learner-experience use cases, and recommendations for 2027 LMS planning.",
-          "timezone": "America/New_York",
-          "title": "The Twelve Releases of Docebo: Putting a Bow on Our 2026 Favorites",
-          "topics": [
-            "Learning management systems",
-            "Docebo",
-            "Learning technology",
-            "LMS administration"
-          ]
-        },
-        "sha256": "891ababcf0d03ff041de51c3ea734598ee577c47f89488754309bf702512273e"
-      }
-    ],
-    "summary": "Live eSkillz Best Practices webinar led by Senior Consultant Julie Koroly-Steinbrecher reviewing 12 standout 2026 Docebo LMS platform releases, practical admin and learner-experience use cases, and recommendations for 2027 LMS planning.",
-    "timezone": "America/New_York",
-    "title": "The Twelve Releases of Docebo: Putting a Bow on Our 2026 Favorites",
-    "topics": [
-      "Learning management systems",
-      "Docebo",
-      "Learning technology",
-      "LMS administration"
-    ],
-    "updated_at": "2026-11-30T20:00:40Z",
-    "verification_status": "pending"
-  },
-  {
-    "audience": [
-      "Instructional designers",
-      "Learning and development professionals"
-    ],
-    "conflict_flags": [
-      "summary"
-    ],
-    "cost": 0,
-    "discovered_at": "2026-11-19T04:48:08Z",
-    "discovered_by": [
-      "antigravity",
-      "chatgpt"
-    ],
-    "editorial_score": 0,
-    "editorial_status": "pending",
-    "end_datetime": "2026-12-15T13:00:00-05:00",
-    "event_format": "virtual",
-    "event_id": "evt_c5638f453ff6b598",
-    "event_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
-    "evidence": [
-      {
-        "claim": "start_datetime",
-        "excerpt": "December 15 @ 12:00 pm – 1:00 pm EST",
-        "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-      },
-      {
-        "claim": "event_format",
-        "excerpt": "Virtual Event",
-        "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-      },
-      {
-        "claim": "price",
-        "excerpt": "Free",
-        "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-      },
-      {
-        "claim": "registration_url",
-        "excerpt": "RSVP Here",
-        "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-      },
-      {
-        "claim": "2026 schedule listing",
-        "excerpt": "December 2026 ... Tue 15 Microlearning + Mobile: A Winning Combination December 15 @ 12:00 pm – 1:00 pm EST Virtual Event",
-        "source_url": "https://www.learningguild.com/webinars"
-      },
-      {
-        "claim": "Title, virtual format, date, time, timezone, and free pricing",
-        "excerpt": "Virtual Event Microlearning + Mobile: A Winning Combination Virtual Event December 15 @ 12:00 pm – 1:00 pm EST Free",
-        "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-      }
-    ],
-    "language": "English",
-    "last_verified_at": null,
-    "organizer": "Learning Guild",
-    "organizer_url": "https://www.learningguild.com/",
-    "price_type": "free",
-    "registration_aliases": [
-      "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-    ],
-    "registration_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
-    "source_urls": [
-      "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
-      "https://www.learningguild.com/webinars"
-    ],
-    "start_datetime": "2026-12-15T12:00:00-05:00",
-    "submissions": [
-      {
-        "file": "intake/antigravity/antigravity-2026-11-30-202207-cb8c8c29.json",
-        "raw": {
-          "audience": [
-            "Instructional designers",
-            "Learning experience designers",
-            "L&D practitioners",
-            "eLearning developers"
-          ],
-          "cost": 0,
-          "discovered_at": "2026-12-01T02:18:33Z",
-          "discovered_by": [
-            "antigravity"
-          ],
-          "end_datetime": "2026-12-15T13:00:00-05:00",
-          "event_format": "virtual",
-          "event_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
-          "evidence": [
-            {
-              "claim": "Title, virtual format, date, time, timezone, and free pricing",
-              "excerpt": "Virtual Event Microlearning + Mobile: A Winning Combination Virtual Event December 15 @ 12:00 pm – 1:00 pm EST Free",
-              "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-            },
-            {
-              "claim": "2026 schedule listing",
-              "excerpt": "December 2026 ... Tue 15 Microlearning + Mobile: A Winning Combination December 15 @ 12:00 pm – 1:00 pm EST Virtual Event",
-              "source_url": "https://www.learningguild.com/webinars"
-            }
-          ],
-          "language": "en",
-          "organizer": "Learning Guild",
-          "organizer_url": "https://www.learningguild.com/webinars",
-          "price_type": "free",
-          "registration_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
-          "source_urls": [
-            "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
-            "https://www.learningguild.com/webinars"
-          ],
-          "start_datetime": "2026-12-15T12:00:00-05:00",
-          "summary": "Learning Guild virtual webinar with Sharath Ramaswamy on designing short, focused microlearning experiences for mobile learners, performance support, and moment-of-need reinforcement.",
-          "timezone": "America/New_York",
-          "title": "Microlearning + Mobile: A Winning Combination",
-          "topics": [
-            "Microlearning",
-            "Mobile learning",
-            "Instructional design",
-            "Performance support"
-          ]
-        },
-        "sha256": "7a946541e87b97e6ba124e54fdc0a98cf4d25c6f60598180fcec8214f657e841"
-      },
-      {
-        "file": "intake/chatgpt/chatgpt-2026-11-18-224822-356de3ee.json",
-        "raw": {
-          "audience": [
-            "Instructional designers",
-            "Learning and development professionals"
-          ],
-          "cost": 0,
-          "discovered_at": "2026-11-19T04:48:08Z",
-          "discovered_by": [
-            "chatgpt"
-          ],
-          "end_datetime": "2026-12-15T13:00:00-05:00",
-          "event_format": "virtual",
-          "event_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
-          "evidence": [
-            {
-              "claim": "start_datetime",
-              "excerpt": "December 15 @ 12:00 pm – 1:00 pm EST",
-              "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-            },
-            {
-              "claim": "event_format",
-              "excerpt": "Virtual Event",
-              "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-            },
-            {
-              "claim": "price",
-              "excerpt": "Free",
-              "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-            },
-            {
-              "claim": "registration_url",
-              "excerpt": "RSVP Here",
-              "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-            }
-          ],
-          "language": "English",
-          "organizer": "Learning Guild",
-          "organizer_url": "https://www.learningguild.com/",
-          "price_type": "free",
-          "registration_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
-          "source_urls": [
-            "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
-          ],
-          "start_datetime": "2026-12-15T12:00:00-05:00",
-          "summary": "A webinar on designing short, mobile-friendly instructional content for learners who need timely performance support.",
-          "timezone": "America/New_York",
-          "title": "Microlearning + Mobile: A Winning Combination",
-          "topics": [
-            "Microlearning",
-            "Mobile learning",
-            "Performance support"
-          ]
-        },
-        "sha256": "8f15a6de658b65809b9f8b60fa232679066074fb6c9be19b0ae8a65e4d6b9005"
-      }
-    ],
-    "summary": "A webinar on designing short, mobile-friendly instructional content for learners who need timely performance support.",
-    "timezone": "America/New_York",
-    "title": "Microlearning + Mobile: A Winning Combination",
-    "topics": [
-      "Microlearning",
-      "Mobile learning",
-      "Performance support"
-    ],
-    "updated_at": "2026-12-01T02:18:33Z",
+    "updated_at": "2026-12-08T16:16:28Z",
     "verification_status": "pending"
   },
   {
@@ -1519,113 +2538,329 @@
   },
   {
     "audience": [
-      "Instructional designers",
-      "Learning experience designers",
-      "eLearning developers",
-      "L&D practitioners"
+      "HR leaders",
+      "leadership teams",
+      "strategy and operations leads",
+      "executives"
     ],
     "conflict_flags": [],
     "cost": 0,
-    "discovered_at": "2026-12-01T02:18:33Z",
+    "discovered_at": "2026-12-08T16:16:28Z",
     "discovered_by": [
       "antigravity"
     ],
     "editorial_score": 0,
     "editorial_status": "pending",
-    "end_datetime": "2026-12-16T14:00:00-05:00",
+    "end_datetime": "2027-01-20T14:00:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_dee3380e6c4a0c0e",
-    "event_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar",
+    "event_id": "evt_d5f644caf46ec24b",
+    "event_url": "https://www.neovation.com/webinar/strategy-execution-how-to-keep-your-plan-in-action",
     "evidence": [
       {
-        "claim": "Title, date, time, timezone, virtual format, and free pricing",
-        "excerpt": "2026 Best of DevLearn DemoFest Webinar December 16 @ 1:00 pm – 2:00 pm EST Free ... bringing some of that experience to you virtually!",
-        "source_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar"
+        "claim": "Title, date, Eastern time, duration, and HR leader audience on event page",
+        "excerpt": "Strategy Execution: How to Keep Your Plan Off the Shelf and Into Action Live on January 20, 2027, 1:00 pm Eastern, 60 minutes · with Eric Loewen",
+        "source_url": "https://www.neovation.com/webinar/strategy-execution-how-to-keep-your-plan-in-action"
       },
       {
-        "claim": "2026 schedule listing",
-        "excerpt": "December 2026 ... Wed 16 2026 Best of DevLearn DemoFest Webinar December 16 @ 1:00 pm – 2:00 pm EST",
-        "source_url": "https://www.learningguild.com/webinars"
+        "claim": "Explicit free listing on Neovation webinars hub",
+        "excerpt": "Strategy Execution: How to Keep Your Plan Off the Shelf and Into Action January 20, 2027, 1:00 pm Eastern, 60 minutes, free",
+        "source_url": "https://www.neovation.com/webinars"
       }
     ],
     "language": "en",
     "last_verified_at": null,
-    "organizer": "Learning Guild",
-    "organizer_url": "https://www.learningguild.com/webinars",
+    "organizer": "Neovation",
+    "organizer_url": "https://www.neovation.com",
     "price_type": "free",
     "registration_aliases": [
-      "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar"
+      "https://www.neovation.com/webinar/strategy-execution-how-to-keep-your-plan-in-action"
     ],
-    "registration_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "registration_url": "https://www.neovation.com/webinar/strategy-execution-how-to-keep-your-plan-in-action",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
     "source_urls": [
-      "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar",
-      "https://www.learningguild.com/webinars"
+      "https://www.neovation.com/webinar/strategy-execution-how-to-keep-your-plan-in-action",
+      "https://www.neovation.com/webinars"
     ],
-    "start_datetime": "2026-12-16T13:00:00-05:00",
+    "start_datetime": "2027-01-20T13:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/antigravity/antigravity-2026-11-30-202207-cb8c8c29.json",
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
         "raw": {
           "audience": [
-            "Instructional designers",
-            "Learning experience designers",
-            "eLearning developers",
-            "L&D practitioners"
+            "HR leaders",
+            "leadership teams",
+            "strategy and operations leads",
+            "executives"
           ],
           "cost": 0,
-          "discovered_at": "2026-12-01T02:18:33Z",
+          "discovered_at": "2026-12-08T16:16:28Z",
           "discovered_by": [
             "antigravity"
           ],
-          "end_datetime": "2026-12-16T14:00:00-05:00",
+          "end_datetime": "2027-01-20T14:00:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar",
+          "event_url": "https://www.neovation.com/webinar/strategy-execution-how-to-keep-your-plan-in-action",
           "evidence": [
             {
-              "claim": "Title, date, time, timezone, virtual format, and free pricing",
-              "excerpt": "2026 Best of DevLearn DemoFest Webinar December 16 @ 1:00 pm – 2:00 pm EST Free ... bringing some of that experience to you virtually!",
-              "source_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar"
+              "claim": "Title, date, Eastern time, duration, and HR leader audience on event page",
+              "excerpt": "Strategy Execution: How to Keep Your Plan Off the Shelf and Into Action Live on January 20, 2027, 1:00 pm Eastern, 60 minutes · with Eric Loewen",
+              "source_url": "https://www.neovation.com/webinar/strategy-execution-how-to-keep-your-plan-in-action"
             },
             {
-              "claim": "2026 schedule listing",
-              "excerpt": "December 2026 ... Wed 16 2026 Best of DevLearn DemoFest Webinar December 16 @ 1:00 pm – 2:00 pm EST",
-              "source_url": "https://www.learningguild.com/webinars"
+              "claim": "Explicit free listing on Neovation webinars hub",
+              "excerpt": "Strategy Execution: How to Keep Your Plan Off the Shelf and Into Action January 20, 2027, 1:00 pm Eastern, 60 minutes, free",
+              "source_url": "https://www.neovation.com/webinars"
             }
           ],
           "language": "en",
-          "organizer": "Learning Guild",
-          "organizer_url": "https://www.learningguild.com/webinars",
+          "organizer": "Neovation",
+          "organizer_url": "https://www.neovation.com",
           "price_type": "free",
-          "registration_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar",
+          "registration_url": "https://www.neovation.com/webinar/strategy-execution-how-to-keep-your-plan-in-action",
           "source_urls": [
-            "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar",
-            "https://www.learningguild.com/webinars"
+            "https://www.neovation.com/webinar/strategy-execution-how-to-keep-your-plan-in-action",
+            "https://www.neovation.com/webinars"
           ],
-          "start_datetime": "2026-12-16T13:00:00-05:00",
-          "summary": "Virtual showcase of winning peer-created learning projects from DevLearn 2026, highlighting the tools, technologies, design decisions, and workplace problem-solving behind real-world L&D solutions.",
+          "start_datetime": "2027-01-20T13:00:00-05:00",
+          "summary": "Free 60-minute Neovation webinar with Senior Strategy Consultant Eric Loewen equipping executives, HR leaders, and operations leads with weekly accountability rhythms and execution habits to keep strategic plans active once day-to-day work resumes.",
           "timezone": "America/New_York",
-          "title": "2026 Best of DevLearn DemoFest Webinar",
+          "title": "Strategy Execution: How to Keep Your Plan Off the Shelf and Into Action",
           "topics": [
-            "Learning experience design",
-            "Learning technology",
-            "Practitioner case studies",
-            "eLearning development"
+            "strategy execution",
+            "leadership alignment",
+            "accountability",
+            "organizational performance"
           ]
         },
-        "sha256": "2c1a0328b622263af17a277bc97fa56a36fdb5bfcdb693cce567f76e3e443c92"
+        "sha256": "6de044a871270983103a5b8b442000af7a58efe8b50ee7e1222ea22de257a630"
       }
     ],
-    "summary": "Virtual showcase of winning peer-created learning projects from DevLearn 2026, highlighting the tools, technologies, design decisions, and workplace problem-solving behind real-world L&D solutions.",
+    "summary": "Free 60-minute Neovation webinar with Senior Strategy Consultant Eric Loewen equipping executives, HR leaders, and operations leads with weekly accountability rhythms and execution habits to keep strategic plans active once day-to-day work resumes.",
     "timezone": "America/New_York",
-    "title": "2026 Best of DevLearn DemoFest Webinar",
+    "title": "Strategy Execution: How to Keep Your Plan Off the Shelf and Into Action",
     "topics": [
-      "Learning experience design",
-      "Learning technology",
-      "Practitioner case studies",
-      "eLearning development"
+      "strategy execution",
+      "leadership alignment",
+      "accountability",
+      "organizational performance"
     ],
-    "updated_at": "2026-12-01T02:18:33Z",
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "LMS administrators",
+      "learning analytics specialists",
+      "L&D operations teams"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-27T14:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_d8fce40838e2e11b",
+    "event_url": "https://eskillz.com/events/calculated-fields-reports-tell-story/",
+    "evidence": [
+      {
+        "claim": "Date, Eastern start/end time",
+        "excerpt": "Date Jan 27 2027 Time Eastern 1:00 pm - 2:00 pm",
+        "source_url": "https://eskillz.com/events/calculated-fields-reports-tell-story/"
+      },
+      {
+        "claim": "Title, presenter, and reporting focus",
+        "excerpt": "Calculated Fields: Reports Should Tell a Story, Not Just Display Data Build smarter reports with Calculated Fields and transform your data into meaningful metrics and actionable items.",
+        "source_url": "https://eskillz.com/events/calculated-fields-reports-tell-story/"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "eSkillz",
+    "organizer_url": "https://eskillz.com",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://eskillz.com/events/calculated-fields-reports-tell-story"
+    ],
+    "registration_url": "https://eskillz.com/events/calculated-fields-reports-tell-story",
+    "roundup_week": "2027/RW04_2027-01-24_to_2027-01-30",
+    "source_urls": [
+      "https://eskillz.com/events/calculated-fields-reports-tell-story/"
+    ],
+    "start_datetime": "2027-01-27T13:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "LMS administrators",
+            "learning analytics specialists",
+            "L&D operations teams"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-27T14:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://eskillz.com/events/calculated-fields-reports-tell-story/",
+          "evidence": [
+            {
+              "claim": "Date, Eastern start/end time",
+              "excerpt": "Date Jan 27 2027 Time Eastern 1:00 pm - 2:00 pm",
+              "source_url": "https://eskillz.com/events/calculated-fields-reports-tell-story/"
+            },
+            {
+              "claim": "Title, presenter, and reporting focus",
+              "excerpt": "Calculated Fields: Reports Should Tell a Story, Not Just Display Data Build smarter reports with Calculated Fields and transform your data into meaningful metrics and actionable items.",
+              "source_url": "https://eskillz.com/events/calculated-fields-reports-tell-story/"
+            }
+          ],
+          "language": "en",
+          "organizer": "eSkillz",
+          "organizer_url": "https://eskillz.com",
+          "price_type": "unknown",
+          "registration_url": "https://eskillz.com/events/calculated-fields-reports-tell-story/",
+          "source_urls": [
+            "https://eskillz.com/events/calculated-fields-reports-tell-story/"
+          ],
+          "start_datetime": "2027-01-27T13:00:00-05:00",
+          "summary": "One-hour Best Practices Webinar led by eSkillz Cornerstone Consultant Tracy Connor showing LMS administrators and reporting leads how to build calculated fields, formula indicators, and actionable learning dashboards in Cornerstone. Admission cost is not listed on the event page.",
+          "timezone": "America/New_York",
+          "title": "Calculated Fields: Reports Should Tell a Story, Not Just Display Data",
+          "topics": [
+            "learning analytics",
+            "LMS reporting",
+            "Cornerstone OnDemand",
+            "dashboards"
+          ]
+        },
+        "sha256": "5a1c287050d0ac299aa01590228e183597c80349b51d6ca184393154020230d1"
+      }
+    ],
+    "summary": "One-hour Best Practices Webinar led by eSkillz Cornerstone Consultant Tracy Connor showing LMS administrators and reporting leads how to build calculated fields, formula indicators, and actionable learning dashboards in Cornerstone. Admission cost is not listed on the event page.",
+    "timezone": "America/New_York",
+    "title": "Calculated Fields: Reports Should Tell a Story, Not Just Display Data",
+    "topics": [
+      "learning analytics",
+      "LMS reporting",
+      "Cornerstone OnDemand",
+      "dashboards"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "L&D leaders",
+      "leadership development leaders",
+      "HR business partners",
+      "talent managers"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-02-25T15:45:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_d925864b930cf26d",
+    "event_url": "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance/",
+    "evidence": [
+      {
+        "claim": "Title, sponsor, date, and start time",
+        "excerpt": "[Leader Talk] Developing Managers for Business Performance Sponsored by Training Industry, Inc. 25 Feb 2027 11:00 am ET Reserve Your Spot",
+        "source_url": "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance/"
+      },
+      {
+        "claim": "Agenda window",
+        "excerpt": "AGENDA 11:00 – 11:45 a.m. ET Stay Tuned For More Details 12:00 – 12:45 p.m. ET Stay Tuned For More Details 1:00 – 1:45 p.m. ET Stay Tuned For More Details 2:00 – 2:45 p.m. ET Stay Tuned For More Details 3:00 – 3:45 p.m. ET Stay Tuned For More Details",
+        "source_url": "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance/"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Industry, Inc.",
+    "organizer_url": "https://trainingindustry.com",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance"
+    ],
+    "registration_url": "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance",
+    "roundup_week": "2027/RW08_2027-02-21_to_2027-02-27",
+    "source_urls": [
+      "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance/"
+    ],
+    "start_datetime": "2027-02-25T11:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "L&D leaders",
+            "leadership development leaders",
+            "HR business partners",
+            "talent managers"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-02-25T15:45:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance/",
+          "evidence": [
+            {
+              "claim": "Title, sponsor, date, and start time",
+              "excerpt": "[Leader Talk] Developing Managers for Business Performance Sponsored by Training Industry, Inc. 25 Feb 2027 11:00 am ET Reserve Your Spot",
+              "source_url": "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance/"
+            },
+            {
+              "claim": "Agenda window",
+              "excerpt": "AGENDA 11:00 – 11:45 a.m. ET Stay Tuned For More Details 12:00 – 12:45 p.m. ET Stay Tuned For More Details 1:00 – 1:45 p.m. ET Stay Tuned For More Details 2:00 – 2:45 p.m. ET Stay Tuned For More Details 3:00 – 3:45 p.m. ET Stay Tuned For More Details",
+              "source_url": "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance/"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Industry, Inc.",
+          "organizer_url": "https://trainingindustry.com",
+          "price_type": "unknown",
+          "registration_url": "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance/",
+          "source_urls": [
+            "https://trainingindustry.com/webinar/leadership/leader-talk-developing-managers-for-business-performance/"
+          ],
+          "start_datetime": "2027-02-25T11:00:00-05:00",
+          "summary": "Training Industry Leader Talk virtual event focusing on rethinking manager development to equip managers for coaching, feedback, everyday leadership behaviors, and stronger team and business performance. Admission cost is not listed on the public event page.",
+          "timezone": "America/New_York",
+          "title": "[Leader Talk] Developing Managers for Business Performance",
+          "topics": [
+            "manager development",
+            "leadership development",
+            "coaching",
+            "business performance"
+          ]
+        },
+        "sha256": "55feba4e5156c1b16c7bdbbb4d3e22c6cb6ababbbe860e55208dae96004a0d6e"
+      }
+    ],
+    "summary": "Training Industry Leader Talk virtual event focusing on rethinking manager development to equip managers for coaching, feedback, everyday leadership behaviors, and stronger team and business performance. Admission cost is not listed on the public event page.",
+    "timezone": "America/New_York",
+    "title": "[Leader Talk] Developing Managers for Business Performance",
+    "topics": [
+      "manager development",
+      "leadership development",
+      "coaching",
+      "business performance"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
     "verification_status": "pending"
   },
   {
@@ -1739,240 +2974,440 @@
   },
   {
     "audience": [
-      "Instructional designers",
-      "eLearning developers",
-      "Compliance training managers"
+      "L&D practitioners",
+      "learning evaluators",
+      "instructional designers",
+      "training leaders"
     ],
     "conflict_flags": [],
     "cost": 0,
-    "discovered_at": "2026-11-30T20:00:38Z",
+    "discovered_at": "2026-12-08T16:16:28Z",
     "discovered_by": [
       "antigravity"
     ],
     "editorial_score": 0,
     "editorial_status": "pending",
-    "end_datetime": "2026-12-16T11:00:00-05:00",
+    "end_datetime": "2027-01-21T16:00:00-05:00",
     "event_format": "virtual",
-    "event_id": "evt_eaa6ec0c6078e937",
-    "event_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
+    "event_id": "evt_e4e2d9f33393f945",
+    "event_url": "https://www.trainingmagnetwork.com/events/4677",
     "evidence": [
       {
-        "claim": "datetime",
-        "excerpt": "Free webinar. December 16, Wednesday, 10:00 AM EST. 1 hour",
-        "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Thu, Jan 21, 2027 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4677"
       },
       {
-        "claim": "date_year_confirmation",
-        "excerpt": "startDate: 2026-12-16 ... dates=20261216T150000Z/20261216T160000Z",
-        "source_url": "https://elearningindustry.com/elearning-events/from-static-pdfs-to-scrollable-courses-a-mandatory-training-workflow-nov-27-2026"
-      },
-      {
-        "claim": "price",
-        "excerpt": "Free webinar ... Register for webinar",
-        "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
-      },
-      {
-        "claim": "virtual_availability",
-        "excerpt": "Join us for a live workshop to see how our L&D team at iSpring develops mandatory training more efficiently. We’ll use iSpring Cloud AI to turn a corporate AI policy into a course... Zoom's Event Participant Terms of Use",
-        "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
-      }
-    ],
-    "language": "English",
-    "last_verified_at": null,
-    "organizer": "iSpring Solutions",
-    "organizer_url": "https://www.ispringsolutions.com",
-    "price_type": "free",
-    "registration_aliases": [
-      "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
-    ],
-    "registration_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
-    "source_urls": [
-      "https://elearningindustry.com/elearning-events/from-static-pdfs-to-scrollable-courses-a-mandatory-training-workflow-nov-27-2026",
-      "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
-    ],
-    "start_datetime": "2026-12-16T10:00:00-05:00",
-    "submissions": [
-      {
-        "file": "intake/antigravity/antigravity-2026-11-30.json",
-        "raw": {
-          "audience": [
-            "Instructional designers",
-            "eLearning developers",
-            "Compliance training managers"
-          ],
-          "cost": 0,
-          "discovered_at": "2026-11-30T20:00:38Z",
-          "discovered_by": [
-            "antigravity"
-          ],
-          "end_datetime": "2026-12-16T11:00:00-05:00",
-          "event_format": "virtual",
-          "event_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
-          "evidence": [
-            {
-              "claim": "datetime",
-              "excerpt": "Free webinar. December 16, Wednesday, 10:00 AM EST. 1 hour",
-              "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
-            },
-            {
-              "claim": "date_year_confirmation",
-              "excerpt": "startDate: 2026-12-16 ... dates=20261216T150000Z/20261216T160000Z",
-              "source_url": "https://elearningindustry.com/elearning-events/from-static-pdfs-to-scrollable-courses-a-mandatory-training-workflow-nov-27-2026"
-            },
-            {
-              "claim": "price",
-              "excerpt": "Free webinar ... Register for webinar",
-              "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
-            },
-            {
-              "claim": "virtual_availability",
-              "excerpt": "Join us for a live workshop to see how our L&D team at iSpring develops mandatory training more efficiently. We’ll use iSpring Cloud AI to turn a corporate AI policy into a course... Zoom's Event Participant Terms of Use",
-              "source_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses"
-            }
-          ],
-          "language": "English",
-          "organizer": "iSpring Solutions",
-          "organizer_url": "https://www.ispringsolutions.com",
-          "price_type": "free",
-          "registration_url": "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
-          "source_urls": [
-            "https://www.ispringsolutions.com/webinars/from-static-pdfs-to-scrollable-courses",
-            "https://elearningindustry.com/elearning-events/from-static-pdfs-to-scrollable-courses-a-mandatory-training-workflow-nov-27-2026"
-          ],
-          "start_datetime": "2026-12-16T10:00:00-05:00",
-          "summary": "Free live one-hour course-building workshop led by Senior eLearning Developer Anna Poli demonstrating how to use iSpring Cloud AI to transform dense corporate policy PDFs into scrollable mandatory training courses while streamlining reviews, localization, and updates.",
-          "timezone": "America/New_York",
-          "title": "Mandatory Training: A Live Course-Building Workshop",
-          "topics": [
-            "AI in course development",
-            "Mandatory training",
-            "Instructional design",
-            "eLearning authoring"
-          ]
-        },
-        "sha256": "540483fcd84b4dfe9655b62ced03fc26638dcfd278394a6bc01a210248c3c024"
-      }
-    ],
-    "summary": "Free live one-hour course-building workshop led by Senior eLearning Developer Anna Poli demonstrating how to use iSpring Cloud AI to transform dense corporate policy PDFs into scrollable mandatory training courses while streamlining reviews, localization, and updates.",
-    "timezone": "America/New_York",
-    "title": "Mandatory Training: A Live Course-Building Workshop",
-    "topics": [
-      "AI in course development",
-      "Mandatory training",
-      "Instructional design",
-      "eLearning authoring"
-    ],
-    "updated_at": "2026-11-30T20:00:38Z",
-    "verification_status": "pending"
-  },
-  {
-    "audience": [
-      "L&D professionals",
-      "Instructional designers",
-      "Performance consultants",
-      "Talent management leaders"
-    ],
-    "conflict_flags": [],
-    "cost": 0,
-    "discovered_at": "2026-12-01T02:18:29Z",
-    "discovered_by": [
-      "antigravity"
-    ],
-    "editorial_score": 0,
-    "editorial_status": "pending",
-    "end_datetime": "2026-12-15T16:00:00-05:00",
-    "event_format": "virtual",
-    "event_id": "evt_f381e110ce0d9d9e",
-    "event_url": "https://www.trainingmagnetwork.com/events/4639",
-    "evidence": [
-      {
-        "claim": "Title, date, start time, duration, virtual webinar format, and free pricing",
-        "excerpt": "Before You Train for It, Rewire It: Human-AI Task Analysis for L&D ... Date and Time Tue, Dec 15, 2026 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
-        "source_url": "https://www.trainingmagnetwork.com/events/4639"
-      },
-      {
-        "claim": "Methodology and practical takeaway",
-        "excerpt": "use the Human-AI Task Scale to decide how much of each task AI should handle, weigh the risk of getting it wrong, and pinpoint the new skills people need once the work shifts.",
-        "source_url": "https://www.trainingmagnetwork.com/events/4639"
+        "claim": "Title and ROI Methodology scope",
+        "excerpt": "This webinar introduces the results-based ROI Methodology, which details how to translate any L&D program into impact data that stakeholders can easily understand.",
+        "source_url": "https://www.trainingmagnetwork.com/events/4677"
       }
     ],
     "language": "en",
     "last_verified_at": null,
     "organizer": "Training Magazine Network",
-    "organizer_url": "https://www.trainingmagnetwork.com/calendar",
+    "organizer_url": "https://www.trainingmagnetwork.com",
     "price_type": "free",
     "registration_aliases": [
-      "https://www.trainingmagnetwork.com/events/4639"
+      "https://www.trainingmagnetwork.com/events/4677"
     ],
-    "registration_url": "https://www.trainingmagnetwork.com/events/4639",
-    "roundup_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "registration_url": "https://www.trainingmagnetwork.com/events/4677",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
     "source_urls": [
-      "https://www.trainingmagnetwork.com/events/4639"
+      "https://www.trainingmagnetwork.com/events/4677"
     ],
-    "start_datetime": "2026-12-15T15:00:00-05:00",
+    "start_datetime": "2027-01-21T15:00:00-05:00",
     "submissions": [
       {
-        "file": "intake/antigravity/antigravity-2026-11-30-202207-cb8c8c29.json",
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
         "raw": {
           "audience": [
-            "L&D professionals",
-            "Instructional designers",
-            "Performance consultants",
-            "Talent management leaders"
+            "L&D practitioners",
+            "learning evaluators",
+            "instructional designers",
+            "training leaders"
           ],
           "cost": 0,
-          "discovered_at": "2026-12-01T02:18:29Z",
+          "discovered_at": "2026-12-08T16:16:28Z",
           "discovered_by": [
             "antigravity"
           ],
-          "end_datetime": "2026-12-15T16:00:00-05:00",
+          "end_datetime": "2027-01-21T16:00:00-05:00",
           "event_format": "virtual",
-          "event_url": "https://www.trainingmagnetwork.com/events/4639",
+          "event_url": "https://www.trainingmagnetwork.com/events/4677",
           "evidence": [
             {
-              "claim": "Title, date, start time, duration, virtual webinar format, and free pricing",
-              "excerpt": "Before You Train for It, Rewire It: Human-AI Task Analysis for L&D ... Date and Time Tue, Dec 15, 2026 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
-              "source_url": "https://www.trainingmagnetwork.com/events/4639"
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Thu, Jan 21, 2027 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4677"
             },
             {
-              "claim": "Methodology and practical takeaway",
-              "excerpt": "use the Human-AI Task Scale to decide how much of each task AI should handle, weigh the risk of getting it wrong, and pinpoint the new skills people need once the work shifts.",
-              "source_url": "https://www.trainingmagnetwork.com/events/4639"
+              "claim": "Title and ROI Methodology scope",
+              "excerpt": "This webinar introduces the results-based ROI Methodology, which details how to translate any L&D program into impact data that stakeholders can easily understand.",
+              "source_url": "https://www.trainingmagnetwork.com/events/4677"
             }
           ],
           "language": "en",
           "organizer": "Training Magazine Network",
-          "organizer_url": "https://www.trainingmagnetwork.com/calendar",
+          "organizer_url": "https://www.trainingmagnetwork.com",
           "price_type": "free",
-          "registration_url": "https://www.trainingmagnetwork.com/events/4639",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4677",
           "source_urls": [
-            "https://www.trainingmagnetwork.com/events/4639"
+            "https://www.trainingmagnetwork.com/events/4677"
           ],
-          "start_datetime": "2026-12-15T15:00:00-05:00",
-          "summary": "Live Training Magazine Network webinar with Josh Cavalier demonstrating how L&D professionals can decompose workflows using the Human-AI Task Scale to decide human vs. AI task allocation and pinpoint emerging reskilling needs.",
+          "start_datetime": "2027-01-21T15:00:00-05:00",
+          "summary": "One-hour Training Magazine Network webinar with ROI Institute Associate Dr. Damien Sánchez introducing the results-based ROI Methodology to translate L&D programs into stakeholder-ready impact and return-on-investment evidence.",
           "timezone": "America/New_York",
-          "title": "Before You Train for It, Rewire It: Human-AI Task Analysis for L&D",
+          "title": "Prove it! A Guide to Measuring Impact and ROI",
           "topics": [
-            "AI-enabled learning",
-            "Task analysis",
-            "Workforce skills",
-            "Performance improvement"
+            "learning evaluation",
+            "ROI methodology",
+            "measurement",
+            "learning impact"
           ]
         },
-        "sha256": "6938969aae717e92aed899e2dcb972b6054fae170cca282f685caf1b69016a2e"
+        "sha256": "24edf95cf1871d9ed2a92b1251220d1c7ca50bfb9010ff4211d58a740d279c76"
       }
     ],
-    "summary": "Live Training Magazine Network webinar with Josh Cavalier demonstrating how L&D professionals can decompose workflows using the Human-AI Task Scale to decide human vs. AI task allocation and pinpoint emerging reskilling needs.",
+    "summary": "One-hour Training Magazine Network webinar with ROI Institute Associate Dr. Damien Sánchez introducing the results-based ROI Methodology to translate L&D programs into stakeholder-ready impact and return-on-investment evidence.",
     "timezone": "America/New_York",
-    "title": "Before You Train for It, Rewire It: Human-AI Task Analysis for L&D",
+    "title": "Prove it! A Guide to Measuring Impact and ROI",
     "topics": [
-      "AI-enabled learning",
-      "Task analysis",
-      "Workforce skills",
-      "Performance improvement"
+      "learning evaluation",
+      "ROI methodology",
+      "measurement",
+      "learning impact"
     ],
-    "updated_at": "2026-12-01T02:18:29Z",
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "leaders",
+      "people managers",
+      "leadership development practitioners",
+      "HR professionals"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-05T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_f3b455ecb1fd9480",
+    "event_url": "https://www.trainingmagnetwork.com/events/4684",
+    "evidence": [
+      {
+        "claim": "Date, Pacific/Eastern time, duration, and free admission",
+        "excerpt": "Date and Time Tue, Jan 05, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4684"
+      },
+      {
+        "claim": "Title and speaker",
+        "excerpt": "Inspirational Leadership: On Becoming Irresistible, Unforgettable, and Crazy Productive Speaker Dr. Alise Cortez Chief Ignition Officer, Gusto, Now!",
+        "source_url": "https://www.trainingmagnetwork.com/events/4684"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4684"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4684",
+    "roundup_week": "2027/RW01_2027-01-03_to_2027-01-09",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4684"
+    ],
+    "start_datetime": "2027-01-05T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "leaders",
+            "people managers",
+            "leadership development practitioners",
+            "HR professionals"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-05T13:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4684",
+          "evidence": [
+            {
+              "claim": "Date, Pacific/Eastern time, duration, and free admission",
+              "excerpt": "Date and Time Tue, Jan 05, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4684"
+            },
+            {
+              "claim": "Title and speaker",
+              "excerpt": "Inspirational Leadership: On Becoming Irresistible, Unforgettable, and Crazy Productive Speaker Dr. Alise Cortez Chief Ignition Officer, Gusto, Now!",
+              "source_url": "https://www.trainingmagnetwork.com/events/4684"
+            }
+          ],
+          "language": "en",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4684",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4684"
+          ],
+          "start_datetime": "2027-01-05T12:00:00-05:00",
+          "summary": "Interactive one-hour Training Magazine Network webinar with organizational psychologist Dr. Alise Cortez distinguishing motivation from inspiration and equipping leaders with meaning-driven communication practices that strengthen employee engagement, retention, and team performance.",
+          "timezone": "America/New_York",
+          "title": "Inspirational Leadership: On Becoming Irresistible, Unforgettable, and Crazy Productive",
+          "topics": [
+            "leadership development",
+            "employee engagement",
+            "retention",
+            "organizational culture"
+          ]
+        },
+        "sha256": "5720610c7b214d7a42ba316b1f519b26018be400adebb4fbb4e9d12a7b6ba8b6"
+      }
+    ],
+    "summary": "Interactive one-hour Training Magazine Network webinar with organizational psychologist Dr. Alise Cortez distinguishing motivation from inspiration and equipping leaders with meaning-driven communication practices that strengthen employee engagement, retention, and team performance.",
+    "timezone": "America/New_York",
+    "title": "Inspirational Leadership: On Becoming Irresistible, Unforgettable, and Crazy Productive",
+    "topics": [
+      "leadership development",
+      "employee engagement",
+      "retention",
+      "organizational culture"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "HR leaders",
+      "L&D leaders",
+      "talent development leaders",
+      "executives"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-08T16:16:28Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-14T11:45:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_fba5d4ee5bf0f769",
+    "event_url": "https://www.franklincovey.com/events/webcast-series/turn-ai-investment-into-performance/",
+    "evidence": [
+      {
+        "claim": "Title and organizer on FranklinCovey page",
+        "excerpt": "Virtual Event Help Your Leaders Turn AI Investment Into Performance An Executive HR and L&D Roundtable Discussion",
+        "source_url": "https://www.franklincovey.com/events/webcast-series/turn-ai-investment-into-performance/"
+      },
+      {
+        "claim": "Date, time, and HR/L&D roundtable details on registration page",
+        "excerpt": "January 14, 2027 11:00 am - 11:45 am ET",
+        "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900635"
+      },
+      {
+        "claim": "Zero-cost admission",
+        "excerpt": "Total Cost $ 0.00",
+        "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900635"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "FranklinCovey",
+    "organizer_url": "https://www.franklincovey.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://na.eventscloud.com/ereg/newreg.php?eventid=900635"
+    ],
+    "registration_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900635",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://na.eventscloud.com/ereg/newreg.php?eventid=900635",
+      "https://www.franklincovey.com/events/webcast-series/turn-ai-investment-into-performance/"
+    ],
+    "start_datetime": "2027-01-14T11:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "HR leaders",
+            "L&D leaders",
+            "talent development leaders",
+            "executives"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-08T16:16:28Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-14T11:45:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.franklincovey.com/events/webcast-series/turn-ai-investment-into-performance/",
+          "evidence": [
+            {
+              "claim": "Title and organizer on FranklinCovey page",
+              "excerpt": "Virtual Event Help Your Leaders Turn AI Investment Into Performance An Executive HR and L&D Roundtable Discussion",
+              "source_url": "https://www.franklincovey.com/events/webcast-series/turn-ai-investment-into-performance/"
+            },
+            {
+              "claim": "Date, time, and HR/L&D roundtable details on registration page",
+              "excerpt": "January 14, 2027 11:00 am - 11:45 am ET",
+              "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900635"
+            },
+            {
+              "claim": "Zero-cost admission",
+              "excerpt": "Total Cost $ 0.00",
+              "source_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900635"
+            }
+          ],
+          "language": "en",
+          "organizer": "FranklinCovey",
+          "organizer_url": "https://www.franklincovey.com",
+          "price_type": "free",
+          "registration_url": "https://na.eventscloud.com/ereg/newreg.php?eventid=900635",
+          "source_urls": [
+            "https://www.franklincovey.com/events/webcast-series/turn-ai-investment-into-performance/",
+            "https://na.eventscloud.com/ereg/newreg.php?eventid=900635"
+          ],
+          "start_datetime": "2027-01-14T11:00:00-05:00",
+          "summary": "FranklinCovey executive HR and L&D roundtable examining what engages leaders and teams during AI pilots and learning programs, key behaviors and mindsets for AI adoption, and practical steps HR, Talent, and L&D teams can take to support AI-driven change. Registration page lists Total Cost $ 0.00.",
+          "timezone": "America/New_York",
+          "title": "Help Your Leaders Turn AI Investment Into Performance",
+          "topics": [
+            "AI adoption",
+            "leadership development",
+            "change management",
+            "learning programs"
+          ]
+        },
+        "sha256": "a65bf11459b4b7e715738c6561105b038eb9b72983a39953f0b88a28ab6ec3b4"
+      }
+    ],
+    "summary": "FranklinCovey executive HR and L&D roundtable examining what engages leaders and teams during AI pilots and learning programs, key behaviors and mindsets for AI adoption, and practical steps HR, Talent, and L&D teams can take to support AI-driven change. Registration page lists Total Cost $ 0.00.",
+    "timezone": "America/New_York",
+    "title": "Help Your Leaders Turn AI Investment Into Performance",
+    "topics": [
+      "AI adoption",
+      "leadership development",
+      "change management",
+      "learning programs"
+    ],
+    "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "Digital and online learning professionals"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-08T18:29:41+00:00",
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-20T17:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_feeb4d5ab0ecd6f7",
+    "event_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/",
+    "evidence": [
+      {
+        "claim": "datetime",
+        "excerpt": "January 20, 2027 | 4:00 pm - 5:00 pm (ET) Register",
+        "source_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/"
+      },
+      {
+        "claim": "audience",
+        "excerpt": "new and experienced professionals in the field of digital and online learning",
+        "source_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/"
+      }
+    ],
+    "language": "en",
+    "last_verified_at": null,
+    "organizer": "Online Learning Consortium",
+    "organizer_url": "https://onlinelearningconsortium.org",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://onlinelearningconsortium.org/webinar/ielol-2027-2"
+    ],
+    "registration_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
+    "source_urls": [
+      "https://onlinelearningconsortium.org/webinar/ielol-2027-2/"
+    ],
+    "start_datetime": "2027-01-20T16:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/chatgpt/chatgpt-2026-12-08.json",
+        "raw": {
+          "audience": [
+            "Digital and online learning professionals"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-08T18:29:41+00:00",
+          "discovered_by": [
+            "chatgpt"
+          ],
+          "end_datetime": "2027-01-20T17:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/",
+          "evidence": [
+            {
+              "claim": "datetime",
+              "excerpt": "January 20, 2027 | 4:00 pm - 5:00 pm (ET) Register",
+              "source_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/"
+            },
+            {
+              "claim": "audience",
+              "excerpt": "new and experienced professionals in the field of digital and online learning",
+              "source_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/"
+            }
+          ],
+          "language": "en",
+          "organizer": "Online Learning Consortium",
+          "organizer_url": "https://onlinelearningconsortium.org",
+          "price_type": "unknown",
+          "registration_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/",
+          "source_urls": [
+            "https://onlinelearningconsortium.org/webinar/ielol-2027-2/"
+          ],
+          "start_datetime": "2027-01-20T16:00:00-05:00",
+          "summary": "An informational webinar on the digital-learning leadership program, its faculty, participant experience, time commitment and application process.",
+          "timezone": "America/New_York",
+          "title": "IELOL (2027 Cohort) Informational Webinar",
+          "topics": [
+            "digital learning",
+            "leadership development"
+          ]
+        },
+        "sha256": "1c01992e53fe7c0b24d65ed3b73f60e6dfe8a2edc6d7772beb97615bce477749"
+      }
+    ],
+    "summary": "An informational webinar on the digital-learning leadership program, its faculty, participant experience, time commitment and application process.",
+    "timezone": "America/New_York",
+    "title": "IELOL (2027 Cohort) Informational Webinar",
+    "topics": [
+      "digital learning",
+      "leadership development"
+    ],
+    "updated_at": "2026-12-08T18:29:41+00:00",
     "verification_status": "pending"
   },
   {

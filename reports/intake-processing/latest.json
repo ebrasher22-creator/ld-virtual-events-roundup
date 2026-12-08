@@ -4,17 +4,21 @@
       "evt_3f2f090963c7e1d0",
       "evt_5b0c2b55e8407e36",
       "evt_c5638f453ff6b598",
+      "evt_dee3380e6c4a0c0e",
       "evt_e0b524ff4f54cdb8",
       "evt_fb9c960a4c6a704d"
     ],
     "events_by_week": {
       "2026/RW49_2026-11-29_to_2026-12-05": 8,
       "2026/RW50_2026-12-06_to_2026-12-12": 29,
-      "2026/RW51_2026-12-13_to_2026-12-19": 11,
-      "2027/RW01_2027-01-03_to_2027-01-09": 2,
-      "2027/RW02_2027-01-10_to_2027-01-16": 3,
-      "2027/RW03_2027-01-17_to_2027-01-23": 1,
-      "2027/RW04_2027-01-24_to_2027-01-30": 1
+      "2026/RW51_2026-12-13_to_2026-12-19": 20,
+      "2027/RW01_2027-01-03_to_2027-01-09": 5,
+      "2027/RW02_2027-01-10_to_2027-01-16": 11,
+      "2027/RW03_2027-01-17_to_2027-01-23": 8,
+      "2027/RW04_2027-01-24_to_2027-01-30": 4,
+      "2027/RW06_2027-02-07_to_2027-02-13": 2,
+      "2027/RW07_2027-02-14_to_2027-02-20": 1,
+      "2027/RW08_2027-02-21_to_2027-02-27": 1
     },
     "events_with_conflict_flags": {
       "evt_1b02f4289e55abe4": [
@@ -27,6 +31,9 @@
         "summary"
       ],
       "evt_c5638f453ff6b598": [
+        "summary"
+      ],
+      "evt_dee3380e6c4a0c0e": [
         "summary"
       ],
       "evt_e0b524ff4f54cdb8": [
@@ -43,60 +50,77 @@
         "summary"
       ]
     },
-    "future_events": 18,
+    "future_events": 32,
     "new_canonical_events": [
-      "evt_019efee93ef2f4c7",
-      "evt_0bbaa39933453003",
-      "evt_1235dd881ebf0f55",
-      "evt_123e9e7d4ea7a905",
-      "evt_13816fda4d1e9ee0",
-      "evt_18a31c8c40c18348",
-      "evt_3f8c80131f5d4564",
-      "evt_6b8cfdfef6b2be91",
-      "evt_8607ea948cb4e990",
-      "evt_b4ff72d56a071013",
-      "evt_d04def1d49153aad",
-      "evt_e25fa13abe6fc78b",
-      "evt_e6095bb91d6653a6",
-      "evt_ea727d243ecb2bc1",
-      "evt_f54d77bce20ef96e",
-      "evt_fe35d8317795353f",
-      "evt_ff5f5eefd9e46888"
+      "evt_06b9d6219f51d0df",
+      "evt_0879e71910b30ac1",
+      "evt_0c6cd15bfe964b39",
+      "evt_0e13c3b109e58110",
+      "evt_150112a7a0900cbd",
+      "evt_1711f2d5acb8e297",
+      "evt_189d9787d31e0114",
+      "evt_1f9520892020b399",
+      "evt_21b13f2a01b7b5e8",
+      "evt_32ba0ba6ff4744f3",
+      "evt_33eb20c7f73b194c",
+      "evt_3d9a1e89d1cc6f4b",
+      "evt_47454d6093ab6c4b",
+      "evt_53f80ca6d25a5a3d",
+      "evt_53f9703333447276",
+      "evt_6b3b4286ca340230",
+      "evt_70c9b0242c34cb4d",
+      "evt_73fc9dc9bebde16c",
+      "evt_77fef29d907e16cd",
+      "evt_7ed5bc69d59d7ed2",
+      "evt_826146d4f143f8ab",
+      "evt_8ded15a2c10223c6",
+      "evt_a22bd74f71118d91",
+      "evt_ab02b9efad2b509d",
+      "evt_b28e52dff09b23d9",
+      "evt_cb154e885a41a05f",
+      "evt_d5acdd25649f5870",
+      "evt_d5f644caf46ec24b",
+      "evt_d8fce40838e2e11b",
+      "evt_d925864b930cf26d",
+      "evt_e4e2d9f33393f945",
+      "evt_f3b455ecb1fd9480",
+      "evt_fba5d4ee5bf0f769",
+      "evt_feeb4d5ab0ecd6f7"
     ],
-    "target_week": "2026/RW50_2026-12-06_to_2026-12-12",
-    "total_canonical_events": 55
+    "target_week": "2026/RW51_2026-12-13_to_2026-12-19",
+    "total_canonical_events": 89
   },
   "ingestion_run": true,
-  "processed_at": "2026-12-01T23:46:21+00:00",
+  "processed_at": "2026-12-08T18:30:16+00:00",
   "pull_requests": [
     {
-      "agent": "antigravity",
-      "branch": "intake/antigravity-2026-12-01-082953-866bbed0",
+      "agent": "chatgpt",
+      "branch": "intake/chatgpt-2026-12-08-122950-a9a282e6",
       "files": [
         {
-          "file": "intake/antigravity/antigravity-2026-12-01.json",
+          "file": "intake/chatgpt/chatgpt-2026-12-08.json",
           "outcome": "accepted",
-          "records": 16,
-          "sha256": "71ae3505fa5896b136dcd0126a91c259b306ab79cba9def236b267dbb8290764"
+          "records": 6,
+          "sha256": "840de5e906bc230c72ef6be2ae71fd79756dda7d6970a2e3fe662133af6d0846"
         }
       ],
-      "head_sha": "e03ad29631af6624784eb350dc0ceeec5a837b3e",
-      "number": 31,
+      "head_sha": "e133f34003f7645609ed47a9416c2b965dc1b262",
+      "number": 40,
       "outcome": "accepted"
     },
     {
-      "agent": "chatgpt",
-      "branch": "intake/chatgpt-2026-12-01-065624-aae0046c",
+      "agent": "antigravity",
+      "branch": "intake/antigravity-2026-12-08-101736-7a229d52",
       "files": [
         {
-          "file": "intake/chatgpt/chatgpt-2026-12-01.json",
+          "file": "intake/antigravity/antigravity-2026-12-08.json",
           "outcome": "accepted",
-          "records": 2,
-          "sha256": "de6fc1523b51f6335641d0103efbf9e0c0546cd34a8863041477deb5d512ae45"
+          "records": 30,
+          "sha256": "dccdec36cee32bbe7baa8ab9afaa5933ada01d903bdc9a056bb438bb3a627fd8"
         }
       ],
-      "head_sha": "d05fc2512bddb0c4a74cdf1216ec50b414952dd9",
-      "number": 30,
+      "head_sha": "7a228abc37fbcd5a3cb1e8a7e124981c03b918d8",
+      "number": 39,
       "outcome": "accepted"
     }
   ],
