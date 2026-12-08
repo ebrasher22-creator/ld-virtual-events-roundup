@@ -1,0 +1,271 @@
+[
+  {
+    "audience": [
+      "People leaders",
+      "Workforce development professionals"
+    ],
+    "cost": null,
+    "discovered_at": "2026-12-08T18:29:41+00:00",
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "end_datetime": "2026-12-15T12:00:00-05:00",
+    "event_format": "virtual",
+    "event_url": "https://www.conference-board.org/webcast/specials/AgenticAI",
+    "evidence": [
+      {
+        "claim": "datetime",
+        "excerpt": "December 15, 2026 11:00 AM - 12:00 PM ET Register",
+        "source_url": "https://www.conference-board.org/webcast/specials/AgenticAI"
+      },
+      {
+        "claim": "format and topic",
+        "excerpt": "for a 60-minute webcast on Agentic AI and Work Redesign",
+        "source_url": "https://www.conference-board.org/webcast/specials/AgenticAI"
+      }
+    ],
+    "language": "en",
+    "organizer": "The Conference Board",
+    "organizer_url": "https://www.conference-board.org",
+    "price_type": "unknown",
+    "registration_url": "https://www.conference-board.org/webcast/specials/AgenticAI#registerSection",
+    "source_urls": [
+      "https://www.conference-board.org/webcast/specials/AgenticAI"
+    ],
+    "start_datetime": "2026-12-15T11:00:00-05:00",
+    "summary": "An online webcast on redesigning workflows, dividing tasks between people and AI agents, and evaluating results with human accountability in mind.",
+    "timezone": "America/New_York",
+    "title": "Agentic AI and Work Redesign",
+    "topics": [
+      "workforce development",
+      "AI",
+      "work redesign"
+    ]
+  },
+  {
+    "audience": [
+      "Instructional designers",
+      "L&D practitioners"
+    ],
+    "cost": 0,
+    "discovered_at": "2026-12-08T18:29:41+00:00",
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "end_datetime": "2026-12-15T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
+    "evidence": [
+      {
+        "claim": "datetime and price",
+        "excerpt": "Virtual Event December 15 @ 12:00 pm – 1:00 pm EST Free",
+        "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
+      },
+      {
+        "claim": "audience and topic",
+        "excerpt": "instructional designers can create short, focused learning experiences designed with mobile learners in mind",
+        "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
+      },
+      {
+        "claim": "structured date, year and offset",
+        "excerpt": "\"startDate\":\"2026-12-15T12:00:00-05:00\"",
+        "source_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
+      }
+    ],
+    "language": "en",
+    "organizer": "Learning Guild",
+    "organizer_url": "https://www.learningguild.com",
+    "price_type": "free",
+    "registration_url": "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination",
+    "source_urls": [
+      "https://www.learningguild.com/event/microlearning-mobile-a-winning-combination"
+    ],
+    "start_datetime": "2026-12-15T12:00:00-05:00",
+    "summary": "A webinar on designing short, focused learning experiences for mobile learners who need support in the moment.",
+    "timezone": "America/New_York",
+    "title": "Microlearning + Mobile: A Winning Combination",
+    "topics": [
+      "instructional design",
+      "microlearning",
+      "mobile learning"
+    ]
+  },
+  {
+    "audience": [
+      "L&D practitioners"
+    ],
+    "cost": 0,
+    "discovered_at": "2026-12-08T18:29:41+00:00",
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "end_datetime": "2026-12-16T14:00:00-05:00",
+    "event_format": "virtual",
+    "event_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar",
+    "evidence": [
+      {
+        "claim": "datetime and price",
+        "excerpt": "December 16 @ 1:00 pm – 2:00 pm EST Free",
+        "source_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar"
+      },
+      {
+        "claim": "format and topic",
+        "excerpt": "The Best of DemoFest Webinar showcases winning projects from DevLearn 2026.",
+        "source_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar"
+      },
+      {
+        "claim": "structured date, year and offset",
+        "excerpt": "\"startDate\":\"2026-12-16T13:00:00-05:00\"",
+        "source_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar"
+      }
+    ],
+    "language": "en",
+    "organizer": "Learning Guild",
+    "organizer_url": "https://www.learningguild.com",
+    "price_type": "free",
+    "registration_url": "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar",
+    "source_urls": [
+      "https://www.learningguild.com/event/2026-best-of-devlearn-demofest-webinar"
+    ],
+    "start_datetime": "2026-12-16T13:00:00-05:00",
+    "summary": "A virtual showcase of winning DevLearn projects, including the workplace challenges they addressed and the technologies used.",
+    "timezone": "America/New_York",
+    "title": "2026 Best of DevLearn DemoFest Webinar",
+    "topics": [
+      "learning design",
+      "learning technology"
+    ]
+  },
+  {
+    "audience": [
+      "L&D professionals"
+    ],
+    "cost": null,
+    "discovered_at": "2026-12-08T18:29:41+00:00",
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "end_datetime": "2026-12-16T11:00:00-05:00",
+    "event_format": "virtual",
+    "event_url": "https://webinar.docebo.com/december-du-live",
+    "evidence": [
+      {
+        "claim": "title and date",
+        "excerpt": "DU Live: How Curated Content Helps L&D Move Faster December 16, 2026",
+        "source_url": "https://www.docebo.com/events/"
+      },
+      {
+        "claim": "datetime",
+        "excerpt": "December 16, 2026 | 10 - 11 AM ET",
+        "source_url": "https://webinar.docebo.com/december-du-live"
+      },
+      {
+        "claim": "topic",
+        "excerpt": "why USI chose to curate instead of build",
+        "source_url": "https://webinar.docebo.com/december-du-live"
+      }
+    ],
+    "language": "en",
+    "organizer": "Docebo",
+    "organizer_url": "https://www.docebo.com",
+    "price_type": "unknown",
+    "registration_url": "https://webinar.docebo.com/december-du-live",
+    "source_urls": [
+      "https://webinar.docebo.com/december-du-live",
+      "https://www.docebo.com/events/"
+    ],
+    "start_datetime": "2026-12-16T10:00:00-05:00",
+    "summary": "A live webinar on how a small enterprise learning team curates content for a manager library and an AI essentials catalog.",
+    "timezone": "America/New_York",
+    "title": "DU Live: How Curated Content Helps L&D Move Faster",
+    "topics": [
+      "content curation",
+      "learning strategy",
+      "manager development"
+    ]
+  },
+  {
+    "audience": [
+      "HR leaders",
+      "People leaders"
+    ],
+    "cost": null,
+    "discovered_at": "2026-12-08T18:29:41+00:00",
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "end_datetime": "2027-01-19T12:00:00-05:00",
+    "event_format": "virtual",
+    "event_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity",
+    "evidence": [
+      {
+        "claim": "datetime",
+        "excerpt": "January 19, 2027 11:00 AM - 12:00 PM ET Register",
+        "source_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+      },
+      {
+        "claim": "topic",
+        "excerpt": "Strengthening employee support, organizational trust and the capacity for change.",
+        "source_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+      }
+    ],
+    "language": "en",
+    "organizer": "The Conference Board",
+    "organizer_url": "https://www.conference-board.org",
+    "price_type": "unknown",
+    "registration_url": "https://www.conference-board.org/webcast/specials/PeopleContinuity#registerSection",
+    "source_urls": [
+      "https://www.conference-board.org/webcast/specials/PeopleContinuity"
+    ],
+    "start_datetime": "2027-01-19T11:00:00-05:00",
+    "summary": "An online webcast on the systems and resources that support employees through disruption and organizational change.",
+    "timezone": "America/New_York",
+    "title": "People Continuity: Building a Resilient Workforce in 2027",
+    "topics": [
+      "workforce development",
+      "change management",
+      "employee engagement"
+    ]
+  },
+  {
+    "audience": [
+      "Digital and online learning professionals"
+    ],
+    "cost": null,
+    "discovered_at": "2026-12-08T18:29:41+00:00",
+    "discovered_by": [
+      "chatgpt"
+    ],
+    "end_datetime": "2027-01-20T17:00:00-05:00",
+    "event_format": "virtual",
+    "event_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/",
+    "evidence": [
+      {
+        "claim": "datetime",
+        "excerpt": "January 20, 2027 | 4:00 pm - 5:00 pm (ET) Register",
+        "source_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/"
+      },
+      {
+        "claim": "audience",
+        "excerpt": "new and experienced professionals in the field of digital and online learning",
+        "source_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/"
+      }
+    ],
+    "language": "en",
+    "organizer": "Online Learning Consortium",
+    "organizer_url": "https://onlinelearningconsortium.org",
+    "price_type": "unknown",
+    "registration_url": "https://onlinelearningconsortium.org/webinar/ielol-2027-2/",
+    "source_urls": [
+      "https://onlinelearningconsortium.org/webinar/ielol-2027-2/"
+    ],
+    "start_datetime": "2027-01-20T16:00:00-05:00",
+    "summary": "An informational webinar on the digital-learning leadership program, its faculty, participant experience, time commitment and application process.",
+    "timezone": "America/New_York",
+    "title": "IELOL (2027 Cohort) Informational Webinar",
+    "topics": [
+      "digital learning",
+      "leadership development"
+    ]
+  }
+]
