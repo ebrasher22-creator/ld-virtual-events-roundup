@@ -278,9 +278,12 @@ def main():
     parser.add_argument('--package', type=Path)
     parser.add_argument('--output', type=Path)
     parser.add_argument('--reason')
+    parser.add_argument('--article-copy-dir', type=Path, help='New directory for a verified article copy')
     args = parser.parse_args()
     now = datetime.now(timezone.utc)
     try:
+        if args.article_copy_dir and args.mode != 'retrieve':
+            raise ValueError('--article-copy-dir requires retrieve')
         if args.mode == 'preflight':
             day = now.astimezone(CENTRAL).date()
             if day.weekday() == 1:
@@ -296,6 +299,9 @@ def main():
             result = report_blocker(ROOT, now, read(args.prepared) if args.prepared else None, args.reason)
         else:
             result = retrieve(now)
+            if args.article_copy_dir and result['status'] == 'ready' and result['format_version'] == 2:
+                from jarvis_article import write_article_copy
+                write_article_copy(result, args.article_copy_dir)
         if args.output:
             write(args.output, result)
         else:
