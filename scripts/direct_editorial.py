@@ -9,7 +9,8 @@ import re
 import subprocess
 from tempfile import TemporaryDirectory
 
-from cloud_editorial import verify_input
+from cloud_editorial import INPUT_TIMEOUT, verify_input
+from editorial_article import article_fields, verify_article
 from editorial import REPOSITORY, sha_file
 from editorial_input import POLICY_PATHS, build_input
 from editorial_presentation import PRESENTATION_PATH, attach_observations, observe_fetch
@@ -79,7 +80,7 @@ def open_intake_prs():
     return [json.loads(row) for row in rows.splitlines()]
 
 
-def prepare(root, instant, open_prs, fetcher=None):
+def prepare(root, instant, open_prs, fetcher=None, *, article=False):
     day = instant.astimezone(CENTRAL).date()
     if day.weekday() != 2:
         raise ValueError('Direct editorial preparation requires the actual Chicago Wednesday')
@@ -108,7 +109,7 @@ def prepare(root, instant, open_prs, fetcher=None):
         if instant.astimezone(CENTRAL).date() != day:
             raise ValueError('Qualification crossed the editorial date boundary')
         attach_observations(isolated, observed)
-        payload = build_input(isolated, day, instant.isoformat(), source, direct_presentation=True)
+        payload = build_input(isolated, day, instant.isoformat(), source, direct_presentation=True, article=article)
         if payload['export_status'] != 'ready':
             return dict(state, reason='No events qualified from current registration evidence')
         return dict(state, status='qualified', input=payload, registration_checks=read(isolated / CHECKS_PATH))
@@ -118,20 +119,25 @@ def assemble(prepared, draft, instant):
     payload = verify_input(prepared, instant)
     if prepared['status'] != 'qualified' or payload['source_commit'] != prepared['source_commit']:
         raise ValueError('Source or qualification state mismatch')
-    errors = check_submission(payload, draft, payload)
-    if errors:
-        raise ValueError('; '.join(errors))
-    package = dict(format_version=1, status='ready', editorial_author='chatgpt_primary',
+    article = payload['format_version'] == 4
+    if article:
+        fields = article_fields(payload, draft)
+    else:
+        errors = check_submission(payload, draft, payload)
+        if errors:
+            raise ValueError('; '.join(errors))
+        fields = dict(full_caption=draft['full_caption'], compact_caption=draft['compact_caption'])
+    package = dict(format_version=2 if article else 1, status='ready', editorial_author='chatgpt_primary',
                    publication_status='awaiting_final_human_review', generated_at=instant.isoformat(),
                    editorial_date=prepared['editorial_date'], roundup_identifier=prepared['roundup_identifier'],
                    source_commit=prepared['source_commit'], intake=prepared['intake'], input=payload,
-                   full_caption=draft['full_caption'], compact_caption=draft['compact_caption'])
+                   **fields)
     return dict(package, package_id=fingerprint(package))
 
 
 def inspect_package(package, instant):
     day = instant.astimezone(CENTRAL).date()
-    if package['format_version'] != 1 or package['status'] != 'ready' or package['editorial_author'] != 'chatgpt_primary':
+    if package['format_version'] not in {1, 2} or package['status'] != 'ready' or package['editorial_author'] != 'chatgpt_primary':
         raise ValueError('Package is not a ready ChatGPT draft')
     generated = dt(package['generated_at'])
     if (day.weekday() != 2 or package['editorial_date'] != day.isoformat() or generated.astimezone(CENTRAL).date() != day
@@ -149,10 +155,15 @@ def inspect_package(package, instant):
             or not payload['events'] or set(package['intake']) != set(AGENTS)
             or any(value['issues'] for value in package['intake'].values())):
         raise ValueError('Incomplete package, source mismatch or incorrect publication state')
-    if payload['format_version'] not in {2, 3}:
+    if payload['format_version'] not in ({4} if package['format_version'] == 2 else {2, 3}):
         raise ValueError('Unsupported editorial input contract')
     if len(payload['events']) != payload['constraints']['required_event_count']:
         raise ValueError('Incorrect selected event count')
+    if package['format_version'] == 2:
+        if not timedelta(0) <= generated - dt(payload['qualified_at']) <= INPUT_TIMEOUT:
+            raise ValueError('Article qualification was stale at generation')
+        verify_article(payload, package)
+        return package
     for name in ('full_caption', 'compact_caption'):
         text = package[name]
         if payload['format_version'] == 3:
@@ -276,7 +287,7 @@ def main():
                 day += timedelta(days=1)
             result = intake_state(ROOT, day, open_intake_prs())
         elif args.mode == 'prepare':
-            result = prepare(ROOT, now, open_intake_prs())
+            result = prepare(ROOT, now, open_intake_prs(), article=True)
         elif args.mode == 'assemble':
             result = assemble(read(args.prepared), read(args.draft), now)
         elif args.mode == 'publish':

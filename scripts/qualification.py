@@ -82,7 +82,7 @@ def relevance_ok(e, config):
 def explicit_free(text):
     if re.search(r'\b(?:not|never)\s+free\b', text, re.I):
         return False
-    return bool(re.search(r'\b(free (?:webinar|event|registration|session)|(?:registration|admission|cost|price|webinar)[^.!?\n]{0,40}\bfree|complimentary|no (?:cost|charge))\b', text, re.I))
+    return bool(re.search(r'\b(?:cost|admission|registration)\s*:?\s*\$0(?:\.00)?\s*\(free\)', text, re.I) or re.search(r'\b(free (?:webinar|event|registration|session)|(?:registration|admission|cost|price|webinar)[^.!?\n]{0,40}\bfree|complimentary|no (?:cost|charge))\b', text, re.I))
 
 
 def pricing_label(e):
@@ -109,6 +109,9 @@ def publication_price(e, check):
                  (p['classification'] == 'reachable_unconfirmed' and p.get('exact_title'))]
     live_prices = {re.sub(r'\s+', '', value).casefold()
                    for page in pages for value in page.get('published_prices', [])}
+    if label == 'Pricing not listed' and e.get('price_type') == 'free' and any(
+            page.get('trusted_event_free_label') for page in pages):
+        return 'Free'
     if label == 'Free' and not any(page.get('free_confirmed') for page in pages):
         return 'Pricing not listed'
     if label.startswith('Paid:') and re.sub(r'\s+', '', label[5:]).casefold() not in live_prices:
@@ -446,7 +449,7 @@ def page_schedule_conflict(e, text):
     return None
 
 
-def inspect_live_page(e, fetcher, target, role, trusted_hosts):
+def inspect_live_page(e, fetcher, target, role, trusted_hosts, official_hosts=()):
     result = fetcher(target)
     page = classify_page(result, e)
     page.update(role=role, url=target)
@@ -459,6 +462,23 @@ def inspect_live_page(e, fetcher, target, role, trusted_hosts):
     text = page_text(scoped)
     exact_title = bool(normalized(e['title'])) and normalized(e['title']) in normalized(text)
     page['exact_title'] = exact_title
+    headings = re.findall(r'<h1\b[^>]*>(.*?)</h1>', scoped, re.I | re.S)
+    official = controlled(page['final_url'], official_hosts) and any(
+        normalized(page_text(heading)) == normalized(e['title']) for heading in headings)
+    if official and page['classification'] in {'confirmed', 'reachable_unconfirmed'}:
+        # The registry establishes publisher identity only on a dedicated matching page.
+        page['claims']['organizer'] = True
+        domain = host(page['final_url'])
+        page['trusted_organizer'] = domain
+        # Learning Guild's event header presents the price immediately after
+        # the virtual event schedule, as a standalone label.
+        if controlled(page['final_url'], {'learningguild.com'}) and re.search(
+                r'\bvirtual event\s+\w+\s+\d{1,2}\s*@\s*[^@]{1,80}?\b(?:[ECMP][SD]T|[ECMP]T)\s+free\b',
+                ' '.join(text.split()), re.I):
+            page['free_confirmed'] = True
+            page['trusted_event_free_label'] = True
+        if all(page['claims'].values()):
+            page['classification'] = 'confirmed'
     page['event_cancelled'] = page.get('structured_cancelled', False) or (exact_title and bool(re.search(
         r'\b(?:this (?:event|webinar|session)|event) (?:has been |is )?cancel+ed\b|\bthis (?:event|webinar|session) has been postponed\b',
         text, re.I)))
@@ -507,6 +527,10 @@ def assess_pages(pages, original):
         access == 'reachable_unconfirmed' and (primary.get('exact_title') or url(primary['final_url']) == url(original)))
     if access == 'confirmed' or (usable_link and url(original) in linked):
         destination = original
+        if access != 'confirmed':
+            destination = next((link for p in supportive if p.get('trusted_organizer')
+                                for link in p.get('registration_links', [])
+                                if url(link) == url(original)), original)
     elif access == 'not_found':
         destination = next((p['url'] for p in pages if p['role'] == 'alternative'
                             and p['classification'] in {'confirmed', 'reachable_unconfirmed'}
@@ -533,15 +557,17 @@ def assess_pages(pages, original):
                 registration_destination=destination, fact_sources=facts, event_facts_confirmed=complete)
 
 
-def check_event(e, fetcher=fetch, checked_at=None, secondary_limit=3, proposed_event_pages=()):
+def check_event(e, fetcher=fetch, checked_at=None, secondary_limit=3, proposed_event_pages=(), trusted_organizers=None):
     checked_at = checked_at or datetime.now(timezone.utc).isoformat(timespec='seconds')
     registration = editorial_registration_url(e)
     organizer_hosts = {host(e[k]) for k in ('event_url', 'organizer_url') if e.get(k)}
+    official_hosts = {domain for domain, name in (trusted_organizers or {}).items()
+                      if normalized(e['organizer']) == normalized(name)}
     targets = []
     if url(e['event_url']) != url(registration):
         targets.append(('event', e['event_url']))
     targets.append(('registration', registration))
-    pages = [inspect_live_page(e, fetcher, target, role, organizer_hosts | {host(target)})
+    pages = [inspect_live_page(e, fetcher, target, role, organizer_hosts | {host(target)}, official_hosts)
              for role, target in targets]
     initial = assess_pages(pages, registration)
     final = initial
@@ -565,7 +591,7 @@ def check_event(e, fetcher=fetch, checked_at=None, secondary_limit=3, proposed_e
             if len(pages) - len(targets) >= secondary_limit:
                 break
             seen.add(url(link))
-            page = inspect_live_page(e, fetcher, link, role, organizer_hosts | {host(link)})
+            page = inspect_live_page(e, fetcher, link, role, organizer_hosts | {host(link)}, official_hosts)
             pages.append(page)
             if role in {'secondary', 'replacement_event'} and initial['registration_access'] == 'not_found' and page.get('title_match'):
                 candidates[0:0] = [(candidate, 'alternative') for candidate in page.get('registration_links', [])]
@@ -619,7 +645,8 @@ def run_checks(root=ROOT, events=None, fetcher=fetch, checked_at=None):
     config = load_config(root)
     limit = min(5, max(0, config.get('secondary_verification_max_pages', 3)))
     for e in events or []:
-        checks[e['event_id']] = check_event(e, fetcher, checked_at, limit, config.get('proposed_official_event_pages', {}).get(e['event_id'], []))
+        checks[e['event_id']] = check_event(e, fetcher, checked_at, limit, config.get('proposed_official_event_pages', {}).get(e['event_id'], []),
+                                             config.get('trusted_organizers', {}))
     write(root / CHECKS_PATH, dict(sorted(checks.items())))
     return checks
 

@@ -83,7 +83,7 @@ def build_caption(root, brand, label, body, intro, hashtags=True):
                            hashtags=' '.join(brand.get('hashtags', [])) if hashtags else '').strip() + '\n'
 
 
-def evaluate_week(root, label, reference, expiry_reference):
+def evaluate_week(root, label, reference, expiry_reference, *, article=False):
     """Split all canonical records into included/excluded with deterministic reasons."""
     events = read(Path(root) / 'data/canonical-events.json')
     checks = load_checks(root)
@@ -120,6 +120,8 @@ def evaluate_week(root, label, reference, expiry_reference):
         else:
             included.append(e)
     included.sort(key=lambda e: (dt(e['start_datetime']), e['event_id']))
+    if article:
+        return included, excluded, outcomes
     rules = read(Path(root) / 'config/editorial-rules.yml')
     brand = read(Path(root) / 'config/branding.yml')
     candidates = list(included)

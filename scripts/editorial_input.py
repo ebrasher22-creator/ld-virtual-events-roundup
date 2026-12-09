@@ -9,7 +9,7 @@ POLICY_PATHS = ('config/qualification.yml', 'config/editorial-rules.yml', 'confi
                 'templates/linkedin-roundup.md')
 
 
-def build_input(root=ROOT, day=None, generated_at=None, source_commit=None, *, direct_presentation=False):
+def build_input(root=ROOT, day=None, generated_at=None, source_commit=None, *, direct_presentation=False, article=False):
     """Optional ChatGPT Work exchange, derived from the same automated qualification as the GitHub generator."""
     from editorial import compose, evaluate_week, publication_summary, recovery_summary, render_event, sha_file
     from qualification import CHECKS_PATH, load_checks
@@ -20,10 +20,9 @@ def build_input(root=ROOT, day=None, generated_at=None, source_commit=None, *, d
     rules=read(root/'config/editorial-rules.yml')
     brand=read(root/'config/branding.yml')
     reference=dt(generated_at) if generated_at else datetime.combine(day,clock(0,0),tzinfo=CENTRAL)
-    included,_,outcomes=evaluate_week(root,label,reference,datetime.combine(day,clock(0,0),tzinfo=CENTRAL))
+    included,excluded,outcomes=evaluate_week(root,label,reference,datetime.combine(day,clock(0,0),tzinfo=CENTRAL), article=article)
     checks=load_checks(root)
-    chosen, _ = compose(root, brand, rules, label, included)
-    description_limit = chosen[2]
+    description_limit = None if article else compose(root, brand, rules, label, included)[0][2]
     by_id = {outcome['event_id']: outcome for outcome in outcomes}
     events=[]
     for e in included:
@@ -39,7 +38,7 @@ def build_input(root=ROOT, day=None, generated_at=None, source_commit=None, *, d
                            topics=e['topics'],audience=e['audience'],source_urls=e['source_urls'],
                            price_type_original=e['price_type'],cost_original=e.get('cost'),price_label=price,
                            registration_check=checks.get(e['event_id'],{}).get('classification'),
-                           required_fact_block=render_event(e,description_limit,True,price,by_id[e['event_id']]['registration_destination']),qualification='automated'))
+                           required_fact_block=render_event(e,description_limit,True,price,by_id[e['event_id']]['registration_destination']) if not article else None,qualification='automated'))
     period=label.split('_',1)[1].replace('_to_',' to ')
     payload=dict(format_version=2,roundup_identifier=label,as_of=day.isoformat(),required_heading=f'{brand["name"]} | {period}',
                  export_status='ready' if events else 'blocked',blocking_selected_record_count=0,
@@ -72,7 +71,15 @@ def build_input(root=ROOT, day=None, generated_at=None, source_commit=None, *, d
         for event, canonical in zip(events, included, strict=True):
             event['source_evidence'] = canonical['evidence']
             event['registration_evidence'] = checks[event['event_id']]
-    if direct_presentation:
+    if article:
+        from editorial_article import ARTICLE_LIMIT, event_block
+        from editorial_presentation import heading_for
+        payload.update(format_version=4, required_heading=heading_for(brand['name'], label),
+                       constraints=dict(character_limit=ARTICLE_LIMIT, required_event_count=len(events)),
+                       qualification_exclusions=excluded)
+        for event in events:
+            event['required_fact_block'] = event_block(event)
+    elif direct_presentation:
         from editorial_presentation import PRESENTATION_PATH, apply_presentation
         presentation_path = root / PRESENTATION_PATH
         specs = read(presentation_path)['events'] if presentation_path.is_file() else {}

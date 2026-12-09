@@ -1,6 +1,13 @@
 {
   "policy": "Automated qualification replaces per-event owner approval (owner decision 2026-11-18). Eligible events need primary-source evidence, current primary-source verification bound to the exact facts and a credible registration destination, live virtual/hybrid format, no material conflicts and professional relevance.",
   "registration_check_max_age_hours": 36,
+  "trusted_organizers": {
+    "franklincovey.com": "FranklinCovey",
+    "ispringsolutions.com": "iSpring Solutions",
+    "learningguild.com": "Learning Guild",
+    "trainingmagnetwork.com": "Training Magazine Network",
+    "chieflearningofficer.com": "Chief Learning Officer"
+  },
   "secondary_verification_max_pages": 3,
   "proposed_official_event_pages": {
     "evt_8942212b7a1d9bdd": ["https://www.docebo.com/events/"],
