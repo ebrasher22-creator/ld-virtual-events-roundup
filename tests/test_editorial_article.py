@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from direct_editorial import assemble, inspect_package
 from editorial_input import build_input
 from helpers import confirm
-from pipeline import ROOT, fingerprint, read, target, write
+from pipeline import ROOT, dt, fingerprint, read, target, week, write
 from qualification import CHECKS_PATH, check_event, load_config
 
 
@@ -60,6 +60,11 @@ class ArticleTests(unittest.TestCase):
             changed['package_id'] = fingerprint(changed)
             with self.assertRaisesRegex(ValueError, 'differs'):
                 inspect_package(changed, now)
+        from editorial_article import article_fields
+        oversized = dict(payload, events=[dict(event, summary='Word ' * 1500)
+                                          for event in payload['events']])
+        with self.assertRaisesRegex(ValueError, 'publishing ceiling'):
+            article_fields(oversized, draft)
         with self.assertRaisesRegex(ValueError, 'Stale'):
             inspect_package(package, now + timedelta(days=7))
 
@@ -93,3 +98,27 @@ class ArticleTests(unittest.TestCase):
                     if domain == 'chieflearningofficer.com':
                         self.assertEqual(check['registration_destination'], linked)
                 self.assertEqual(fingerprint(event), original)
+
+    def test_resolved_schedule_changes_week_without_changing_raw_record(self):
+        event = next(row for row in read(ROOT / 'data/canonical-events.json')
+                     if row['title'].startswith('Training on the Clock:'))
+        original = fingerprint(event)
+        registry = load_config(ROOT)['trusted_organizers']
+        body = f"<h1>{event['title']}</h1> Online webinar Event date: December 22, 2026 12:00 PM EST"
+
+        def fetch(address):
+            return dict(status=200, body=body, final_url=address, error=None)
+
+        # Synthetic schedule, representing a separately reviewed correction.
+        change = dict(event, start_datetime='2026-12-22T12:00:00-05:00',
+                      end_datetime='2026-12-22T13:00:00-05:00', timezone='America/New_York')
+        change['roundup_week'] = week(dt(change['start_datetime']))
+        original_check = check_event(event, fetch, trusted_organizers=registry, secondary_limit=0)
+        corrected_check = check_event(change, fetch, trusted_organizers=registry, secondary_limit=0)
+        self.assertEqual(original_check['classification'], 'material_date_conflict')
+        self.assertEqual(corrected_check['classification'], 'confirmed')
+        self.assertNotEqual(original_check['record_key'], corrected_check['record_key'])
+        self.assertTrue(change['roundup_week'].startswith('2026/RW52_'))
+        self.assertEqual(change['event_id'], event['event_id'])
+        self.assertEqual(change['submissions'], event['submissions'])
+        self.assertEqual(fingerprint(event), original)
