@@ -529,6 +529,46 @@ class EditorialTests(unittest.TestCase):
         with patch('direct_editorial.read_ref', side_effect=[None, (diagnostic, 'a'*40)]):
             self.assertEqual(retrieve(now)['status'], 'incomplete')
 
+    def test_recovered_registration_destination_reaches_both_captions_and_direct_package(self):
+        from direct_editorial import assemble, inspect_package
+        from editorial_input import build_input
+        from pipeline import fingerprint
+        from validate_work_caption import check_submission
+        day = date(2026, 11, 25)
+        alternative = self.e['organizer_url'].rstrip('/') + '/register/fallback'
+        official = f'<h1>{self.e["title"]}</h1> Example Association webinar December 1, 2026 12:00 PM CST'
+
+        def fetch(link):
+            if link == self.e['registration_url']:
+                return dict(status=404, final_url=link, body='', error='HTTP 404')
+            body = official if link == alternative else official + f'<a href="{alternative}">Register</a>'
+            return dict(status=200, final_url=link, body=body, error=None)
+
+        canonical = (self.root / 'data/canonical-events.json').read_bytes()
+        run_checks(self.root, [self.e], fetch, GENERATED_AT)
+        payload = build_input(self.root, day, GENERATED_AT, 'a'*40)
+        self.assertEqual(payload['qualification_recovery']['recovered'], 1)
+        self.assertEqual(payload['qualification_recovery']['selected'], 1)
+        item = payload['events'][0]
+        self.assertEqual(item['canonical_registration_url'], self.e['registration_url'])
+        self.assertEqual(item['registration_url'], alternative)
+        self.assertEqual(item['record_sha256'], fingerprint(self.e))
+        self.assertEqual((self.root / 'data/canonical-events.json').read_bytes(), canonical)
+        folder = self.gen(day)
+        validate_output(self.root, day)
+        for name in ('linkedin-post.md', 'linkedin-post-compact.md'):
+            self.assertIn(alternative, (folder / name).read_text())
+        caption = f'{payload["required_heading"]}\n\nConsider a practical design choice.\n\n{item["required_fact_block"]}\n\nWhat would you try?'
+        draft = dict(format_version=1, roundup_identifier=payload['roundup_identifier'],
+                     editorial_input_sha256=payload['editorial_input_sha256'], full_caption=caption, compact_caption=caption)
+        oversized = dict(draft, compact_caption=caption + '\n\n' + 'x'*3000)
+        self.assertTrue(check_submission(payload, oversized, payload))
+        prepared = dict(input=payload, registration_checks=read(self.root / CHECKS_PATH), status='qualified',
+                        source_commit='a'*40, roundup_identifier=payload['roundup_identifier'],
+                        editorial_date=day.isoformat(), intake={agent: {'issues': []} for agent in ('chatgpt', 'antigravity')})
+        package = assemble(prepared, draft, datetime.fromisoformat(GENERATED_AT))
+        self.assertEqual(inspect_package(package, datetime.fromisoformat(GENERATED_AT))['package_id'], package['package_id'])
+
     def test_cdt_and_cst_display(self):
         for timestamp, as_of, expected in [('2026-12-01T12:00:00-06:00', AS_OF, '12:00 PM CST'), ('2026-07-01T12:00:00-05:00', date(2026, 6, 24), '12:00 PM CDT')]:
             events = read(self.root / 'data/canonical-events.json')

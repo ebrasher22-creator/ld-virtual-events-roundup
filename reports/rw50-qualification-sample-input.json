@@ -1,0 +1,1868 @@
+{
+  "as_of": "2026-12-02",
+  "blocking_selected_record_count": 0,
+  "brand": {
+    "audience": "Learning and development professionals, instructional designers, learning leaders and people-development practitioners",
+    "name": "Next Week in L&D",
+    "suggested_hashtags": [
+      "#LearningAndDevelopment",
+      "#InstructionalDesign",
+      "#ContinuousLearning"
+    ],
+    "voice": [
+      "professional and conversational",
+      "community-centered",
+      "credible",
+      "specific without sales hype"
+    ]
+  },
+  "constraints": {
+    "character_limit": 3000,
+    "creative_scope": [
+      "varied audience-centered hook",
+      "themes grounded in supplied summaries and topics",
+      "brief professional reflection, never invented personal experience",
+      "authentic participation CTA"
+    ],
+    "eligibility": "Fixed by automated qualification; no additions, omissions, swaps or future-week padding.",
+    "factual_prose_rule": "Do not repeat or add dates, clock times, timezone tokens, prices, numeric claims or URLs outside the required heading/fact blocks.",
+    "maximum_hashtags": 3,
+    "original_urls": "Use registration_url exactly; no shortened URLs, rewritten paths or extra links.",
+    "preserve_event_order": true,
+    "pricing": "Pricing appears only inside fact blocks.",
+    "publication": "Human final approval and manual posting only; validation is not publication approval.",
+    "required_event_count": 7,
+    "required_fact_blocks": "Copy each block exactly once, in order, with blank lines separating it from other prose.",
+    "unsupported_claims": "No new speakers, guarantees, personal anecdotes, statistics, scarcity, endorsements or outcomes; semantic accuracy still requires human review."
+  },
+  "editorial_advisories": {
+    "below_target": true,
+    "minimum_is_not_a_gate": true,
+    "pricing": [
+      {
+        "event_id": "evt_37171ed9b47e72f0",
+        "title": "Meet Nova: The AI Agent Built for Training",
+        "warnings": [
+          "pricing_not_listed"
+        ]
+      },
+      {
+        "event_id": "evt_b45f497e1d4fdafa",
+        "title": "Supporting Accessibility through Copyright and Fair Use",
+        "warnings": [
+          "pricing_not_listed"
+        ]
+      },
+      {
+        "event_id": "evt_f54d77bce20ef96e",
+        "title": "Elevating Your Leadership Style from Good to Great",
+        "warnings": [
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      {
+        "event_id": "evt_e6095bb91d6653a6",
+        "title": "Leading from the Middle: Developing Staff and Future Leaders",
+        "warnings": [
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      {
+        "event_id": "evt_d04def1d49153aad",
+        "title": "Is Your Recruiting Process Still Fair?",
+        "warnings": [
+          "pricing_not_listed",
+          "original_pricing_language_omitted_from_description"
+        ]
+      },
+      {
+        "event_id": "evt_a63bc389a99b233d",
+        "title": "Intro to Facilitating Groups: The Basics",
+        "warnings": [
+          "pricing_not_listed"
+        ]
+      }
+    ],
+    "target_max": 12,
+    "target_min": 8
+  },
+  "editorial_input_sha256": "9dba745189845a3ecd8b8066ae5ce0cb0cb7f23e3ff2ee01a4abcce7205a7e50",
+  "events": [
+    {
+      "audience": [
+        "Talent development professionals",
+        "People leaders"
+      ],
+      "canonical_registration_url": "https://www.a2atd.org/event-6853470/Registration",
+      "central_timezone": "CST",
+      "cost_original": 20,
+      "end_datetime": null,
+      "event_format": "virtual",
+      "event_id": "evt_3f8c80131f5d4564",
+      "event_url": "https://www.a2atd.org/event-6853470",
+      "language": "English",
+      "organizer": "Ann Arbor ATD",
+      "organizer_url": null,
+      "original_registration_urls": [
+        "https://www.a2atd.org/event-6853470/Registration"
+      ],
+      "price_label": "Paid: $20.00",
+      "price_type_original": "paid",
+      "qualification": "automated",
+      "record_sha256": "71b0bf20d43e9c672ee5a9c187f3a42f7708c962b95f9216f4d765d4692b404f",
+      "registration_check": "confirmed",
+      "registration_evidence": {
+        "checked_at": "2026-12-02T14:47:54+00:00",
+        "classification": "confirmed",
+        "date_confirmed_on_page": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_3f8c80131f5d4564",
+        "fact_sources": {
+          "date": "https://www.a2atd.org/event-6853470",
+          "organizer": "https://www.a2atd.org/event-6853470",
+          "time": "https://www.a2atd.org/event-6853470",
+          "timezone": "https://www.a2atd.org/event-6853470",
+          "title": "https://www.a2atd.org/event-6853470",
+          "virtual": "https://www.a2atd.org/event-6853470"
+        },
+        "initial_classification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pages": [
+          {
+            "cancel_signal": false,
+            "claims": {
+              "date": true,
+              "organizer": true,
+              "time": false,
+              "timezone": false,
+              "virtual": true
+            },
+            "classification": "reachable_unconfirmed",
+            "date_match": true,
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": false,
+            "final_url": "https://www.a2atd.org/event-6853470/Registration",
+            "free_confirmed": false,
+            "organizer_links": [
+              "https://www.a2atd.org/events"
+            ],
+            "page_sha256": "ac38700f0b20966c89879e81441627c504ca163e83dd822e7db1223dd1e67459",
+            "published_prices": [],
+            "registration_links": [],
+            "role": "registration",
+            "status": 200,
+            "title_match": true,
+            "url": "https://www.a2atd.org/event-6853470/Registration"
+          },
+          {
+            "cancel_signal": false,
+            "claims": {
+              "date": true,
+              "organizer": true,
+              "time": true,
+              "timezone": true,
+              "virtual": true
+            },
+            "classification": "confirmed",
+            "date_match": true,
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": false,
+            "final_url": "https://www.a2atd.org/event-6853470",
+            "free_confirmed": false,
+            "organizer_links": [
+              "https://www.a2atd.org/events"
+            ],
+            "page_sha256": "064d667253c1dfa6cd1270dbf1efeb30db1aa191b024ed47308b9d18135f187c",
+            "published_prices": [
+              "$15.00",
+              "$20.00",
+              "$10",
+              "$15",
+              "$20"
+            ],
+            "registration_links": [
+              "https://www.a2atd.org/event-6853470/Registration"
+            ],
+            "role": "event",
+            "status": 200,
+            "title_match": true,
+            "url": "https://www.a2atd.org/event-6853470"
+          }
+        ],
+        "record_key": "f702fa3c0cf5953f6fa465f1370de192a1d80d2235421233dc462e414ea5203c",
+        "registration_access": "reachable_unconfirmed",
+        "registration_destination": "https://www.a2atd.org/event-6853470/Registration",
+        "verification_status": "verified"
+      },
+      "registration_url": "https://www.a2atd.org/event-6853470/Registration",
+      "required_fact_block": "Human Skills at Work: Employee Learning Week Virtual Series\nHosted by Ann Arbor ATD\nTue, Dec 8, 2026 | 11:00 AM CST | Paid: $20.00\nThree separate one-hour sessions explore connection, managing pressure, and psychological safety at work. The listed start is the first…\nhttps://www.a2atd.org/event-6853470/Registration",
+      "source_evidence": [
+        {
+          "claim": "start_datetime",
+          "excerpt": "Tuesday, December 08, 2026, 12:00 PM",
+          "source_url": "https://www.a2atd.org/event-6853470"
+        },
+        {
+          "claim": "timezone",
+          "excerpt": "12:00-1:00 PM ET each day",
+          "source_url": "https://www.a2atd.org/event-6853470"
+        },
+        {
+          "claim": "event_format",
+          "excerpt": "3 part Zoom Meeting",
+          "source_url": "https://www.a2atd.org/event-6853470"
+        },
+        {
+          "claim": "price",
+          "excerpt": "Non-Members and Guests – $20.00",
+          "source_url": "https://www.a2atd.org/event-6853470"
+        }
+      ],
+      "source_urls": [
+        "https://www.a2atd.org/event-6853470",
+        "https://www.a2atd.org/event-6853470/Registration"
+      ],
+      "start_central": "2026-12-08T11:00:00-06:00",
+      "start_datetime": "2026-12-08T12:00:00-05:00",
+      "summary": "Three separate one-hour sessions explore connection, managing pressure, and psychological safety at work. The listed start is the first session. Sessions also run December 9 and 10 at noon Eastern.",
+      "summary_grounding": "Exact canonical summary; no additional outcomes inferred.",
+      "timezone": "America/New_York",
+      "title": "Human Skills at Work: Employee Learning Week Virtual Series",
+      "topics": [
+        "Workplace learning",
+        "Psychological safety",
+        "Communication"
+      ]
+    },
+    {
+      "audience": [
+        "Instructional designers",
+        "eLearning developers",
+        "L&D technology leaders"
+      ],
+      "canonical_registration_url": "https://www.articulate.com/resources/videos/discover-nova",
+      "central_timezone": "CST",
+      "cost_original": null,
+      "end_datetime": "2026-12-08T13:30:00-06:00",
+      "event_format": "virtual",
+      "event_id": "evt_37171ed9b47e72f0",
+      "event_url": "https://www.articulate.com/resources/videos/discover-nova/",
+      "language": "English",
+      "organizer": "Articulate",
+      "organizer_url": "https://www.articulate.com",
+      "original_registration_urls": [
+        "https://www.articulate.com/resources/videos/discover-nova/"
+      ],
+      "price_label": "Pricing not listed",
+      "price_type_original": "unknown",
+      "qualification": "automated",
+      "record_sha256": "c9bebeb7c7abbf9626d2f2b6009ec6056f4e43d0625e92f3293884fdc9a1d9b4",
+      "registration_check": "confirmed",
+      "registration_evidence": {
+        "checked_at": "2026-12-02T14:47:54+00:00",
+        "classification": "confirmed",
+        "date_confirmed_on_page": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_37171ed9b47e72f0",
+        "fact_sources": {
+          "date": "https://www.articulate.com/resources/videos/discover-nova/",
+          "organizer": "https://www.articulate.com/resources/videos/discover-nova/",
+          "time": "https://www.articulate.com/resources/videos/discover-nova/",
+          "timezone": "https://www.articulate.com/resources/videos/discover-nova/",
+          "title": "https://www.articulate.com/resources/videos/discover-nova/",
+          "virtual": "https://www.articulate.com/resources/videos/discover-nova/"
+        },
+        "initial_classification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pages": [
+          {
+            "cancel_signal": false,
+            "claims": {
+              "date": true,
+              "organizer": true,
+              "time": true,
+              "timezone": true,
+              "virtual": true
+            },
+            "classification": "confirmed",
+            "date_match": true,
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": true,
+            "final_url": "https://www.articulate.com/resources/videos/discover-nova/",
+            "free_confirmed": false,
+            "organizer_links": [
+              "https://www.articulate.com/events",
+              "https://www.articulate.com/events"
+            ],
+            "page_sha256": "584815e2760d163e2be067ab6dcec39d88c7665c1d35bf7d42d7fa1f24c7566b",
+            "published_prices": [],
+            "registration_links": [
+              "https://www.articulate.com/resources/videos/discover-nova/"
+            ],
+            "role": "registration",
+            "status": 200,
+            "title_match": true,
+            "url": "https://www.articulate.com/resources/videos/discover-nova/"
+          }
+        ],
+        "record_key": "2691fc6e48b3907c4b305e0a468e2baeb691ea853cbf5e8b16345d00afdb30e9",
+        "registration_access": "confirmed",
+        "registration_destination": "https://www.articulate.com/resources/videos/discover-nova/",
+        "verification_status": "verified"
+      },
+      "registration_url": "https://www.articulate.com/resources/videos/discover-nova/",
+      "required_fact_block": "Meet Nova: The AI Agent Built for Training\nHosted by Articulate\nTue, Dec 8, 2026 | 1:00 PM CST | Pricing not listed\nLive 30-minute Articulate webinar demonstrating Nova, Articulate's AI agent for workplace training, covering custom avatar-led video…\nhttps://www.articulate.com/resources/videos/discover-nova/",
+      "source_evidence": [
+        {
+          "claim": "datetime",
+          "excerpt": "Tuesdays • 1 p.m. CT [U.S.] ... Session: Dec 08, 2026 01:00 PM CT ... Join us for a live 30-minute demo of Nova in Articulate 360.",
+          "source_url": "https://www.articulate.com/resources/videos/discover-nova/"
+        },
+        {
+          "claim": "virtual_availability",
+          "excerpt": "Webinar: Meet Nova: The AI Agent Built for Training. Join webinar ... Drop your Nova questions in the Q&A box anytime, and we’ll answer them live at the end of the session.",
+          "source_url": "https://www.articulate.com/resources/videos/discover-nova/"
+        },
+        {
+          "claim": "relevance",
+          "excerpt": "See how it generates custom AI Avatar videos and translates training across formats. Plus, see how it builds kits of training materials in Frontline.",
+          "source_url": "https://www.articulate.com/resources/videos/discover-nova/"
+        }
+      ],
+      "source_urls": [
+        "https://www.articulate.com/resources/videos/discover-nova/"
+      ],
+      "start_central": "2026-12-08T13:00:00-06:00",
+      "start_datetime": "2026-12-08T13:00:00-06:00",
+      "summary": "Live 30-minute Articulate webinar demonstrating Nova, Articulate's AI agent for workplace training, covering custom avatar-led video generation, course translation into 80+ languages, Frontline training kit creation, and live Q&A.",
+      "summary_grounding": "Exact canonical summary; no additional outcomes inferred.",
+      "timezone": "America/Chicago",
+      "title": "Meet Nova: The AI Agent Built for Training",
+      "topics": [
+        "AI in learning",
+        "Learning technology",
+        "eLearning authoring",
+        "Training localization"
+      ]
+    },
+    {
+      "audience": [
+        "Instructional designers",
+        "Online learning professionals",
+        "Digital accessibility practitioners"
+      ],
+      "canonical_registration_url": "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg",
+      "central_timezone": "CST",
+      "cost_original": null,
+      "end_datetime": "2026-12-08T17:00:00-05:00",
+      "event_format": "virtual",
+      "event_id": "evt_b45f497e1d4fdafa",
+      "event_url": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+      "language": "English",
+      "organizer": "Online Learning Consortium",
+      "organizer_url": "https://onlinelearningconsortium.org",
+      "original_registration_urls": [
+        "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg"
+      ],
+      "price_label": "Pricing not listed",
+      "price_type_original": "unknown",
+      "qualification": "automated",
+      "record_sha256": "ecb01ffbad0250a675d2694be1f7e785cb874fffc6225740539d9fcb7272bcef",
+      "registration_check": "confirmed",
+      "registration_evidence": {
+        "checked_at": "2026-12-02T14:47:56+00:00",
+        "classification": "confirmed",
+        "date_confirmed_on_page": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_b45f497e1d4fdafa",
+        "fact_sources": {
+          "date": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+          "organizer": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+          "time": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+          "timezone": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+          "title": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+          "virtual": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/"
+        },
+        "initial_classification": "confirmed",
+        "official_page_registration_recovery": true,
+        "pages": [
+          {
+            "classification": "inaccessible_bot_or_auth",
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": false,
+            "final_url": "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg",
+            "organizer_links": [],
+            "registration_links": [],
+            "role": "registration",
+            "status": 200,
+            "url": "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg"
+          },
+          {
+            "cancel_signal": false,
+            "claims": {
+              "date": true,
+              "organizer": true,
+              "time": true,
+              "timezone": true,
+              "virtual": true
+            },
+            "classification": "confirmed",
+            "date_match": true,
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": true,
+            "final_url": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+            "free_confirmed": false,
+            "organizer_links": [
+              "https://onlinelearningconsortium.org/events/",
+              "https://onlinelearningconsortium.org/events/webinars/",
+              "https://onlinelearningconsortium.org/events/webinars/",
+              "https://onlinelearningconsortium.org/events/webinars/",
+              "https://onlinelearningconsortium.org/events/",
+              "https://onlinelearningconsortium.org/events/webinars/",
+              "https://onlinelearningconsortium.org/events/webinars/",
+              "https://onlinelearningconsortium.org/events/webinars/",
+              "https://onlinelearningconsortium.org/events/"
+            ],
+            "page_sha256": "6244eea9a88cb9d84f71d49c8775cd82676efbb55dfb7ed2d134a2cd6d038d14",
+            "published_prices": [],
+            "registration_links": [
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/registration/",
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/travel/",
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/registration/",
+              "https://onlinelearningconsortium.org/conferences/olc-innovate2027/registration/",
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/registration/",
+              "https://onlinelearningconsortium.org/conferences/olc-elevate2026/register/",
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/registration/",
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/registration/",
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/registration/",
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/registration/",
+              "https://my.onlinelearningconsortium.org/OLC/s/searchdirectory?id=a2nQi000000gtsv",
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/registration/",
+              "https://onlinelearningconsortium.org/conferences/olc-accelerate2026/travel/",
+              "https://onlinelearningconsortium.org/conferences/olc-innovate2027/registration",
+              "https://onlinelearningconsortium.org/conferences/olc-elevate2026/register/",
+              "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg",
+              "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg",
+              "https://onlinelearningconsortium.org/connect/olc-today-newsletter/"
+            ],
+            "role": "event",
+            "status": 200,
+            "title_match": true,
+            "url": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/"
+          }
+        ],
+        "record_key": "d0d0e4421fb964dfdc2b253b4247c5feec78a335d6c7db94566cb49119e36e0c",
+        "registration_access": "inaccessible_bot_or_auth",
+        "registration_destination": "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg",
+        "verification_status": "verified"
+      },
+      "registration_url": "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg",
+      "required_fact_block": "Supporting Accessibility through Copyright and Fair Use\nHosted by Online Learning Consortium\nTue, Dec 8, 2026 | 3:00 PM CST | Pricing not listed\nPublic Online Learning Consortium webinar led by Dr. Megan Lowe (Northwestern State University) covering practical copyright and fair use…\nhttps://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg",
+      "source_evidence": [
+        {
+          "claim": "datetime",
+          "excerpt": "Public. Upcoming Webinar. Supporting Accessibility through Copyright and Fair Use. December 8, 2026 | 4:00 pm - 5:00 pm (ET)",
+          "source_url": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/"
+        },
+        {
+          "claim": "registration_url",
+          "excerpt": "Register / Register Now -> https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg",
+          "source_url": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/"
+        },
+        {
+          "claim": "relevance",
+          "excerpt": "Participants will explore practical considerations for using, sharing, and adapting instructional materials in ways that support accessibility.",
+          "source_url": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/"
+        }
+      ],
+      "source_urls": [
+        "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+        "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg"
+      ],
+      "start_central": "2026-12-08T15:00:00-06:00",
+      "start_datetime": "2026-12-08T16:00:00-05:00",
+      "summary": "Public Online Learning Consortium webinar led by Dr. Megan Lowe (Northwestern State University) covering practical copyright and fair use considerations for using, sharing, and adapting digital and online instructional materials to support accessibility.",
+      "summary_grounding": "Exact canonical summary; no additional outcomes inferred.",
+      "timezone": "America/New_York",
+      "title": "Supporting Accessibility through Copyright and Fair Use",
+      "topics": [
+        "Digital accessibility",
+        "Instructional design",
+        "Online learning",
+        "Copyright and fair use"
+      ]
+    },
+    {
+      "audience": [
+        "leaders",
+        "people managers",
+        "team leads",
+        "talent development practitioners"
+      ],
+      "canonical_registration_url": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great",
+      "central_timezone": "CST",
+      "cost_original": 250,
+      "end_datetime": "2026-12-09T11:30:00-06:00",
+      "event_format": "virtual",
+      "event_id": "evt_f54d77bce20ef96e",
+      "event_url": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+      "language": "en",
+      "organizer": "American Marketing Association",
+      "organizer_url": "https://www.ama.org",
+      "original_registration_urls": [
+        "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/"
+      ],
+      "price_label": "Paid (price on registration page)",
+      "price_type_original": "paid",
+      "qualification": "automated",
+      "record_sha256": "dbdd1b9931c44a3abcc45b80f4e0d0856bacb4436a00e039dfd1b805c75048c2",
+      "registration_check": "confirmed",
+      "registration_evidence": {
+        "checked_at": "2026-12-02T14:47:58+00:00",
+        "classification": "confirmed",
+        "date_confirmed_on_page": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_f54d77bce20ef96e",
+        "fact_sources": {
+          "date": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+          "organizer": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+          "time": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+          "timezone": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+          "title": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+          "virtual": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/"
+        },
+        "initial_classification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pages": [
+          {
+            "cancel_signal": false,
+            "claims": {
+              "date": true,
+              "organizer": true,
+              "time": true,
+              "timezone": true,
+              "virtual": true
+            },
+            "classification": "confirmed",
+            "date_match": true,
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": true,
+            "final_url": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+            "free_confirmed": true,
+            "organizer_links": [
+              "https://www.ama.org/events/?event_type=all"
+            ],
+            "page_sha256": "6725fe5fcf51990e04fa14ef225352baaf9a25dee97c8e93a0fdaeeb988d9ca1",
+            "published_prices": [
+              "$ 250.00",
+              "$ 125.00",
+              "$ 79.00",
+              "$199"
+            ],
+            "registration_links": [],
+            "role": "registration",
+            "status": 200,
+            "title_match": true,
+            "url": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/"
+          }
+        ],
+        "record_key": "17f3ae0a3f5ae741f8aff50f6035b48bb4b7012973557f58e156fe6dae51adc9",
+        "registration_access": "confirmed",
+        "registration_destination": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+        "verification_status": "verified"
+      },
+      "registration_url": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+      "required_fact_block": "Elevating Your Leadership Style from Good to Great\nHosted by American Marketing Association\nWed, Dec 9, 2026 | 10:00 AM CST | Paid (price on registration page)\nA 1.5-hour virtual leadership training session centered on The Elevation Cycle framework to help leaders develop people around them, align…\nhttps://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+      "source_evidence": [
+        {
+          "claim": "Organizer, virtual 1.5-hour format, and leadership development scope",
+          "excerpt": "Turn the leadership instincts you've already built into a repeatable approach that lifts your team's performance alongside your own. (Online | 1.5 Hours).",
+          "source_url": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/"
+        }
+      ],
+      "source_urls": [
+        "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/"
+      ],
+      "start_central": "2026-12-09T10:00:00-06:00",
+      "start_datetime": "2026-12-09T10:00:00-06:00",
+      "summary": "A 1.5-hour virtual leadership training session centered on The Elevation Cycle framework to help leaders develop people around them, align cross-functional priorities, and elevate team performance.",
+      "summary_grounding": "Canonical summary with pricing language removed.",
+      "timezone": "America/Chicago",
+      "title": "Elevating Your Leadership Style from Good to Great",
+      "topics": [
+        "leadership development",
+        "people development",
+        "team alignment",
+        "performance leadership"
+      ]
+    },
+    {
+      "audience": [
+        "supervisors",
+        "middle managers",
+        "team leaders",
+        "staff development practitioners"
+      ],
+      "canonical_registration_url": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders",
+      "central_timezone": "CST",
+      "cost_original": 0,
+      "end_datetime": "2026-12-09T15:30:00-05:00",
+      "event_format": "virtual",
+      "event_id": "evt_e6095bb91d6653a6",
+      "event_url": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+      "language": "en",
+      "organizer": "Advancing Pretrial Policy and Research (APPR)",
+      "organizer_url": "https://www.advancingpretrial.org",
+      "original_registration_urls": [
+        "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/"
+      ],
+      "price_label": "Free",
+      "price_type_original": "free",
+      "qualification": "automated",
+      "record_sha256": "8afa95ab1a66a4164a31b29cf6f7587b3ed20ab85fe059002d50ee230f362bdc",
+      "registration_check": "confirmed",
+      "registration_evidence": {
+        "checked_at": "2026-12-02T14:47:57+00:00",
+        "classification": "confirmed",
+        "date_confirmed_on_page": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_e6095bb91d6653a6",
+        "fact_sources": {
+          "date": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+          "organizer": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+          "time": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+          "timezone": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+          "title": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+          "virtual": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/"
+        },
+        "initial_classification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pages": [
+          {
+            "cancel_signal": false,
+            "claims": {
+              "date": true,
+              "organizer": true,
+              "time": true,
+              "timezone": true,
+              "virtual": true
+            },
+            "classification": "confirmed",
+            "date_match": true,
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": true,
+            "final_url": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+            "free_confirmed": true,
+            "organizer_links": [
+              "https://www.advancingpretrial.org/events-training-calendar/",
+              "https://www.advancingpretrial.org/events-training-calendar/#filtered-list",
+              "https://www.advancingpretrial.org/events-training-calendar/#filtered-list",
+              "https://www.advancingpretrial.org/events-training-calendar/"
+            ],
+            "page_sha256": "3524933daa3daec35c29a44b4240c88241c9c5d09b98d3afd73708cc63862782",
+            "published_prices": [],
+            "registration_links": [
+              "https://advancingpretrial.org/signup",
+              "https://cepp.zoom.us/webinar/register/WN_PV_9y5UcSAujzrCURixkxg",
+              "https://cepp.zoom.us/webinar/register/WN_PV_9y5UcSAujzrCURixkxg"
+            ],
+            "role": "registration",
+            "status": 200,
+            "title_match": true,
+            "url": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/"
+          }
+        ],
+        "record_key": "ae189f4c21cc4bb146dff31bf0c74afc96679850a88ba93d7b4f1ae6d4b38e53",
+        "registration_access": "confirmed",
+        "registration_destination": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+        "verification_status": "verified"
+      },
+      "registration_url": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+      "required_fact_block": "Leading from the Middle: Developing Staff and Future Leaders\nHosted by Advancing Pretrial Policy and Research (APPR)\nWed, Dec 9, 2026 | 1:00 PM CST | Free\nWebinar presented by Advancing Pretrial Policy and Research (APPR) and NAPSA equipping middle managers and supervisors to coach staff…\nhttps://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+      "source_evidence": [
+        {
+          "claim": "Co-hosts, free webinar admission, and exact title",
+          "excerpt": "Advancing Pretrial Policy and Research (APPR) and the National Association of Pretrial Services Agencies (NAPSA) are offering a free webinar, Leading from the Middle: Developing Staff and Future Leaders.",
+          "source_url": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/"
+        }
+      ],
+      "source_urls": [
+        "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/"
+      ],
+      "start_central": "2026-12-09T13:00:00-06:00",
+      "start_datetime": "2026-12-09T14:00:00-05:00",
+      "summary": "Webinar presented by Advancing Pretrial Policy and Research (APPR) and NAPSA equipping middle managers and supervisors to coach staff, deliver meaningful feedback, and build leadership capacity and growth pathways.",
+      "summary_grounding": "Canonical summary with pricing language removed.",
+      "timezone": "America/New_York",
+      "title": "Leading from the Middle: Developing Staff and Future Leaders",
+      "topics": [
+        "leadership development",
+        "coaching",
+        "feedback",
+        "staff development"
+      ]
+    },
+    {
+      "audience": [
+        "talent acquisition leaders",
+        "inclusion leaders",
+        "HR leaders",
+        "talent strategists"
+      ],
+      "canonical_registration_url": "https://seramount.com/events/is-your-recruiting-process-still-fair",
+      "central_timezone": "CST",
+      "cost_original": 0,
+      "end_datetime": "2026-12-10T14:00:00-05:00",
+      "event_format": "virtual",
+      "event_id": "evt_d04def1d49153aad",
+      "event_url": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+      "language": "en",
+      "organizer": "Seramount",
+      "organizer_url": "https://seramount.com",
+      "original_registration_urls": [
+        "https://seramount.com/events/is-your-recruiting-process-still-fair/"
+      ],
+      "price_label": "Pricing not listed",
+      "price_type_original": "free",
+      "qualification": "automated",
+      "record_sha256": "38da477210e087495ec5df1a5298b256a933891e07c17c34c9ac333e3a6e2ba4",
+      "registration_check": "confirmed",
+      "registration_evidence": {
+        "checked_at": "2026-12-02T14:47:56+00:00",
+        "classification": "confirmed",
+        "date_confirmed_on_page": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_d04def1d49153aad",
+        "fact_sources": {
+          "date": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+          "organizer": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+          "time": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+          "timezone": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+          "title": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+          "virtual": "https://seramount.com/events/is-your-recruiting-process-still-fair/"
+        },
+        "initial_classification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pages": [
+          {
+            "cancel_signal": false,
+            "claims": {
+              "date": true,
+              "organizer": true,
+              "time": true,
+              "timezone": true,
+              "virtual": true
+            },
+            "classification": "confirmed",
+            "date_match": true,
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": true,
+            "final_url": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+            "free_confirmed": true,
+            "organizer_links": [
+              "https://seramount.com/articles/category/heritage-months/",
+              "https://seramount.com/events-conferences",
+              "https://seramount.com/events-conferences",
+              "https://seramount.com/events-conferences/conferences/",
+              "https://seramount.com/all-events/?memberType=free",
+              "https://seramount.com/all-events/?type=upcoming&memberType=seramountculture_member",
+              "https://seramount.com/all-events/?type=upcoming&memberType=seramounthr_member",
+              "https://seramount.com/all-events/?type=upcoming&memberType=free",
+              "https://seramount.com/events",
+              "https://seramount.com/all-events"
+            ],
+            "page_sha256": "45ef025e98ea9a7479d14caa49c51d0c80cc15c17a014bbd3137182898ab319a",
+            "published_prices": [],
+            "registration_links": [
+              "https://events.seramount.com/event/emerge2027/home",
+              "https://pages.eab.com/Is-Your-Recruiting-Process-Still-Fair-Registration.html",
+              "https://seramount.com/events/predictions-for-inclusion-and-workplace-culture-big-bets-for-2027/",
+              "https://seramount.com/events/annual-summit-virtual-edition/",
+              "https://seramount.com/events/talents-ai-reckoning/"
+            ],
+            "role": "registration",
+            "status": 200,
+            "title_match": true,
+            "url": "https://seramount.com/events/is-your-recruiting-process-still-fair/"
+          }
+        ],
+        "record_key": "3bec82577be9c432a86b96a9d8775707a160838f6aaf56f1c5f75a6594ece945",
+        "registration_access": "confirmed",
+        "registration_destination": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+        "verification_status": "verified"
+      },
+      "registration_url": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+      "required_fact_block": "Is Your Recruiting Process Still Fair?\nHosted by Seramount\nThu, Dec 10, 2026 | 11:00 AM CST | Pricing not listed\nClosed-door virtual roundtable for talent acquisition and inclusion leaders evaluating how new recruiting technologies, high application…\nhttps://seramount.com/events/is-your-recruiting-process-still-fair/",
+      "source_evidence": [
+        {
+          "claim": "Topic focus on technology, application volume, and talent assessment",
+          "excerpt": "Recruiting is changing quickly. New technology, rising application volume, and leaner recruiting teams are forcing organizations to rethink how they find and assess talent.",
+          "source_url": "https://seramount.com/events/is-your-recruiting-process-still-fair/"
+        }
+      ],
+      "source_urls": [
+        "https://seramount.com/events/is-your-recruiting-process-still-fair/"
+      ],
+      "start_central": "2026-12-10T11:00:00-06:00",
+      "start_datetime": "2026-12-10T12:00:00-05:00",
+      "summary": "Closed-door virtual roundtable for talent acquisition and inclusion leaders evaluating how new recruiting technologies, high application volumes, and leaner teams affect fair talent assessment and 2027 hiring priorities.",
+      "summary_grounding": "Canonical summary with pricing language removed.",
+      "timezone": "America/New_York",
+      "title": "Is Your Recruiting Process Still Fair?",
+      "topics": [
+        "talent acquisition",
+        "talent assessment",
+        "workforce inclusion",
+        "HR technology"
+      ]
+    },
+    {
+      "audience": [
+        "Trainers",
+        "Facilitators",
+        "Learning and development professionals"
+      ],
+      "canonical_registration_url": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+      "central_timezone": "CST",
+      "cost_original": null,
+      "end_datetime": null,
+      "event_format": "virtual",
+      "event_id": "evt_a63bc389a99b233d",
+      "event_url": "https://www.leadstrat.com/services/facilitation-webinars/",
+      "language": "English",
+      "organizer": "Leadership Strategies",
+      "organizer_url": null,
+      "original_registration_urls": [
+        "https://www.leadstrat.com/services/facilitation-webinars/"
+      ],
+      "price_label": "Pricing not listed",
+      "price_type_original": "free",
+      "qualification": "automated",
+      "record_sha256": "0ec810170ac9eabf067eba1e19562b95beab7a2fc17a3249bb49ea2c3bb4f061",
+      "registration_check": "confirmed",
+      "registration_evidence": {
+        "checked_at": "2026-12-02T14:47:55+00:00",
+        "classification": "confirmed",
+        "date_confirmed_on_page": true,
+        "event_facts_confirmed": true,
+        "event_id": "evt_a63bc389a99b233d",
+        "fact_sources": {
+          "date": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "organizer": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "time": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "timezone": "https://www.leadstrat.com/services/facilitation-webinars/",
+          "title": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+          "virtual": "https://www.leadstrat.com/services/facilitation-webinars/"
+        },
+        "initial_classification": "confirmed",
+        "official_page_registration_recovery": false,
+        "pages": [
+          {
+            "cancel_signal": false,
+            "claims": {
+              "date": false,
+              "organizer": false,
+              "time": false,
+              "timezone": false,
+              "virtual": false
+            },
+            "classification": "reachable_unconfirmed",
+            "date_match": false,
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": true,
+            "final_url": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+            "free_confirmed": false,
+            "organizer_links": [],
+            "page_sha256": "73bdf6e9b83a7cc0aef3fcaff9cadfc5b7ed9581a806c1b48138563d44700bb3",
+            "published_prices": [],
+            "registration_links": [],
+            "role": "registration",
+            "status": 200,
+            "title_match": true,
+            "url": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c"
+          },
+          {
+            "cancel_signal": false,
+            "claims": {
+              "date": true,
+              "organizer": true,
+              "time": true,
+              "timezone": true,
+              "virtual": true
+            },
+            "classification": "confirmed",
+            "date_match": true,
+            "error": null,
+            "event_cancelled": false,
+            "exact_title": true,
+            "final_url": "https://www.leadstrat.com/services/facilitation-webinars/",
+            "free_confirmed": true,
+            "organizer_links": [
+              "https://www.leadstrat.com/services/leadership-webinars/",
+              "https://www.leadstrat.com/services/facilitation-webinars/",
+              "https://www.leadstrat.com/services/webinars/"
+            ],
+            "page_sha256": "eee85d2c3c26b54aa59de3c646b87a84ecd62a91162d48ae51b3d19644beefb0",
+            "published_prices": [
+              "$17"
+            ],
+            "registration_links": [
+              "https://www.leadstrat.com/upcoming-facilitation-training-courses/",
+              "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-2027-planning-sprint?utm_source=website&utm_medium=referral&utm_campaign=webinar-strategy",
+              "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-2027-planning-sprint?utm_source=website&utm_medium=referral&utm_campaign=webinar-strategy",
+              "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c?utm_source=website&utm_medium=referral&utm_campaign=webinar-ef",
+              "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-the-strategic-planning-blueprint-limiting-the-risks?utm_source=website&utm_medium=referral&utm_campaign=webinar-strategy",
+              "https://www.leadstrat.com/services/openenrollment/"
+            ],
+            "role": "event",
+            "status": 200,
+            "title_match": true,
+            "url": "https://www.leadstrat.com/services/facilitation-webinars/"
+          }
+        ],
+        "record_key": "bc3a9418f41a05c4d6df71ed05ff42377cb9163c3d9e6414fd32df3391abf559",
+        "registration_access": "reachable_unconfirmed",
+        "registration_destination": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+        "verification_status": "verified"
+      },
+      "registration_url": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+      "required_fact_block": "Intro to Facilitating Groups: The Basics\nHosted by Leadership Strategies\nThu, Dec 10, 2026 | 12:00 PM CST | Pricing not listed\nLive introduction to group facilitation, meeting preparation and participant engagement techniques.\nhttps://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+      "source_evidence": [
+        {
+          "claim": "Official event listing and registration details",
+          "excerpt": "Official Leadership Strategies webinar page: December 10, 2026 at 1:00 PM ET; live online; free; registration link.",
+          "source_url": "https://www.leadstrat.com/services/facilitation-webinars/"
+        }
+      ],
+      "source_urls": [
+        "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+        "https://www.leadstrat.com/services/facilitation-webinars/"
+      ],
+      "start_central": "2026-12-10T12:00:00-06:00",
+      "start_datetime": "2026-12-10T13:00:00-05:00",
+      "summary": "Live introduction to group facilitation, meeting preparation and participant engagement techniques.",
+      "summary_grounding": "Exact canonical summary; no additional outcomes inferred.",
+      "timezone": "America/New_York",
+      "title": "Intro to Facilitating Groups: The Basics",
+      "topics": [
+        "Facilitation",
+        "Training delivery",
+        "Meeting design"
+      ]
+    }
+  ],
+  "export_status": "ready",
+  "format_version": 2,
+  "publication_pricing_policy": 1,
+  "qualification_mode": "automated_no_per_event_human_approval",
+  "qualification_outcomes": [
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_019efee93ef2f4c7",
+      "fact_sources": {
+        "date": "https://www.leadinglearning.com/webinars/",
+        "organizer": "https://www.leadinglearning.com/webinars/",
+        "title": "https://www.leadinglearning.com/webinars/",
+        "virtual": "https://www.leadinglearning.com/webinars/"
+      },
+      "initial_verification": "registration_unreachable",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:registration_unreachable"
+      ],
+      "registration_access": "inaccessible_bot_or_auth",
+      "registration_check": "registration_unreachable",
+      "registration_checked_at": "2026-12-02T14:47:48+00:00",
+      "registration_destination": "https://us02web.zoom.us/webinar/register/3917932203216/WN_gvAVUTJKTraQ7DdDN6XVew",
+      "secondary_recovery": true,
+      "title": "The 2027 Learning Business Outlook: Goals, Revenue, Confidence",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "original_pricing_language_omitted_from_description"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_06d8e0fb6a957083",
+      "fact_sources": {
+        "time": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+        "timezone": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+        "title": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+        "virtual": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:48+00:00",
+      "registration_destination": "https://www.ispringsolutions.com/webinars/ispring-book-club-from-skill-maps-to-skill-building",
+      "secondary_recovery": true,
+      "title": "Book Club: From Skill Maps to Skill Building: A Conversation with Julie Dirksen",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "canonical_price_not_confirmed_on_current_page",
+        "original_pricing_language_omitted_from_description"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_1235dd881ebf0f55",
+      "fact_sources": {},
+      "initial_verification": "registration_unreachable",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:registration_unreachable"
+      ],
+      "registration_access": "inaccessible_bot_or_auth",
+      "registration_check": "registration_unreachable",
+      "registration_checked_at": "2026-12-02T14:47:48+00:00",
+      "registration_destination": "https://tcshrm.org/events/event-details.aspx?id=1910206",
+      "secondary_recovery": true,
+      "title": "Five Generations, One Workforce: Skills-Based Talent Strategies Webinar",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_13816fda4d1e9ee0",
+      "fact_sources": {
+        "organizer": "https://frontlineon.com",
+        "title": "https://frontlineon.com",
+        "virtual": "https://frontlineon.com"
+      },
+      "initial_verification": "registration_not_found",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:registration_not_found"
+      ],
+      "registration_access": "not_found",
+      "registration_check": "registration_not_found",
+      "registration_checked_at": "2026-12-02T14:47:48+00:00",
+      "registration_destination": "https://frontlineon.com/webinars/7-workforce-trends-employers-cant-ignore-in-2027/",
+      "secondary_recovery": true,
+      "title": "7 Workforce Trends Employers Can't Ignore in 2027",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "original_pricing_language_omitted_from_description"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_17877a4b1ae430a8",
+      "fact_sources": {},
+      "initial_verification": "registration_unreachable",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:registration_unreachable"
+      ],
+      "registration_access": "inaccessible_bot_or_auth",
+      "registration_check": "registration_unreachable",
+      "registration_checked_at": "2026-12-02T14:47:48+00:00",
+      "registration_destination": "https://www.corporatelearningnetwork.com/artificial-intelligence-2/webinars/why-learning-leaders-need-capability-intelligence-in-the-ai-era?registerModal=true",
+      "secondary_recovery": true,
+      "title": "Why Learning Leaders Need Capability Intelligence in the AI Era",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_18a31c8c40c18348",
+      "fact_sources": {
+        "organizer": "https://www.bobpikegroup.com",
+        "title": "https://www.bobpikegroup.com",
+        "virtual": "https://www.bobpikegroup.com"
+      },
+      "initial_verification": "registration_not_found",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:registration_not_found"
+      ],
+      "registration_access": "not_found",
+      "registration_check": "registration_not_found",
+      "registration_checked_at": "2026-12-02T14:47:48+00:00",
+      "registration_destination": "https://www.bobpikegroup.com/train-the-trainer-boot-camp-workshop",
+      "secondary_recovery": true,
+      "title": "Train-the-Trainer Boot Camp",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "canonical_price_not_confirmed_on_current_page"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_2bae39de5942e450",
+      "fact_sources": {
+        "time": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+        "timezone": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+        "title": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+        "virtual": "https://www.ispringsolutions.com/webinars/from-strategy-to-action"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:53+00:00",
+      "registration_destination": "https://www.ispringsolutions.com/webinars/from-strategy-to-action",
+      "secondary_recovery": true,
+      "title": "From Strategy to Action: How to Implement Skill Development Plans That Actually Work",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "canonical_price_not_confirmed_on_current_page",
+        "original_pricing_language_omitted_from_description"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": true,
+      "event_facts_confirmed": true,
+      "event_id": "evt_37171ed9b47e72f0",
+      "fact_sources": {
+        "date": "https://www.articulate.com/resources/videos/discover-nova/",
+        "organizer": "https://www.articulate.com/resources/videos/discover-nova/",
+        "time": "https://www.articulate.com/resources/videos/discover-nova/",
+        "timezone": "https://www.articulate.com/resources/videos/discover-nova/",
+        "title": "https://www.articulate.com/resources/videos/discover-nova/",
+        "virtual": "https://www.articulate.com/resources/videos/discover-nova/"
+      },
+      "initial_verification": "confirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [],
+      "registration_access": "confirmed",
+      "registration_check": "confirmed",
+      "registration_checked_at": "2026-12-02T14:47:54+00:00",
+      "registration_destination": "https://www.articulate.com/resources/videos/discover-nova/",
+      "secondary_recovery": false,
+      "title": "Meet Nova: The AI Agent Built for Training",
+      "verification_status": "verified",
+      "warnings": [
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "chatgpt"
+      ],
+      "eligible": true,
+      "event_facts_confirmed": true,
+      "event_id": "evt_3f8c80131f5d4564",
+      "fact_sources": {
+        "date": "https://www.a2atd.org/event-6853470",
+        "organizer": "https://www.a2atd.org/event-6853470",
+        "time": "https://www.a2atd.org/event-6853470",
+        "timezone": "https://www.a2atd.org/event-6853470",
+        "title": "https://www.a2atd.org/event-6853470",
+        "virtual": "https://www.a2atd.org/event-6853470"
+      },
+      "initial_verification": "confirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Paid: $20.00",
+      "problems": [],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "confirmed",
+      "registration_checked_at": "2026-12-02T14:47:54+00:00",
+      "registration_destination": "https://www.a2atd.org/event-6853470/Registration",
+      "secondary_recovery": false,
+      "title": "Human Skills at Work: Employee Learning Week Virtual Series",
+      "verification_status": "verified",
+      "warnings": [
+        "registration_access:reachable_unconfirmed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "chatgpt"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_439acdda2cad11eb",
+      "fact_sources": {
+        "date": "https://tdmaryland.org/event-6907191/Registration",
+        "organizer": "https://tdmaryland.org/event-6907191/Registration",
+        "time": "https://tdmaryland.org/event-6907191/Registration",
+        "title": "https://tdmaryland.org/event-6907191/Registration",
+        "virtual": "https://tdmaryland.org/event-6907191/Registration"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:54+00:00",
+      "registration_destination": "https://tdmaryland.org/event-6907191/Registration",
+      "secondary_recovery": true,
+      "title": "Employee Learning Week (ELW) - From Learning to Skills: Leidos' Journey Toward a Skills-Based Organization",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_44884d2b16e7d1bb",
+      "fact_sources": {
+        "date": "https://www.trainingmagnetwork.com/events/4661",
+        "organizer": "https://www.trainingmagnetwork.com/events/4661",
+        "time": "https://www.trainingmagnetwork.com/events/4661",
+        "title": "https://www.trainingmagnetwork.com/events/4661",
+        "virtual": "https://www.trainingmagnetwork.com/events/4661"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:54+00:00",
+      "registration_destination": "https://www.trainingmagnetwork.com/events/4661",
+      "secondary_recovery": true,
+      "title": "Untrain Your Brain: Breaking Bad L&D Thinking Habits",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "canonical_price_not_confirmed_on_current_page"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_74e19fe02447bf5c",
+      "fact_sources": {
+        "date": "https://www.trainingmagnetwork.com/events/4606",
+        "organizer": "https://www.trainingmagnetwork.com/events/4606",
+        "time": "https://www.trainingmagnetwork.com/events/4606",
+        "title": "https://www.trainingmagnetwork.com/events/4606",
+        "virtual": "https://www.trainingmagnetwork.com/events/4606"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:54+00:00",
+      "registration_destination": "https://www.trainingmagnetwork.com/events/4606",
+      "secondary_recovery": true,
+      "title": "Expect a Lot, Care a Lot. - How 6 Critical Practices Create High-Performing Teams - Exclusive Discussion with the Authors",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "canonical_price_not_confirmed_on_current_page"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_795eb4062bad97ab",
+      "fact_sources": {
+        "organizer": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+        "time": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/",
+        "title": "https://events.ringcentral.com/events/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning",
+        "virtual": "https://www.chieflearningofficer.com/event/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning/"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:54+00:00",
+      "registration_destination": "https://events.ringcentral.com/events/where-does-your-organization-stand-on-ai-a-benchmark-of-ai-maturity-and-learning",
+      "secondary_recovery": true,
+      "title": "Where Does Your Organization Stand on AI? A Benchmark of AI Maturity and Learning",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "chatgpt"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_8607ea948cb4e990",
+      "fact_sources": {},
+      "initial_verification": "registration_unreachable",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:registration_unreachable"
+      ],
+      "registration_access": "inaccessible_bot_or_auth",
+      "registration_check": "registration_unreachable",
+      "registration_checked_at": "2026-12-02T14:47:54+00:00",
+      "registration_destination": "https://detroitatd.org/event-6838300/Registration",
+      "secondary_recovery": true,
+      "title": "Employee Learning Week - Linked in Live Session",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "canonical_price_not_confirmed_on_current_page"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_8942212b7a1d9bdd",
+      "fact_sources": {
+        "organizer": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+        "time": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+        "timezone": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+        "title": "https://webinar.docebo.com/ld-future-in-an-ai-world"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:55+00:00",
+      "registration_destination": "https://webinar.docebo.com/ld-future-in-an-ai-world",
+      "secondary_recovery": true,
+      "title": "L&D's Future in an AI World",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "chatgpt"
+      ],
+      "eligible": true,
+      "event_facts_confirmed": true,
+      "event_id": "evt_a63bc389a99b233d",
+      "fact_sources": {
+        "date": "https://www.leadstrat.com/services/facilitation-webinars/",
+        "organizer": "https://www.leadstrat.com/services/facilitation-webinars/",
+        "time": "https://www.leadstrat.com/services/facilitation-webinars/",
+        "timezone": "https://www.leadstrat.com/services/facilitation-webinars/",
+        "title": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+        "virtual": "https://www.leadstrat.com/services/facilitation-webinars/"
+      },
+      "initial_verification": "confirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "confirmed",
+      "registration_checked_at": "2026-12-02T14:47:55+00:00",
+      "registration_destination": "https://watch.getcontrast.io/register/leadership-strategies-2026-webinars-intro-to-facilitating-groups-the-basics-b272120c",
+      "secondary_recovery": false,
+      "title": "Intro to Facilitating Groups: The Basics",
+      "verification_status": "verified",
+      "warnings": [
+        "registration_access:reachable_unconfirmed",
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": true,
+      "event_facts_confirmed": true,
+      "event_id": "evt_b45f497e1d4fdafa",
+      "fact_sources": {
+        "date": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+        "organizer": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+        "time": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+        "timezone": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+        "title": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/",
+        "virtual": "https://onlinelearningconsortium.org/webinar/supporting-accessibility-through-copyright-and-fair-use/"
+      },
+      "initial_verification": "confirmed",
+      "official_page_registration_recovery": true,
+      "pricing_label": "Pricing not listed",
+      "problems": [],
+      "registration_access": "inaccessible_bot_or_auth",
+      "registration_check": "confirmed",
+      "registration_checked_at": "2026-12-02T14:47:56+00:00",
+      "registration_destination": "https://us06web.zoom.us/webinar/register/WN_mPxEtYGwTV-xiZ6qvsk_kg",
+      "secondary_recovery": false,
+      "title": "Supporting Accessibility through Copyright and Fair Use",
+      "verification_status": "verified",
+      "warnings": [
+        "registration_access:inaccessible_bot_or_auth",
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_b4ff72d56a071013",
+      "fact_sources": {
+        "organizer": "https://www.learningguild.com/online-conferences/",
+        "timezone": "https://www.learningguild.com/online-conferences/",
+        "title": "https://www.learningguild.com/online-conferences/",
+        "virtual": "https://www.learningguild.com/online-conferences/"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:56+00:00",
+      "registration_destination": "https://www.learningguild.com/online-conferences/",
+      "secondary_recovery": true,
+      "title": "Everyday Tools in Learning Development Online Conference",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "canonical_price_not_confirmed_on_current_page",
+        "original_pricing_language_omitted_from_description"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_cd3942b69741d1ba",
+      "fact_sources": {
+        "date": "https://www.trainingmagnetwork.com/events/4631",
+        "organizer": "https://www.trainingmagnetwork.com/events/4631",
+        "time": "https://www.trainingmagnetwork.com/events/4631",
+        "title": "https://www.trainingmagnetwork.com/events/4631",
+        "virtual": "https://www.trainingmagnetwork.com/events/4631"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:56+00:00",
+      "registration_destination": "https://www.trainingmagnetwork.com/events/4631",
+      "secondary_recovery": true,
+      "title": "Year-End Playbook: A Roadmap for Finishing Strong and Starting Right with Your Team",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "canonical_price_not_confirmed_on_current_page"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": true,
+      "event_facts_confirmed": true,
+      "event_id": "evt_d04def1d49153aad",
+      "fact_sources": {
+        "date": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+        "organizer": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+        "time": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+        "timezone": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+        "title": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+        "virtual": "https://seramount.com/events/is-your-recruiting-process-still-fair/"
+      },
+      "initial_verification": "confirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [],
+      "registration_access": "confirmed",
+      "registration_check": "confirmed",
+      "registration_checked_at": "2026-12-02T14:47:56+00:00",
+      "registration_destination": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+      "secondary_recovery": false,
+      "title": "Is Your Recruiting Process Still Fair?",
+      "verification_status": "verified",
+      "warnings": [
+        "pricing_not_listed",
+        "original_pricing_language_omitted_from_description"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity",
+        "chatgpt"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_e0b524ff4f54cdb8",
+      "fact_sources": {
+        "organizer": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+        "time": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+        "timezone": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+        "title": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+        "virtual": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:56+00:00",
+      "registration_destination": "https://www.learningguild.com/event/the-learning-business-playbook-content-ai-and-revenue-in-one-strategy",
+      "secondary_recovery": false,
+      "title": "The Learning Business Playbook: Content, AI, and Revenue in One Strategy",
+      "verification_status": "needs_review",
+      "warnings": [
+        "description_variants_between_agents (canonical description used)",
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_e25fa13abe6fc78b",
+      "fact_sources": {},
+      "initial_verification": "registration_not_found",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:registration_not_found"
+      ],
+      "registration_access": "not_found",
+      "registration_check": "registration_not_found",
+      "registration_checked_at": "2026-12-02T14:47:56+00:00",
+      "registration_destination": "https://www.lcld.com/events/the-talk-framework-the-science-of-conversation/",
+      "secondary_recovery": true,
+      "title": "The TALK Framework: The Science of Conversation and the Art of Being Ourselves",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "original_pricing_language_omitted_from_description"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_e3e004030434ca69",
+      "fact_sources": {
+        "date": "https://www.trainingmagnetwork.com/events/4660",
+        "organizer": "https://www.trainingmagnetwork.com/events/4660",
+        "time": "https://www.trainingmagnetwork.com/events/4660",
+        "title": "https://www.trainingmagnetwork.com/events/4660",
+        "virtual": "https://www.trainingmagnetwork.com/events/4660"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:57+00:00",
+      "registration_destination": "https://www.trainingmagnetwork.com/events/4660",
+      "secondary_recovery": true,
+      "title": "AI Made Course Building Easy. Now What?",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "canonical_price_not_confirmed_on_current_page"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": true,
+      "event_facts_confirmed": true,
+      "event_id": "evt_e6095bb91d6653a6",
+      "fact_sources": {
+        "date": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+        "organizer": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+        "time": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+        "timezone": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+        "title": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+        "virtual": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/"
+      },
+      "initial_verification": "confirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Free",
+      "problems": [],
+      "registration_access": "confirmed",
+      "registration_check": "confirmed",
+      "registration_checked_at": "2026-12-02T14:47:57+00:00",
+      "registration_destination": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+      "secondary_recovery": false,
+      "title": "Leading from the Middle: Developing Staff and Future Leaders",
+      "verification_status": "verified",
+      "warnings": [
+        "original_pricing_language_omitted_from_description"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_ea727d243ecb2bc1",
+      "fact_sources": {},
+      "initial_verification": "registration_not_found",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "unresolved_conflict:end_datetime",
+        "unresolved_conflict:start_datetime",
+        "unresolved_conflict:title",
+        "registration_check:registration_not_found"
+      ],
+      "registration_access": "not_found",
+      "registration_check": "registration_not_found",
+      "registration_checked_at": "2026-12-02T14:47:57+00:00",
+      "registration_destination": "https://roiinstitute.net/event/tdrp-webinar-series/",
+      "secondary_recovery": true,
+      "title": "TDRp Webinar Series — Session 3: Focus on Effectiveness and Outcome Measures",
+      "verification_status": "needs_review",
+      "warnings": [
+        "description_variants_between_agents (canonical description used)",
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "gemini"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_ecb7edf25c5506f2",
+      "fact_sources": {
+        "organizer": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/",
+        "time": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/",
+        "timezone": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/",
+        "title": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/",
+        "virtual": "https://trainingindustry.com/webinar/leadership/research-spotlight-better-leaders-by-design-updating-lds-approach-to-leadership-development/"
+      },
+      "initial_verification": "registration_unreachable",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:registration_unreachable"
+      ],
+      "registration_access": "inaccessible_bot_or_auth",
+      "registration_check": "registration_unreachable",
+      "registration_checked_at": "2026-12-02T14:47:57+00:00",
+      "registration_destination": "https://trainingindustry.zoom.us/webinar/register/WN_ZopshkhsSXmT192BzgngVw",
+      "secondary_recovery": true,
+      "title": "[Research Spotlight] Better Leaders by Design: Updating L&D’s Approach to Leadership Development",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": true,
+      "event_facts_confirmed": true,
+      "event_id": "evt_f54d77bce20ef96e",
+      "fact_sources": {
+        "date": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+        "organizer": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+        "time": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+        "timezone": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+        "title": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+        "virtual": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/"
+      },
+      "initial_verification": "confirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Paid (price on registration page)",
+      "problems": [],
+      "registration_access": "confirmed",
+      "registration_check": "confirmed",
+      "registration_checked_at": "2026-12-02T14:47:58+00:00",
+      "registration_destination": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+      "secondary_recovery": false,
+      "title": "Elevating Your Leadership Style from Good to Great",
+      "verification_status": "verified",
+      "warnings": [
+        "original_pricing_language_omitted_from_description"
+      ]
+    },
+    {
+      "discovered_by": [
+        "chatgpt",
+        "gemini"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_fb9c960a4c6a704d",
+      "fact_sources": {
+        "organizer": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+        "time": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+        "timezone": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+        "title": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+        "virtual": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/"
+      },
+      "initial_verification": "event_details_unconfirmed",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:event_details_unconfirmed"
+      ],
+      "registration_access": "reachable_unconfirmed",
+      "registration_check": "event_details_unconfirmed",
+      "registration_checked_at": "2026-12-02T14:47:58+00:00",
+      "registration_destination": "https://trainingindustry.com/webinar/artificial-intelligence/ai-in-the-flow-of-work-how-ld-professionals-are-working-alongside-ai/",
+      "secondary_recovery": true,
+      "title": "AI in the Flow of Work: How L&D Professionals Are Working Alongside AI",
+      "verification_status": "needs_review",
+      "warnings": [
+        "description_variants_between_agents (canonical description used)",
+        "pricing_not_listed"
+      ]
+    },
+    {
+      "discovered_by": [
+        "antigravity"
+      ],
+      "eligible": false,
+      "event_facts_confirmed": false,
+      "event_id": "evt_fe35d8317795353f",
+      "fact_sources": {},
+      "initial_verification": "registration_not_found",
+      "official_page_registration_recovery": false,
+      "pricing_label": "Pricing not listed",
+      "problems": [
+        "registration_check:registration_not_found"
+      ],
+      "registration_access": "not_found",
+      "registration_check": "registration_not_found",
+      "registration_checked_at": "2026-12-02T14:47:58+00:00",
+      "registration_destination": "https://www.mranet.org/events/talent-report-webinar-series",
+      "secondary_recovery": true,
+      "title": "The Talent Report+: Ten Ways to HR Efficiency",
+      "verification_status": "needs_review",
+      "warnings": [
+        "pricing_not_listed",
+        "original_pricing_language_omitted_from_description"
+      ]
+    }
+  ],
+  "qualification_recovery": {
+    "discovered": 29,
+    "editorially_eligible": 7,
+    "initially_verified": 7,
+    "needs_review": 22,
+    "recovered": 0,
+    "recovered_from_archived_evidence": 0,
+    "rejected": 0,
+    "selected": 7,
+    "still_unresolved": 22,
+    "verified_with_inaccessible_registration": 1
+  },
+  "qualified_at": "2026-12-02T08:48:02.236953-06:00",
+  "required_heading": "Next Week in L&D | 2026-12-06 to 2026-12-12",
+  "roundup_identifier": "2026/RW50_2026-12-06_to_2026-12-12",
+  "source_commit": "3e38439d9be943eb2fed1883e0135ec72753cd21",
+  "source_versions": {
+    "canonical_sha256": "1f93d09489797b873f39e6cb73c5a74a4057f3fc963110d5bca27d508e10f25b",
+    "policy_sha256": {
+      "config/branding.yml": "15a5684245a2f801288f8f76969aef98921d379102ef6b41959a4771320ff2c1",
+      "config/editorial-rules.yml": "42fd5ec28e2f8ef27023f8813f8c26d44f800457c6289691a9a59c6325d3634b",
+      "config/qualification.yml": "da83252bd755aff46692c2f51de62bdd55c5baf6e2f45bbc1dcd96051a08dce5",
+      "templates/linkedin-roundup.md": "5f34584e6e62a90511a304c75e7b9a678b0cb34303c4ac555c8cb545e6b3878f"
+    },
+    "registration_checks_sha256": "6836f4246f19611ebe9e9ba1fcb5b3f5d4db120f3e15620af13df99fdeb025ad"
+  }
+}
