@@ -9,7 +9,7 @@ POLICY_PATHS = ('config/qualification.yml', 'config/editorial-rules.yml', 'confi
                 'templates/linkedin-roundup.md')
 
 
-def build_input(root=ROOT, day=None, generated_at=None, source_commit=None):
+def build_input(root=ROOT, day=None, generated_at=None, source_commit=None, *, direct_presentation=False):
     """Optional ChatGPT Work exchange, derived from the same automated qualification as the GitHub generator."""
     from editorial import compose, evaluate_week, publication_summary, recovery_summary, render_event, sha_file
     from qualification import CHECKS_PATH, load_checks
@@ -72,6 +72,13 @@ def build_input(root=ROOT, day=None, generated_at=None, source_commit=None):
         for event, canonical in zip(events, included, strict=True):
             event['source_evidence'] = canonical['evidence']
             event['registration_evidence'] = checks[event['event_id']]
+    if direct_presentation:
+        from editorial_presentation import PRESENTATION_PATH, apply_presentation
+        presentation_path = root / PRESENTATION_PATH
+        specs = read(presentation_path)['events'] if presentation_path.is_file() else {}
+        payload = apply_presentation(payload, rules, brand, specs,
+                                     [outcome['event_id'] for outcome in outcomes if outcome['eligible']])
+        payload['source_versions']['policy_sha256'][PRESENTATION_PATH] = sha_file(presentation_path)
     payload['editorial_input_sha256']=fingerprint(payload)
     return payload
 

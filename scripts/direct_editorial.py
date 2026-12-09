@@ -12,9 +12,10 @@ from tempfile import TemporaryDirectory
 from cloud_editorial import verify_input
 from editorial import REPOSITORY, sha_file
 from editorial_input import POLICY_PATHS, build_input
+from editorial_presentation import PRESENTATION_PATH, attach_observations, observe_fetch
 from pipeline import CENTRAL, ROOT, dt, fingerprint, read, target, week, write
-from qualification import CHECKS_PATH, run_checks
-from validate_work_caption import check_submission
+from qualification import CHECKS_PATH, fetch, run_checks
+from validate_work_caption import check_caption, check_submission
 
 PACKAGE = 'editorial-handoff.json'
 AGENTS = ('chatgpt', 'antigravity')
@@ -90,20 +91,24 @@ def prepare(root, instant, open_prs, fetcher=None):
         return dict(state, reason='Tuesday intake is incomplete')
     with TemporaryDirectory() as scratch:
         isolated = Path(scratch)
-        for path in ('data/canonical-events.json', *POLICY_PATHS):
+        for path in ('data/canonical-events.json', *POLICY_PATHS, PRESENTATION_PATH):
+            if path == PRESENTATION_PATH and not (root / path).is_file():
+                continue
             dest = isolated / path
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes((root / path).read_bytes())
         events = [e for e in read(isolated / 'data/canonical-events.json')
                   if week(dt(e['start_datetime'])) == state['roundup_identifier']]
+        presentation_fetch, observed = observe_fetch(isolated, fetcher or fetch)
         if fetcher is None:
-            run_checks(isolated, events)
+            run_checks(isolated, events, presentation_fetch)
             instant = datetime.now(timezone.utc)
         else:
-            run_checks(isolated, events, fetcher, instant.isoformat())
+            run_checks(isolated, events, presentation_fetch, instant.isoformat())
         if instant.astimezone(CENTRAL).date() != day:
             raise ValueError('Qualification crossed the editorial date boundary')
-        payload = build_input(isolated, day, instant.isoformat(), source)
+        attach_observations(isolated, observed)
+        payload = build_input(isolated, day, instant.isoformat(), source, direct_presentation=True)
         if payload['export_status'] != 'ready':
             return dict(state, reason='No events qualified from current registration evidence')
         return dict(state, status='qualified', input=payload, registration_checks=read(isolated / CHECKS_PATH))
@@ -144,8 +149,16 @@ def inspect_package(package, instant):
             or not payload['events'] or set(package['intake']) != set(AGENTS)
             or any(value['issues'] for value in package['intake'].values())):
         raise ValueError('Incomplete package, source mismatch or incorrect publication state')
+    if payload['format_version'] not in {2, 3}:
+        raise ValueError('Unsupported editorial input contract')
+    if len(payload['events']) != payload['constraints']['required_event_count']:
+        raise ValueError('Incorrect selected event count')
     for name in ('full_caption', 'compact_caption'):
         text = package[name]
+        if payload['format_version'] == 3:
+            problems = check_caption(text, payload, name.removesuffix('_caption'))
+            if problems:
+                raise ValueError(f'Invalid {name}: ' + '; '.join(problems))
         count = payload['constraints']['character_limit']
         if (not text.strip() or len(text) > count or payload['required_heading'] not in text
                 or any(event['registration_url'] not in text for event in payload['events'])):

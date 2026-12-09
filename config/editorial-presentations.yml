@@ -1,0 +1,37 @@
+{
+  "events": {
+    "evt_37171ed9b47e72f0": {
+      "source_url": "https://www.articulate.com/resources/videos/discover-nova/",
+      "evidence": ["Meet Nova: The AI Agent Built for Training Demo", "generate custom avatar-led videos", "translate courses and other formats"],
+      "format": "Live product demonstration",
+      "full": "Explore AI-supported training creation, including avatar-led video and course translation.",
+      "compact": "See AI-supported training creation in action."
+    },
+    "evt_f54d77bce20ef96e": {
+      "source_url": "https://www.ama.org/events/virtual-training/elevating-your-leadership-style-from-good-to-great/",
+      "evidence": ["Who Should Attend? Marketing Managers of all levels", "alignment beyond my team"],
+      "format": "Virtual training",
+      "audience": "Marketing managers",
+      "full": "Consider how marketing managers can set clearer priorities and build alignment across teams.",
+      "compact": "Explore priorities and cross-team alignment.",
+      "pricing": {"display": "Paid: $125 members / $250 nonmembers", "evidence": ["Non-Member $ 250.00 Member $ 125.00"]}
+    },
+    "evt_e6095bb91d6653a6": {
+      "source_url": "https://www.advancingpretrial.org/event/leading-from-the-middle-developing-staff-and-future-leaders/",
+      "evidence": ["Middle managers shape how pretrial work gets done", "coach staff", "intentional feedback"],
+      "format": "Webinar",
+      "audience": "Pretrial services supervisors",
+      "full": "Explore coaching and feedback practices for developing staff and future leaders in pretrial services.",
+      "compact": "Examine coaching and feedback in pretrial services."
+    },
+    "evt_d04def1d49153aad": {
+      "source_url": "https://seramount.com/events/is-your-recruiting-process-still-fair/",
+      "evidence": ["this roundtable", "talent acquisition and inclusion leaders", "fair access and opportunity"],
+      "format": "Professional roundtable",
+      "audience": "Talent acquisition and inclusion leaders",
+      "full": "Discuss how changes to recruiting tools and processes can affect fair access and opportunity.",
+      "compact": "Examine fair access as recruiting practices change.",
+      "pricing": {"display": "Free", "evidence": ["Free Event Is Your Recruiting Process Still Fair?"]}
+    }
+  }
+}

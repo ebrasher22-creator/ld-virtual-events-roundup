@@ -417,7 +417,7 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(inspect(self.root, finished.date())['readiness_status'], 'not_ready_action_required')
 
     def test_direct_editorial_rejects_incomplete_intake_and_stale_delivery(self):
-        from direct_editorial import assemble, inspect_package, intake_state, prepare
+        from direct_editorial import assemble, inspect_package, intake_state, prepare, retrieve
         from editorial import sha_file
         from pipeline import fingerprint
         day = date(2026, 11, 25)
@@ -443,11 +443,14 @@ class EditorialTests(unittest.TestCase):
             qualified = prepare(self.root, started, [], fetch)
         self.assertEqual(qualified['status'], 'qualified')
         payload = qualified['input']
-        text = f'{payload["required_heading"]}\n\nBring a design question from your work.\n\n{payload["events"][0]["required_fact_block"]}\n\nWhat would you try?'
+        def caption(version):
+            block = payload['events'][0]['caption_blocks'][version]
+            return f'{payload["required_heading"]}\n\nConsider learning transfer at work.\n\n{block}\n\nHow do you support learning transfer?'
         draft = dict(format_version=1, roundup_identifier=payload['roundup_identifier'],
-                     editorial_input_sha256=payload['editorial_input_sha256'], full_caption=text, compact_caption=text)
+                     editorial_input_sha256=payload['editorial_input_sha256'], full_caption=caption('full'),
+                     compact_caption=caption('compact'))
         with self.assertRaises(ValueError):
-            assemble(qualified, dict(draft, compact_caption=text.replace('12:00', '01:00')), ready)
+            assemble(qualified, dict(draft, compact_caption=draft['compact_caption'].replace('12:00', '01:00')), ready)
         package = assemble(qualified, draft, ready)
         self.assertEqual(inspect_package(package, ready)['editorial_author'], 'chatgpt_primary')
         with self.assertRaisesRegex(ValueError, 'Stale'):
@@ -460,7 +463,7 @@ class EditorialTests(unittest.TestCase):
             inspect_package(altered, ready)
         altered.pop('package_id')
         altered['package_id'] = fingerprint(altered)
-        with self.assertRaisesRegex(ValueError, 'Incomplete full_caption'):
+        with self.assertRaisesRegex(ValueError, 'Invalid full_caption'):
             inspect_package(altered, ready)
         output = os.environ.get('DIRECT_EDITORIAL_TEST_FIXTURE')
         if output:

@@ -51,7 +51,7 @@ def verify_input(packet, instant):
     encoded_checks = (json.dumps(packet['registration_checks'], ensure_ascii=False, indent=2, sort_keys=True) + '\n').encode()
     if hashlib.sha256(encoded_checks).hexdigest() != payload['source_versions']['registration_checks_sha256']:
         raise ValueError('Registration check snapshot checksum mismatch')
-    if (payload['format_version'] != 2 or payload['export_status'] != 'ready'
+    if (payload['format_version'] not in {2, 3} or payload['export_status'] != 'ready'
             or payload['qualification_mode'] != 'automated_no_per_event_human_approval'
             or not 0 < len(payload['events']) == payload['constraints']['required_event_count']):
         raise ValueError('Editorial input contract is not ready')
@@ -89,6 +89,8 @@ def packet_path(root, day):
 def read_current_packet(root, instant):
     packet = read(packet_path(root, instant.astimezone(CENTRAL).date()))
     payload = verify_input(packet, instant)
+    if payload['format_version'] != 2:
+        raise ValueError('Protected recovery requires its legacy editorial input format')
     if payload.get('publication_pricing_policy') != 1:
         raise ValueError('Editorial pricing policy changed; request fresh editorial input')
     if sha_file(root / 'data/canonical-events.json') != payload['source_versions']['canonical_sha256']:
