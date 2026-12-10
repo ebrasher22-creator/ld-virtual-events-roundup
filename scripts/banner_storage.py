@@ -223,8 +223,10 @@ def main():
         return
     if existing is None:
         raise ValueError('Complete banner pair not found')
-    print(json.dumps(dict(existing, commit=commit, immutable_png_url=asset_url(source, commit)),
-                     indent=2))
+    result = dict(existing, commit=commit)
+    if args.command == 'readback':
+        result['immutable_png_url'] = asset_url(source, commit)
+    print(json.dumps(result, indent=2))
 
 
 if __name__ == '__main__':
