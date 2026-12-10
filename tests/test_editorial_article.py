@@ -21,10 +21,10 @@ class ArticleTests(unittest.TestCase):
         events = []
         template = read(ROOT / 'tests/fixtures/chatgpt.json')[0]
         for number in range(20):
-            events.append(dict(template, event_id=f'event{number:02d}', title=f'Learning design workshop {number}',
+            events.append(dict(template, event_id=f'event{number:02d}', title=f'Learning design and AI workshop {number}',
                                start_datetime=f'2027-01-12T12:{number:02d}:00-06:00',
                                end_datetime='2027-01-12T13:00:00-06:00', timezone='America/Chicago',
-                               roundup_week=target(day),
+                               roundup_week=target(day), topics=['AI', 'Instructional design'],
                                registration_url=f'https://example.org/register/{number}',
                                summary=('Explore a practical approach to learning design. ' * 12).strip()))
         with TemporaryDirectory() as scratch:
@@ -53,6 +53,48 @@ class ArticleTests(unittest.TestCase):
         for event in payload['events']:
             self.assertEqual(package['article_body'].count(event['required_fact_block']), 1)
         self.assertEqual(inspect_package(package, now), package)
+        from moda_banner import edit_program, metadata
+        # The direct reader adds transport provenance after verifying the signed fields.
+        banner = metadata(dict(package, handoff_commit='a' * 40), now)
+        self.assertEqual(banner['handoff_commit'], 'a' * 40)
+        with self.assertRaisesRegex(ValueError, 'Package identity checksum mismatch'):
+            metadata(dict(package, package_id='0' * 64, handoff_commit='a' * 40), now)
+        with self.assertRaisesRegex(ValueError, 'intake pending'):
+            metadata({'status': 'incomplete', 'reason': 'intake pending'}, now)
+        self.assertEqual(banner['event_count'], 20)
+        self.assertEqual(banner['topics'], ['AI', 'Learning Design'])
+        self.assertIn(package['package_id'], banner['canvas_name'])
+        from unittest.mock import patch
+        with patch('moda_banner.THEMES', {'AI': r'\bai\b'}):
+            narrow = metadata(package, now)
+        with patch('moda_banner.THEMES', {}):
+            no_topics = metadata(package, now)
+        self.assertEqual(narrow['topics'], ['AI'])
+        self.assertEqual(no_topics['topics'], [])
+        self.assertEqual(narrow['source_identity'], no_topics['source_identity'])
+
+        width = 'page:\n  size[2]: 1920,1080\n'
+        dsl = width + ''.join(
+            f'  - id: {node}\n    htmlContent: <p style="color: black">{value}</p>\n'
+            f'    metadata:\n      name: {name}\n'
+            for node, name, value in [('n1', 'date-range', banner['display_date_range']),
+                                      ('n2', 'count', '7'), ('n3', 'topics', 'AI'),
+                                      ('n4', 'headline', 'Next Week in L&amp;D')])
+        edits = edit_program(banner, dsl)
+        self.assertIn('20</p>', edits)
+        self.assertIn('AI · Learning Design</p>', edits)
+        self.assertNotIn('"n1"', edits)
+        self.assertNotIn('"n4"', edits)
+        updated_dsl = dsl.replace('>7</p>', '>20</p>').replace('>AI</p>', '>AI · Learning Design</p>')
+        self.assertEqual(edit_program(banner, updated_dsl), '')
+        self.assertIn('>AI</p>', edit_program(narrow, updated_dsl))
+        self.assertIn('></p>', edit_program(no_topics, updated_dsl))
+        empty_dsl = updated_dsl.replace('>AI · Learning Design</p>', '><br></p>')
+        self.assertEqual(edit_program(no_topics, empty_dsl), '')
+
+        with self.assertRaisesRegex(ValueError, 'exactly one node'):
+            edit_program(banner, dsl.replace('name: count', 'name: other'))
+
         from jarvis_article import write_article_copy
         with TemporaryDirectory() as scratch:
             output = Path(scratch) / 'copy'
