@@ -12,11 +12,13 @@ The roundup is for people working in learning and development, instructional des
 
 ## How it works
 
+The repository implements the article workflow below. The December 9 handoff demonstrated caption delivery. A complete unattended run that produces and delivers the full article on schedule still awaits verification.
+
 1. **Discover.** ChatGPT and Antigravity independently research upcoming virtual events and submit structured findings to GitHub.
 2. **Validate and consolidate.** GitHub Actions checks submissions, consolidates duplicate findings and preserves the source of each record.
 3. **Qualify and curate.** The editorial pipeline checks current organizer and registration sources for details such as the date, start time, time zone and virtual format. It excludes events with missing or contradictory essential details and organizes qualified events for the upcoming week.
 4. **Develop the article.** AI assists with the summary, introduction and closing question. The article assembler renders event details and registration links from verified records.
-5. **Deliver for review.** Jarvis checks the editorial package and delivers the verified draft for review. Eddie Brasher reviews the roundup and publishes it manually on LinkedIn.
+5. **Deliver for review.** Jarvis has a package verifier and can prepare copy for review. Eddie Brasher reviews the roundup and publishes it manually on LinkedIn.
 
 ## Guiding principles
 
@@ -38,7 +40,7 @@ flowchart TD
     consolidate --> qualify["Primary-source checks qualify events for the week"]
     qualify --> editorial["AI-assisted article development"]
     editorial --> package["Validated editorial package"]
-    package --> jarvis["Jarvis verifies and delivers the draft"]
+    package --> jarvis["Jarvis verification and review copy"]
     jarvis --> review["Human editorial review"]
     review --> publish["Manual LinkedIn publication"]
 ```
