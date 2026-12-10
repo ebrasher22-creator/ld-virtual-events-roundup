@@ -54,7 +54,13 @@ class ArticleTests(unittest.TestCase):
             self.assertEqual(package['article_body'].count(event['required_fact_block']), 1)
         self.assertEqual(inspect_package(package, now), package)
         from moda_banner import edit_program, metadata
-        banner = metadata(package, now)
+        # The direct reader adds transport provenance after verifying the signed fields.
+        banner = metadata(dict(package, handoff_commit='a' * 40), now)
+        self.assertEqual(banner['handoff_commit'], 'a' * 40)
+        with self.assertRaisesRegex(ValueError, 'Package identity checksum mismatch'):
+            metadata(dict(package, package_id='0' * 64, handoff_commit='a' * 40), now)
+        with self.assertRaisesRegex(ValueError, 'intake pending'):
+            metadata({'status': 'incomplete', 'reason': 'intake pending'}, now)
         self.assertEqual(banner['event_count'], 20)
         self.assertEqual(banner['topics'], ['AI', 'Learning Design'])
         self.assertIn(package['package_id'], banner['canvas_name'])

@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import re
 
-from direct_editorial import api, inspect_package, retrieve
+from direct_editorial import SHA, api, inspect_package, retrieve
 from editorial_presentation import heading_for
 from pipeline import dt, read
 
@@ -23,6 +23,12 @@ THEMES = {
 
 
 def metadata(package, instant):
+    package = dict(package)
+    handoff_commit = package.pop('handoff_commit', None)
+    if handoff_commit is not None and not SHA.fullmatch(handoff_commit):
+        raise ValueError('Invalid handoff commit')
+    if package.get('status') != 'ready':
+        raise ValueError(package.get('reason') or 'A ready editorial package is required')
     inspect_package(package, instant)
     if package['format_version'] != 2:
         raise ValueError('A verified article-format package is required')
@@ -39,7 +45,7 @@ def metadata(package, instant):
     identity = package['package_id']
     return dict(roundup_identifier=label, display_date_range=period.upper(), event_count=len(events),
                 topics=topics, source_identity=identity, source_commit=package['source_commit'],
-                verification_status='verified',
+                handoff_commit=handoff_commit, verification_status='verified',
                 canvas_name=f'Next Week in L&D | Banner | {period} | {identity}')
 
 
