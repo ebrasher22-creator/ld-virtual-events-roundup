@@ -53,6 +53,21 @@ class ArticleTests(unittest.TestCase):
         for event in payload['events']:
             self.assertEqual(package['article_body'].count(event['required_fact_block']), 1)
         self.assertEqual(inspect_package(package, now), package)
+        from jarvis_article import write_article_copy
+        with TemporaryDirectory() as scratch:
+            output = Path(scratch) / 'copy'
+            write_article_copy(package, output)
+            html = (output / 'article.html').read_text()
+            text = (output / 'article.txt').read_text()
+        self.assertEqual(text, '\n\n'.join(package[key] for key in (
+            'article_title', 'article_summary', 'article_body')) + '\n')
+        self.assertEqual(html.count('<h3>'), 20)
+        self.assertEqual(html.count('<a href='), 20)
+        for event in payload['events']:
+            self.assertIn(f'href="{event["registration_url"]}"', html)
+        for copy in (text, html):
+            self.assertNotIn(package['package_id'], copy)
+            self.assertNotIn(package['source_commit'], copy)
         for old, new in [('Hosted by', 'Sponsored by'), ('12:00 PM', '11:00 PM'),
                          ('Pricing not listed', 'Free'), ('/register/19', '/register/99')]:
             changed = dict(package, article_body=package['article_body'].replace(old, new, 1))
