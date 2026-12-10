@@ -21,10 +21,10 @@ class ArticleTests(unittest.TestCase):
         events = []
         template = read(ROOT / 'tests/fixtures/chatgpt.json')[0]
         for number in range(20):
-            events.append(dict(template, event_id=f'event{number:02d}', title=f'Learning design workshop {number}',
+            events.append(dict(template, event_id=f'event{number:02d}', title=f'Learning design and AI workshop {number}',
                                start_datetime=f'2027-01-12T12:{number:02d}:00-06:00',
                                end_datetime='2027-01-12T13:00:00-06:00', timezone='America/Chicago',
-                               roundup_week=target(day),
+                               roundup_week=target(day), topics=['AI', 'Instructional design'],
                                registration_url=f'https://example.org/register/{number}',
                                summary=('Explore a practical approach to learning design. ' * 12).strip()))
         with TemporaryDirectory() as scratch:
@@ -53,6 +53,28 @@ class ArticleTests(unittest.TestCase):
         for event in payload['events']:
             self.assertEqual(package['article_body'].count(event['required_fact_block']), 1)
         self.assertEqual(inspect_package(package, now), package)
+        from moda_banner import edit_program, metadata
+        banner = metadata(package, now)
+        self.assertEqual(banner['event_count'], 20)
+        self.assertEqual(banner['topics'], ['AI', 'Learning Design'])
+        self.assertIn(package['package_id'], banner['canvas_name'])
+        width = 'page:\n  size[2]: 1920,1080\n'
+        dsl = width + ''.join(
+            f'  - id: {node}\n    htmlContent: <p style="color: black">{value}</p>\n'
+            f'    metadata:\n      name: {name}\n'
+            for node, name, value in [('n1', 'date-range', banner['display_date_range']),
+                                      ('n2', 'count', '7'), ('n3', 'topics', 'AI'),
+                                      ('n4', 'headline', 'Next Week in L&amp;D')])
+        edits = edit_program(banner, dsl)
+        self.assertIn('20</p>', edits)
+        self.assertIn('AI · Learning Design</p>', edits)
+        self.assertNotIn('"n1"', edits)
+        self.assertNotIn('"n4"', edits)
+        updated_dsl = dsl.replace('>7</p>', '>20</p>').replace('>AI</p>', '>AI · Learning Design</p>')
+        self.assertEqual(edit_program(banner, updated_dsl), '')
+        with self.assertRaisesRegex(ValueError, 'exactly one node'):
+            edit_program(banner, dsl.replace('name: count', 'name: other'))
+
         from jarvis_article import write_article_copy
         with TemporaryDirectory() as scratch:
             output = Path(scratch) / 'copy'

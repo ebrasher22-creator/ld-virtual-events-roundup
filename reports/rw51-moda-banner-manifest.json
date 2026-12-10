@@ -1,0 +1,31 @@
+{
+  "roundup_identifier": "2026/RW51_2026-12-13_to_2026-12-19",
+  "display_date_range": "DECEMBER 13–19, 2026",
+  "event_count": 15,
+  "topics": [
+    "AI",
+    "Leadership",
+    "Execution",
+    "Learning Technology"
+  ],
+  "source_identity": "679bf28695ba67083e0385e721de3e719cc5ed3bc99bfb95c13155b96d109d60",
+  "source_commit": "fcaba68e383b6cdbde3bc44a540ba24a9a5efb3a",
+  "verification_status": "verified",
+  "canvas_name": "Next Week in L&D | Banner | December 13–19, 2026 | 679bf28695ba67083e0385e721de3e719cc5ed3bc99bfb95c13155b96d109d60 | Review",
+  "review_only": true,
+  "template_id": "cvs_2D439EHCSK8C287DPP1VJ37N3S",
+  "canvas_id": "cvs_7RXP1KPZWV81ATJBM75X5YS48C",
+  "editor_url": "https://moda.app/canvas/f8ed833b-7f9b-4055-a92e-872f4bec910c?source=agent",
+  "status": "export_verified",
+  "export": {
+    "format": "png",
+    "width": 1920,
+    "height": 1080,
+    "sha256": "8889d54b2412d95671a6aeba703c0a7571eaac6f80d17fea43002259969fbf9a",
+    "durable_uri": null
+  },
+  "warnings": [
+    "Supervised review only",
+    "PNG downloaded to the Cloud workspace. Long-term destination pending."
+  ]
+}
