@@ -1,22 +1,61 @@
-# Next Week in L&D — production operation
+# Next Week in L&D
 
-ChatGPT + Antigravity discovery → append-only GitHub intake PRs → trusted automated validation/consolidation → current primary-source qualification → Wednesday LinkedIn draft → Jarvis delivery → Eddie’s final review and manual publication.
+*Connecting learning professionals with opportunities to learn, grow and advance their practice.*
 
-No per-event owner approval is required. Unresolved sources, material conflicts and the explicit CCL deferral remain excluded. No paid APIs or external automation service.
+Next Week in L&D is a weekly editorial initiative that helps learning and development professionals find upcoming virtual webinars, workshops, professional learning sessions and industry conversations. Each roundup brings event details and registration links together in one LinkedIn article, making it easier to find sessions worth attending and explore emerging practices.
 
-- [Production operations](docs/production-operations.md)
-- [ChatGPT discovery](agents/chatgpt-discovery.md)
-- [Antigravity discovery](agents/antigravity-discovery.md)
-- [Jarvis prompt](agents/jarvis-editorial-handoff.md) and [setup](docs/jarvis-task-setup.md)
-- [Implementation evidence](reports/production-readiness-implementation.md)
+[Who it’s for](#who-its-for) · [How it works](#how-it-works) · [Guiding principles](#guiding-principles) · [Technology and architecture](#technology-and-architecture) · [About the creator](#about-the-creator)
 
-Production base is main. Development uses feature branches. Historical Gemini intake is retained byte-for-byte; new Antigravity intake uses antigravity. Wednesday generation: 07:00 America/Chicago; Jarvis: 08:00. Schedules are DST-aware.
+## Who it’s for
 
+The roundup is for people working in learning and development, instructional design, talent development, organizational development, leadership development, performance improvement, coaching and workforce development.
+
+## How it works
+
+1. **Discover.** ChatGPT and Antigravity independently research upcoming virtual events and submit structured findings to GitHub.
+2. **Validate and consolidate.** GitHub Actions checks submissions, consolidates duplicate findings and preserves the source of each record.
+3. **Qualify and curate.** The editorial pipeline checks current organizer and registration sources for details such as the date, start time, time zone and virtual format. It excludes events with missing or contradictory essential details and organizes qualified events for the upcoming week.
+4. **Develop the article.** AI assists with the summary, introduction and closing question. The article assembler renders event details and registration links from verified records.
+5. **Deliver for review.** Jarvis checks the editorial package and delivers the verified draft for review. Eddie Brasher reviews the roundup and publishes it manually on LinkedIn.
+
+## Guiding principles
+
+- **Accuracy.** Use current primary sources for essential event details.
+- **Relevance.** Select opportunities that support the professional development of the intended audience.
+- **Transparency.** Preserve source attribution and distinguish confirmed facts from unknowns such as an unverified price.
+- **Human oversight.** Keep final editorial decisions and publication with a human editor.
+- **Continuous improvement.** Use tests, verification findings and editorial feedback to refine the workflow.
+
+## Technology and architecture
+
+The project is also a practical demonstration of how specialized AI agents, Python and GitHub Actions can support research and editorial work. Independent discovery broadens the search. Automated checks apply consistent rules and preserve an audit trail. Human review keeps publication accountable.
+
+```mermaid
+flowchart TD
+    chatgpt["ChatGPT discovery"] --> intake["Structured GitHub intake"]
+    antigravity["Antigravity discovery"] --> intake
+    intake --> consolidate["GitHub Actions validates and consolidates"]
+    consolidate --> qualify["Primary-source checks qualify events for the week"]
+    qualify --> editorial["AI-assisted article development"]
+    editorial --> package["Validated editorial package"]
+    package --> jarvis["Jarvis verifies and delivers the draft"]
+    jarvis --> review["Human editorial review"]
+    review --> publish["Manual LinkedIn publication"]
 ```
-python3 -m unittest discover -s tests -v
-python3 scripts/validate.py
-python3 scripts/smoke.py
-python3 scripts/submit_intake.py --agent antigravity --file /absolute/path/findings.json --base main
-```
 
-Tests/smoke-output are synthetic, never production intake. Historical pilot artifacts and Work drafts remain under reports/history and other historical report directories; they do not authorize publication or represent current weekly readiness.
+| Repository area | Purpose |
+| --- | --- |
+| [Agent instructions](AGENTS.md) and [role briefs](agents/) | Repository-wide rules and responsibilities for discovery, editorial work and delivery. |
+| [Configuration](config/) and [Python scripts](scripts/) | Event qualification rules and implementation for validation, consolidation and editorial preparation. |
+| [Tests](tests/) | Regression coverage for intake, source qualification and handoff integrity. |
+| [Production operations](docs/production-operations.md), [article standards](agents/production-editorial-standards.md) and [reports](reports/) | Technical procedures, editorial requirements and historical verification evidence. |
+
+## About the creator
+
+Eddie Brasher is a learning and development professional interested in learning strategy, organizational capability, performance-centered design and practical uses of AI. He created Next Week in L&D to help learning professionals find opportunities to develop their practice and to explore how AI can support that work under human oversight. [EddieBrasher.com](https://eddiebrasher.com/)
+
+## Looking ahead
+
+The project will continue to make virtual professional development easier to discover and to document what it learns about responsible AI-assisted research and editorial work.
+
+**Created and maintained by Eddie Brasher.**

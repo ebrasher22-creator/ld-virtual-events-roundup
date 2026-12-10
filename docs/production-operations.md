@@ -2,15 +2,36 @@
 
 Production branch: main. Historical branches are retained; diagnostic PRs must not merge. Preserve intake/gemini as the immutable legacy Antigravity stream. New source labels and directories are chatgpt and antigravity.
 
+## Local validation and historical evidence
+
+From the repository root on a feature branch, use Python 3.11 or later and run the same checks as the validation workflow:
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 scripts/validate.py
+python3 scripts/smoke.py
+python3 scripts/validate_editorial_drafts.py
+```
+
+The smoke test processes synthetic fixtures in a temporary directory and writes synthetic evidence under `tests/smoke-output/`. Keep those fixtures and outputs out of production intake. For real discovery submissions, follow the [ChatGPT discovery brief](../agents/chatgpt-discovery.md) or [Antigravity discovery brief](../agents/antigravity-discovery.md).
+
+Historical pilot artifacts and Work drafts under `reports/history/` and the other report directories are evidence of past work. They do not establish current weekly readiness or authorize publication. See the [production-readiness implementation report](../reports/production-readiness-implementation.md) for earlier implementation evidence.
+
+## Editorial workflow status
+
+The scheduled GitHub editorial job was retired in PR #37. The workflow on `main` exposes manual dispatch. Descriptions below of the earlier GitHub schedule and caption preparation document the former path and retained recovery tooling.
+
+The repository includes the [direct article authoring brief](../agents/direct-wednesday-editorial.md) and [Jarvis delivery brief](../agents/direct-wednesday-jarvis.md). The direct path uses a dated GitHub handoff and checks the package against the current editorial cycle and source facts. PRs #42 and #43 added article assembly and copy-document support after the December 9 caption handoff. Consult observed delivery evidence before claiming those article features have run in the scheduled environment. The [direct handoff design](direct-wednesday-handoff.md) documents the original caption-era rollout and acceptance procedure.
+
 ## Automated intake
 
 Process discovery intake runs on main every 15 minutes and on workflow_dispatch. It reads only owner-authored same-repository intake/chatgpt-* or intake/antigravity-* PRs targeting main, permits added matching intake JSON paths only, validates before ingestion, quarantines invalid bytes with SHA-256/error reports, preserves raw bytes/provenance, consolidates duplicates and assigns future weeks. It never checks out or executes PR code. Production rejects reserved/synthetic sources. Successful persistence precedes PR notification/closure; original PR branches are retained. Historical review decisions are not used as qualification gates or rewritten by normal processing.
 
-## Wednesday generation
+## Legacy Wednesday generation and manual recovery
 
-Wednesday LinkedIn preparation runs at 07:00 America/Chicago using GitHub's IANA timezone schedule and also supports supervised workflow_dispatch. A fully validated same-date package prevents duplicate generation. A run that starts at or after 07:00 on Wednesday can prepare the same cycle, and the workflow records whether preparation missed 08:00. Both writing workflows share a concurrency group. It checks current primary pages, excludes unresolved/canceled/conflicting/deferred records, selects up to 12 qualified events chronologically, preserves remaining canonical records, shortens descriptions without removing them and respects 3000 characters (2800 working target). Pricing is never inferred. Zero eligible events produces an explicit not-ready report, never fictional filler. A validated package is committed atomically through a protected PR and verified against main before the review ZIP is uploaded. A separate diagnostics artifact records the outcome on every run. See [the incident and recovery procedure](wednesday-editorial-incident.md).
+Before the cutover, GitHub scheduled Wednesday LinkedIn preparation at 07:00 America/Chicago. The retained caption workflow supports supervised `workflow_dispatch`. A fully validated same-date package prevents duplicate generation. A run that starts at or after 07:00 on Wednesday can prepare the same cycle, and the workflow records whether preparation missed 08:00. Both writing workflows share a concurrency group. It checks current primary pages, excludes unresolved/canceled/conflicting/deferred records, selects up to 12 qualified events chronologically, preserves remaining canonical records, shortens descriptions without removing them and respects 3000 characters (2800 working target). Pricing is never inferred. Zero eligible events produces an explicit not-ready report, never fictional filler. A validated package is committed atomically through a protected PR and verified against main before the review ZIP is uploaded. A separate diagnostics artifact records the outcome on every run. See [the incident and recovery procedure](wednesday-editorial-incident.md).
 
-The existing deterministic schedule remains active during rollout. The [Cloud editorial operations guide](chatgpt-editorial-operations.md) describes primary author activation and the labeled manual fallback. Eddie’s final review and manual publication remain mandatory.
+The [Cloud editorial operations guide](chatgpt-editorial-operations.md) records the earlier rollout and describes the labeled manual fallback. Eddie’s final review and manual publication remain mandatory.
 
 ## Source checks
 
@@ -40,4 +61,4 @@ Discovery starts with the official calendars named in `config/qualification.yml`
 
 The direct Wednesday CLI prepares input format 4 and assembles handoff format 2. It includes every eligible event and reports exclusions separately. Its reader checks source lineage, cycle, package and input fingerprints and exact article rendering. Historical direct handoff format 1 and the explicitly invoked caption recovery workflow retain their existing contracts. See the [editorial standard](../agents/production-editorial-standards.md) for authoring and the [Jarvis brief](../agents/direct-wednesday-jarvis.md) for delivery.
 
-Review PR #36 for verification first and PR #38 for editorial guidance second. The article integration branch includes both histories for combined testing. Review its article and registry changes on top of those dependencies. After owner approval, verify the existing native tasks use the updated repository briefs and can display an article in full. Manual LinkedIn publication remains Eddie’s responsibility.
+PRs #36 and #38 record the verification and editorial work that preceded the article integration. Native task instructions and full-article display require separate runtime verification. Manual LinkedIn publication remains Eddie’s responsibility.
