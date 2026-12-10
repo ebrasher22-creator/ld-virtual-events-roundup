@@ -1,0 +1,32 @@
+# Independent Moda banner operation
+
+Run independently after the direct editorial handoff is ready. `python scripts/moda_banner.py` retrieves the dated package with the existing reader. It verifies source lineage, freshness, both fingerprints and the article contract. The banner count and up to four ranked themes come from included events. One supported theme is sufficient. With no supported themes, clear the template topic text and retain the footer and logo. Never add filler topics. Jarvis output and attachment status play no part. If the package or evidence fails verification, stop the banner operation. The article remains available through its normal delivery.
+
+For a supervised review only, pass `--review-fixture <file>`. This verifies the archived article against its own recorded time and checks its source ancestry against protected main. Review output carries its own canvas name and is never a current publication result.
+
+## Connector sequence
+
+1. Authenticate with the existing Moda connector. Read template `cvs_2D439EHCSK8C287DPP1VJ37N3S` and verify the one-page 1920 × 1080 design. Use the existing brand binding from the template. Before unattested writes, confirm the intended storage location and access.
+2. Use the full package checksum in the generated canvas name. Search Moda for the source identity and match the exact canvas name. If the manifest shows a complete matching export, return it. If the canvas exists without a completed manifest, read it and report the incomplete state before resuming on that same canvas. Stop if multiple exact matches exist. An updated package checksum produces its own version.
+3. If no copy exists, use the connector's `canvas_create(template_canvas_id=…, name=…)` with stable arguments and no repeat token. The connector reuses an identical creation request. Persist its returned ID before editing. Never target the master during a write.
+4. Save fresh page DSL from `canvas_read` on the clone. Run the same metadata command with `--edit-page <file>`. Submit its program using `canvas_edit`, with the observed revision and screenshot enabled. Empty output means the three dynamic values already match. Inspect the final screenshot for fit and branding before proceeding. Do not alter static layers.
+5. Export via `export(format="png", page=1, pixel_ratio=1)`. Download the result while the link is live, verify 1920 × 1080 and record SHA-256. Record phase, source checksum, canvas ID, editor URL and durable export location in the manifest. Confirm that the PNG itself is accessible before reporting delivery. Recover incomplete delivery by re-exporting the existing canvas and checking its content against the verified metadata. Do not store signed URLs in version control.
+
+## Delivery and operational readiness
+
+The RW51 review used the authenticated Moda connector in Codex. Search, template cloning, selective rich-text edits, screenshot and export succeeded at zero metered credits. The [review manifest](../reports/rw51-moda-banner-manifest.json) records the resulting canvas and PNG checksum. The PNG was downloaded to the Cloud workspace. That workspace copy is independent of the signed export link but may be lost when the workspace is removed.
+
+## Protected GitHub storage
+
+This public repository is approved for publication PNGs and non-sensitive manifests. The asset path is `banners/<roundup_identifier>/<verified_package_id>/`. Each directory contains `banner.png` and `manifest.json`. The source-to-handoff relationship comes from the direct reader. The manifest derives its event count and topics from the verified package, and the PNG dimensions and SHA-256 from the actual bytes. Keep signed Moda links, credentials and local paths out of the repository.
+
+1. Before looking for or creating a canvas, run `python scripts/banner_storage.py readback` to check the package-specific destination on protected main. A complete pair returns a commit-pinned PNG URL. Continue only on the explicit “Complete banner pair not found” result. A partial pair or checksum conflict requires investigation. If a prior attempt opened a publication PR, resume that PR and its existing canvas.
+2. After visual inspection, export the existing canvas and run `python scripts/banner_storage.py prepare <png> <canvas-id> <canvas-uuid> --output <clean-feature-checkout>`. The command validates the current package and PNG. It creates the pair together in the checkout or reuses an identical pair from protected main. Keep the resulting package directory intact.
+3. Commit both files together on a package-specific feature branch and open one protected PR to main. Run `python scripts/banner_storage.py validate-pr <number>`. Use the returned head SHA to pin the merge, for example with `gh pr merge --match-head-commit <sha>`. Wait for the repository's required checks. Treat an advanced or conflicting PR as a reason to revalidate.
+4. Run `python scripts/banner_storage.py readback --commit <merge-sha>`. This independently reads both files at the protected commit, verifies the manifest and recomputes the PNG checksum. Deliver the returned commit-pinned PNG URL with the editable canvas link.
+
+After the editorial day, use `--handoff-date YYYY-MM-DD` before `validate-pr` or `readback` to reverify the original dated handoff. Historical preparation additionally requires `--historical-review`, which records review status in the manifest and requires the original verified GitHub handoff. The December 9 production handoff is caption-format. The separate RW51 review article was never saved to a dated handoff ref, so its legacy manifest alone cannot establish the required provenance.
+
+## Scheduling and recovery
+
+Use the supervised connector flow while scheduled access is unverified. Run independently after the Wednesday package is expected. The December 9 package was generated at 08:08 Central. A provisional 08:30 Central Wednesday start leaves room for that observed delay. Confirm against actual article-ready timestamps and a supervised scheduled acceptance before activation. Use one retry 15 minutes later for a missing package or transient connector or transport failure. Report invalid evidence, conflicting assets, or ambiguous canvas matches immediately. Capture the last verified phase and existing refs in the banner result. Keep the existing editorial and Jarvis schedules. Test the master-template read inside the intended scheduled runtime first, then supervise clone, edit, export, protected persistence and readback.
