@@ -1,29 +1,28 @@
 """Approved, immutable editorial exchange. No model calls or eligibility delegation."""
 import argparse
 from datetime import date, datetime
-import hashlib
 from pathlib import Path
-from pipeline import (ROOT, CENTRAL, read, write, dt, week, target, fingerprint,
-                      editorial_registration_url)
+from pipeline import (ROOT, CENTRAL, read, write, dt, target, fingerprint)
 
 
 POLICY_PATHS = ('config/qualification.yml', 'config/editorial-rules.yml', 'config/branding.yml',
                 'templates/linkedin-roundup.md')
 
 
-def build_input(root=ROOT, day=None, generated_at=None, source_commit=None):
+def build_input(root=ROOT, day=None, generated_at=None, source_commit=None, *, direct_presentation=False, article=False):
     """Optional ChatGPT Work exchange, derived from the same automated qualification as the GitHub generator."""
-    from editorial import evaluate_week, publication_summary, render_event, sha_file
+    from editorial import compose, evaluate_week, publication_summary, recovery_summary, render_event, sha_file
     from qualification import CHECKS_PATH, load_checks
-    from datetime import time as clock, timezone
+    from datetime import time as clock
     root=Path(root)
     day=day or datetime.now(CENTRAL).date()
     label=target(day)
     rules=read(root/'config/editorial-rules.yml')
     brand=read(root/'config/branding.yml')
     reference=dt(generated_at) if generated_at else datetime.combine(day,clock(0,0),tzinfo=CENTRAL)
-    included,_,outcomes=evaluate_week(root,label,reference,datetime.combine(day,clock(0,0),tzinfo=CENTRAL))
+    included,excluded,outcomes=evaluate_week(root,label,reference,datetime.combine(day,clock(0,0),tzinfo=CENTRAL), article=article)
     checks=load_checks(root)
+    description_limit = None if article else compose(root, brand, rules, label, included)[0][2]
     by_id = {outcome['event_id']: outcome for outcome in outcomes}
     events=[]
     for e in included:
@@ -34,12 +33,12 @@ def build_input(root=ROOT, day=None, generated_at=None, source_commit=None):
         events.append(dict(event_id=e['event_id'],record_sha256=fingerprint(e),title=e['title'],organizer=e['organizer'],organizer_url=e.get('organizer_url'),event_url=e['event_url'],
                            start_datetime=e['start_datetime'],end_datetime=e.get('end_datetime'),timezone=e['timezone'],
                            start_central=central.isoformat(),central_timezone=central.tzname(),event_format=e['event_format'],language=e['language'],
-                           registration_url=editorial_registration_url(e),canonical_registration_url=e['registration_url'],original_registration_urls=originals,
+                           registration_url=by_id[e['event_id']]['registration_destination'],canonical_registration_url=e['registration_url'],original_registration_urls=originals,
                            summary=summary,summary_grounding=('Exact canonical summary; no additional outcomes inferred.' if summary == e['summary'] else 'Canonical summary with pricing language removed.'),
                            topics=e['topics'],audience=e['audience'],source_urls=e['source_urls'],
                            price_type_original=e['price_type'],cost_original=e.get('cost'),price_label=price,
                            registration_check=checks.get(e['event_id'],{}).get('classification'),
-                           required_fact_block=render_event(e,rules.get('description_max_characters',220),True,price),qualification='automated'))
+                           required_fact_block=render_event(e,description_limit,True,price,by_id[e['event_id']]['registration_destination']) if not article else None,qualification='automated'))
     period=label.split('_',1)[1].replace('_to_',' to ')
     payload=dict(format_version=2,roundup_identifier=label,as_of=day.isoformat(),required_heading=f'{brand["name"]} | {period}',
                  export_status='ready' if events else 'blocked',blocking_selected_record_count=0,
@@ -58,6 +57,8 @@ def build_input(root=ROOT, day=None, generated_at=None, source_commit=None):
     if source_commit is not None:
         payload.update(source_commit=source_commit, qualified_at=generated_at, publication_pricing_policy=1,
                        qualification_mode='automated_no_per_event_human_approval')
+        payload['qualification_recovery'] = recovery_summary(outcomes, len(events))
+        payload['qualification_outcomes'] = outcomes
         payload['editorial_advisories']['pricing'] = [
             dict(event_id=e['event_id'], title=e['title'], warnings=[
                 warning for warning in by_id[e['event_id']]['warnings']
@@ -70,6 +71,21 @@ def build_input(root=ROOT, day=None, generated_at=None, source_commit=None):
         for event, canonical in zip(events, included, strict=True):
             event['source_evidence'] = canonical['evidence']
             event['registration_evidence'] = checks[event['event_id']]
+    if article:
+        from editorial_article import ARTICLE_LIMIT, event_block
+        from editorial_presentation import heading_for
+        payload.update(format_version=4, required_heading=heading_for(brand['name'], label),
+                       constraints=dict(character_limit=ARTICLE_LIMIT, required_event_count=len(events)),
+                       qualification_exclusions=excluded)
+        for event in events:
+            event['required_fact_block'] = event_block(event)
+    elif direct_presentation:
+        from editorial_presentation import PRESENTATION_PATH, apply_presentation
+        presentation_path = root / PRESENTATION_PATH
+        specs = read(presentation_path)['events'] if presentation_path.is_file() else {}
+        payload = apply_presentation(payload, rules, brand, specs,
+                                     [outcome['event_id'] for outcome in outcomes if outcome['eligible']])
+        payload['source_versions']['policy_sha256'][PRESENTATION_PATH] = sha_file(presentation_path)
     payload['editorial_input_sha256']=fingerprint(payload)
     return payload
 

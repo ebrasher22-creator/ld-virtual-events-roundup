@@ -10,7 +10,7 @@ import re
 import subprocess
 from pathlib import Path
 from pipeline import (ROOT, CENTRAL, read, write, dt, week, target, fingerprint, editorial_registration_url)
-from qualification import qualification, load_checks, load_config, pricing_label, publication_price, CHECKS_PATH
+from qualification import qualification, load_checks, load_config, pricing_label, publication_price, assessed_check, registration_destination, verification_outcome, CHECKS_PATH
 
 REPOSITORY = 'ebrasher22-creator/ld-virtual-events-roundup'
 WEEKDAYS = ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun')
@@ -57,7 +57,7 @@ def publication_summary(e):
     return kept or 'See the organizer’s registration page for session details.'
 
 
-def render_event(e, description_limit=220, include_description=True, price=None):
+def render_event(e, description_limit=220, include_description=True, price=None, registration=None):
     """Immutable fact block: title, host, Central date/time, pricing status, description, registration URL."""
     detail = central_time(e) + ' | ' + (price or pricing_label(e))
     if e['event_format'] == 'hybrid':
@@ -65,12 +65,14 @@ def render_event(e, description_limit=220, include_description=True, price=None)
     lines = [e['title'], 'Hosted by ' + e['organizer'], detail]
     if include_description:
         lines.append(shorten(publication_summary(e), description_limit))
-    lines.append(editorial_registration_url(e))
+    lines.append(registration or editorial_registration_url(e))
     return '\n'.join(lines)
 
 
-def render_events(events, description_limit=220, include_description=True, prices=None):
-    return '\n\n'.join(render_event(e, description_limit, include_description, (prices or {}).get(e['event_id'])) for e in events)
+def render_events(events, description_limit=220, include_description=True, prices=None, destinations=None):
+    return '\n\n'.join(render_event(e, description_limit, include_description,
+                                   (prices or {}).get(e['event_id']), (destinations or {}).get(e['event_id']))
+                       for e in events)
 
 
 def build_caption(root, brand, label, body, intro, hashtags=True):
@@ -81,7 +83,7 @@ def build_caption(root, brand, label, body, intro, hashtags=True):
                            hashtags=' '.join(brand.get('hashtags', [])) if hashtags else '').strip() + '\n'
 
 
-def evaluate_week(root, label, reference, expiry_reference):
+def evaluate_week(root, label, reference, expiry_reference, *, article=False):
     """Split all canonical records into included/excluded with deterministic reasons."""
     events = read(Path(root) / 'data/canonical-events.json')
     checks = load_checks(root)
@@ -98,10 +100,19 @@ def evaluate_week(root, label, reference, expiry_reference):
             problems, warnings = qualification(e, root, reference, checks, config)
             if dt(e['start_datetime']) <= expiry_reference and 'event_started_or_past' not in problems:
                 problems.append('event_started_or_past')
-        check = checks.get(e['event_id'], {})
+        check = assessed_check(e, checks.get(e['event_id']))
         if publication_summary(e) != e['summary']:
             warnings.append('original_pricing_language_omitted_from_description')
         outcomes.append(dict(event_id=e['event_id'], title=e['title'], eligible=not problems, problems=problems, warnings=warnings,
+                             verification_status=verification_outcome(problems),
+                             initial_verification=check.get('initial_classification', check.get('classification', 'not_checked')),
+                             secondary_recovery=check.get('initial_classification') not in {None, 'confirmed'} and any(
+                                 p.get('role') in {'secondary', 'alternative'} for p in check.get('pages', [])),
+                             official_page_registration_recovery=check.get('official_page_registration_recovery', False),
+                             registration_access=check.get('registration_access', 'unknown'),
+                             registration_destination=registration_destination(e, check),
+                             fact_sources=check.get('fact_sources', {}),
+                             event_facts_confirmed=check.get('event_facts_confirmed', check.get('classification') == 'confirmed'),
                              registration_check=check.get('classification', 'not_checked'), registration_checked_at=check.get('checked_at'),
                              pricing_label=publication_price(e, check), discovered_by=e.get('discovered_by')))
         if problems:
@@ -109,6 +120,8 @@ def evaluate_week(root, label, reference, expiry_reference):
         else:
             included.append(e)
     included.sort(key=lambda e: (dt(e['start_datetime']), e['event_id']))
+    if article:
+        return included, excluded, outcomes
     rules = read(Path(root) / 'config/editorial-rules.yml')
     brand = read(Path(root) / 'config/branding.yml')
     candidates = list(included)
@@ -125,10 +138,26 @@ def evaluate_week(root, label, reference, expiry_reference):
     return included, excluded, outcomes
 
 
+
+def recovery_summary(outcomes, selected):
+    verified = [o for o in outcomes if o['verification_status'] == 'verified']
+    recovered = [o for o in verified if o['secondary_recovery']]
+    initially_verified = sum(o['initial_verification'] == 'confirmed' for o in verified)
+    unresolved = sum(o['verification_status'] == 'needs_review' for o in outcomes)
+    return dict(discovered=len(outcomes), initially_verified=initially_verified,
+                needs_review=len(outcomes) - initially_verified - sum(o['verification_status'] == 'rejected' for o in outcomes),
+                recovered=len(recovered), rejected=sum(o['verification_status'] == 'rejected' for o in outcomes),
+                still_unresolved=unresolved, editorially_eligible=len(verified), selected=selected,
+                verified_with_inaccessible_registration=sum(o['official_page_registration_recovery'] for o in verified),
+                recovered_from_archived_evidence=sum(
+                    o['initial_verification'] != 'confirmed' and not o['secondary_recovery'] for o in verified))
+
 def compose(root, brand, rules, label, included):
     """Fit the working budget, then the hard limit, shortening optional text before facts."""
     checks = load_checks(root)
     prices = {event['event_id']: publication_price(event, checks.get(event['event_id'], {})) for event in included}
+    destinations = {event['event_id']: registration_destination(event, assessed_check(event, checks.get(event['event_id'])))
+                    for event in included}
     hard = rules['linkedin_max_characters']
     budget = rules.get('linkedin_target_characters', hard)
     long_desc = rules.get('description_max_characters', 220)
@@ -143,7 +172,7 @@ def compose(root, brand, rules, label, included):
     within_hard = None
     candidate = None
     for strategy, introduction, limit, describe, tags in attempts:
-        caption = build_caption(root, brand, label, render_events(included, limit, describe, prices), introduction, tags)
+        caption = build_caption(root, brand, label, render_events(included, limit, describe, prices, destinations), introduction, tags)
         candidate = (strategy, caption, limit, describe)
         if len(caption) <= budget:
             within_hard = candidate
@@ -151,7 +180,7 @@ def compose(root, brand, rules, label, included):
         if within_hard is None and len(caption) <= hard:
             within_hard = candidate
     chosen = within_hard or candidate
-    compact = build_caption(root, brand, label, render_events(included, 90, True, prices), short, False)
+    compact = build_caption(root, brand, label, render_events(included, 90, True, prices, destinations), short, False)
     return chosen, compact
 
 
@@ -209,7 +238,7 @@ def generate_week(root=ROOT, day=None, generated_at=None, *, submission=None, ed
                   qualification_mode='automated_no_per_event_human_approval',
                   total_eligible_events_for_target_week=len(included), total_qualified_candidates=sum(o['eligible'] for o in outcomes),
                   events_included=[dict(event_id=e['event_id'], title=e['title'], record_sha256=fingerprint(e), pricing_label=prices[e['event_id']]) for e in included],
-                  events_excluded=excluded, qualification_outcomes=outcomes, unresolved_events=unresolved, event_warnings=event_warnings,
+                  events_excluded=excluded, qualification_outcomes=outcomes, qualification_recovery=recovery_summary(outcomes, len(included)), unresolved_events=unresolved, event_warnings=event_warnings,
                   missing_optional_pricing=[dict(event_id=e['event_id'], title=e['title'], original_price_type=e['price_type'])
                                             for e in included if prices[e['event_id']] == 'Pricing not listed'],
                   character_counts=dict(full=len(full), compact=len(compact), limit=hard, working_budget=budget), within_character_limit=within_limit,
