@@ -1,6 +1,6 @@
 # Independent Moda banner operation
 
-Run independently after the direct editorial handoff is ready. `python scripts/moda_banner.py` retrieves the dated package with the existing reader. It verifies source lineage, freshness, both fingerprints and the article contract. The banner count and ranked themes come from included events. Jarvis output and attachment status play no part. If the package or evidence fails verification, stop the banner operation. The article remains available through its normal delivery.
+Run independently after the direct editorial handoff is ready. `python scripts/moda_banner.py` retrieves the dated package with the existing reader. It verifies source lineage, freshness, both fingerprints and the article contract. The banner count and up to four ranked themes come from included events. One supported theme is sufficient. With no supported themes, clear the template topic text and retain the footer and logo. Never add filler topics. Jarvis output and attachment status play no part. If the package or evidence fails verification, stop the banner operation. The article remains available through its normal delivery.
 
 For a supervised review only, pass `--review-fixture <file>`. This verifies the archived article against its own recorded time and checks its source ancestry against protected main. Review output carries its own canvas name and is never a current publication result.
 
@@ -16,6 +16,13 @@ For a supervised review only, pass `--review-fixture <file>`. This verifies the 
 
 The RW51 review used the authenticated Moda connector in Codex. Search, template cloning, selective rich-text edits, screenshot and export succeeded at zero metered credits. The [review manifest](../reports/rw51-moda-banner-manifest.json) records the resulting canvas and PNG checksum. The PNG was downloaded to the Cloud workspace. That workspace copy is independent of the signed export link but may be lost when the workspace is removed.
 
-For durable unattended delivery, approve a repository asset path or another already-authorized repository with suitable visibility. Store the PNG and manifest in an append-only path keyed by roundup and package ID, using a protected review/persistence route. Use the resulting immutable commit URL for downloads. GitHub Actions artifacts alone expire according to repository retention settings. A lost or expired download can be recovered by re-exporting the existing canvas. No durable remote destination was selected or written by this review.
+For durable unattended delivery, approve a repository asset path or another already-authorized repository with suitable visibility. Use a protected review PR to add exactly this pair in a single commit after the owner explicitly approves public visibility:
+
+```text
+banners/<roundup_identifier>/<verified_package_id>/banner.png
+banners/<roundup_identifier>/<verified_package_id>/manifest.json
+```
+
+Validate the roundup identifier and full package ID against the direct reader. The manifest records those keys, the source and handoff commits, Moda canvas ID and editor URL, PNG dimensions and SHA-256, and generation status and warnings. Recompute the checksum from the committed PNG on readback. If both files exist and match, reuse them. If either is missing or differs, stop and investigate rather than overwrite. A different verified package takes a new path. Never commit signed export URLs. Use the resulting immutable commit URL for downloads. GitHub Actions artifacts alone expire according to repository retention settings. A lost or expired download can be recovered by re-exporting the existing canvas. No durable remote destination was selected or written by this review.
 
 Recommended execution after approval is a separate banner task with verified access to GitHub, the Moda connector and durable storage. Run it only for a verified current package, record its status independently, and keep banner failure outside Jarvis delivery. Current Jarvis history and invocation options do not expose a read-only connector probe, so scheduled Moda access is unverified. Until an isolated native test succeeds, use this supervised connector flow. Do not enable an unattended task based on development-session access.

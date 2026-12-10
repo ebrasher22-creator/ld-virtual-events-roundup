@@ -58,6 +58,15 @@ class ArticleTests(unittest.TestCase):
         self.assertEqual(banner['event_count'], 20)
         self.assertEqual(banner['topics'], ['AI', 'Learning Design'])
         self.assertIn(package['package_id'], banner['canvas_name'])
+        from unittest.mock import patch
+        with patch('moda_banner.THEMES', {'AI': r'\bai\b'}):
+            narrow = metadata(package, now)
+        with patch('moda_banner.THEMES', {}):
+            no_topics = metadata(package, now)
+        self.assertEqual(narrow['topics'], ['AI'])
+        self.assertEqual(no_topics['topics'], [])
+        self.assertEqual(narrow['source_identity'], no_topics['source_identity'])
+
         width = 'page:\n  size[2]: 1920,1080\n'
         dsl = width + ''.join(
             f'  - id: {node}\n    htmlContent: <p style="color: black">{value}</p>\n'
@@ -72,6 +81,11 @@ class ArticleTests(unittest.TestCase):
         self.assertNotIn('"n4"', edits)
         updated_dsl = dsl.replace('>7</p>', '>20</p>').replace('>AI</p>', '>AI · Learning Design</p>')
         self.assertEqual(edit_program(banner, updated_dsl), '')
+        self.assertIn('>AI</p>', edit_program(narrow, updated_dsl))
+        self.assertIn('></p>', edit_program(no_topics, updated_dsl))
+        empty_dsl = updated_dsl.replace('>AI · Learning Design</p>', '><br></p>')
+        self.assertEqual(edit_program(no_topics, empty_dsl), '')
+
         with self.assertRaisesRegex(ValueError, 'exactly one node'):
             edit_program(banner, dsl.replace('name: count', 'name: other'))
 

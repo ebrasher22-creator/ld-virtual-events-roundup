@@ -34,8 +34,6 @@ def metadata(package, instant):
     }
     ranked = sorted((label for label in matches if matches[label]), key=lambda label: -len(matches[label]))
     topics = ranked[:4]
-    if len(topics) < 2:
-        raise ValueError('Fewer than two supported banner themes')
     label = package['roundup_identifier']
     period = heading_for('Next Week in L&D', label).split(' | ', 1)[1]
     identity = package['package_id']
@@ -58,11 +56,12 @@ def edit_program(data, dsl):
         if len(rows) != 1:
             raise ValueError(f'Expected exactly one node named {name}')
         node = rows[0].splitlines()[0]
-        html = re.search(r'^    htmlContent: (<p(?: [^>]+)?>)([^<>]*)(</p>)$', rows[0], re.M)
+        html = re.search(r'^    htmlContent: (<p(?: [^>]+)?>)([^<>]*|<br\s*/?>)(</p>)$', rows[0], re.M)
         if not html or not re.fullmatch(r'[A-Za-z][\w-]*', node):
             raise ValueError(f'Unexpected rich text for {name}')
-        want = html[1] + escape(value, quote=False) + html[3]
-        if want != html[0].split(': ', 1)[1]:
+        current = '' if html[2].startswith('<br') else html[2]
+        if escape(value, quote=False) != current:
+            want = html[1] + escape(value, quote=False) + html[3]
             edits.append(f'update({json.dumps(node)}, {json.dumps({"html": want}, ensure_ascii=False)});')
     return '\n'.join(edits)
 
