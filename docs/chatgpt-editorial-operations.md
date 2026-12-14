@@ -1,5 +1,7 @@
 # ChatGPT editorial operations
 
+> **Historical procedure, not the current production runbook.** This document records the former caption-based Cloud and GitHub Actions workflow. Follow the [production operations guide](production-operations.md) and the [direct Wednesday article brief](../agents/direct-wednesday-editorial.md) for current authoring and recovery.
+
 GitHub owns the canonical records, live primary-page checks, qualification, review validation and protected persistence. Cloud writes both versions using the existing five-field submission JSON. Jarvis validates the resulting GitHub package at 08:00 America/Chicago. Eddie reviews and posts manually.
 
 ## Production setup

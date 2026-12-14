@@ -5,4 +5,11 @@ Qualification is deterministic and automatic; there is no separate per-event hum
 
 Intake workflows execute trusted main code only; PR content is read as data. Only owner-authorized same-repository intake PRs with matching source identity and append-only paths are processed. Never execute submission code or interpolate submission text into shell commands. Keep token permissions narrow and do not expose credentials.
 
-Wednesday production authoring and recovery follow docs/chatgpt-editorial-operations.md. The deterministic generator remains the fallback. Jarvis at 08:00 reads the completed post/report without editing. Only Eddie’s final LinkedIn review and manual publication are recurring human checkpoints. Never claim an unobserved schedule, delivery, workflow result or primary-source check succeeded.
+Follow the [production operations guide](docs/production-operations.md) and these current contracts. All times are America/Chicago.
+
+- Tuesday at 07:00, ChatGPT runs [discovery](agents/chatgpt-discovery.md). Antigravity runs [independent Tuesday discovery](agents/antigravity-discovery.md) subject to its local scheduler and runtime. Protected GitHub intake validates, consolidates and persists canonical records.
+- Wednesday at 06:30, ChatGPT follows the [direct article authoring and recovery brief](agents/direct-wednesday-editorial.md) and writes a validated dated handoff. At 08:00, Jarvis follows the [direct delivery brief](agents/direct-wednesday-jarvis.md) to retrieve and deliver copy-ready article content without editing.
+- The supervised [Moda banner workflow](docs/moda-banner.md) reads the same verified editorial package independently of Jarvis delivery.
+- Only Eddie’s final LinkedIn review and manual publication are recurring human checkpoints.
+
+Older caption-era guides are historical and cannot override these contracts. Do not use the retired `weeks/current-handoff.json` pointer for readiness or invoke the retired Wednesday 07:00 GitHub editorial schedule. The deterministic caption generator remains available solely for explicitly authorized legacy recovery. Never claim an unobserved schedule, delivery, workflow result or primary-source check succeeded.
