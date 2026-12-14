@@ -20,6 +20,10 @@ The repository implements the article workflow below. The December 9 handoff dem
 4. **Develop the article.** AI assists with the summary, introduction and closing question. The article assembler renders event details and registration links from verified records.
 5. **Deliver for review.** Jarvis has a package verifier and can prepare copy for review. Eddie Brasher reviews the roundup and publishes it manually on LinkedIn.
 
+### Independent Moda banners
+
+A separate supervised Moda process creates branded 1920 × 1080 article banners from verified editorial information. It runs independently of Jarvis delivery. The repository includes protected PNG and manifest persistence code. Native scheduled Moda access and real-asset storage and readback still await verification. [Moda banner operations](docs/moda-banner.md)
+
 ## Guiding principles
 
 - **Accuracy.** Use current primary sources for essential event details.

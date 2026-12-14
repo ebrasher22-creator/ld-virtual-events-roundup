@@ -1,5 +1,7 @@
 # November 25 editorial incident and recovery
 
+> **Historical incident and recovery evidence.** The November 25 incident and procedures below belong to the retired caption workflow. The former 07:00 GitHub cron and main-branch handoff pointer are retired as readiness checks. Follow the [direct Wednesday article brief](../agents/direct-wednesday-editorial.md) for current recovery and the [production operations guide](production-operations.md) for readiness.
+
 On November 24, ChatGPT submitted three records. Scheduled intake accepted all three and merged them to main at 11:00 a.m. America/Chicago, leaving 8 RW49 candidates out of 16 canonical candidates. [Submission](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/pull/19) · [Processing and persistence](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/pull/20)
 
 The Wednesday cron targeted 07:00 America/Chicago (13:00 UTC). GitHub recorded run creation at 22:10:30 UTC, job start at 22:10:33 UTC, and script execution at 22:10:37 UTC. The job waited about three seconds after the recorded run was created. The cause of the delay between the intended slot and run creation is unknown. At 16:10 Chicago time the old script was outside its 07:00–10:59 window, so its skip branch returned zero. The workflow uploaded an existing handoff whose actual Chicago generation date was November 18, despite its November 24 `as_of` and correct RW49 target. [Run, job timing and archived ZIP](https://github.com/ebrasher22-creator/ld-virtual-events-roundup/actions/runs/45710929170)

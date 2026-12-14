@@ -1,5 +1,7 @@
 # Direct Wednesday editorial and handoff
 
+> **Historical design and cutover evidence.** The original direct design delivered full and compact captions. For the current article-first workflow, follow the [direct authoring brief](../agents/direct-wednesday-editorial.md), [Jarvis delivery brief](../agents/direct-wednesday-jarvis.md) and [production operations guide](production-operations.md).
+
 ## Architecture and operation
 
 The current system dispatches Actions to qualify input, merges a protected data PR, writes captions, opens a draft PR, dispatches Actions again, merges a second protected PR and then reads a pointer from main. A separate 07:00 schedule checks readiness or generates fallback copy. Those protected merges provide audit history but place GitHub scheduling and validation in the briefing's critical path.
