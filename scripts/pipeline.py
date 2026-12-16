@@ -598,6 +598,8 @@ def main(command):
     parser.add_argument('files',nargs='*')
     args=parser.parse_args()
     if command=='validate':
+        from discovery_receipts import read_receipts
+        read_receipts(args.root)
         intake_root=(args.root/'intake').resolve()
         for path in args.files or sorted((args.root/'intake').glob('*/*.json')):
             batch=read(path)
