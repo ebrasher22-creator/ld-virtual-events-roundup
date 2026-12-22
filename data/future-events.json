@@ -209,6 +209,111 @@
   },
   {
     "audience": [
+      "Executive and Leadership Coaches",
+      "Internal Corporate Coaches",
+      "Learning and Development Practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": 10.9,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-02-23T13:30:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_0d9bbcc642f5d64e",
+    "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775&group=",
+    "evidence": [
+      {
+        "claim": "Title, date, US time zones, duration, and virtual format",
+        "excerpt": "USA Co-Coaching: Virtual Forum - 23 February 2027 ... When: Tuesday, 23 February 2027 12.00 EST / 11:00 CST / 10:00 MST / 09:00 PST Where: Virtual Co-coaching Forum ... Duration 1.5 hours.",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775&group="
+      },
+      {
+        "claim": "Peer coaching practice scope, CPD certificate, and published fees",
+        "excerpt": "This will be an interactive session; participants will connect and coach each other ... A CPD certificate will be emailed to you post-event. ... Complimentary for Members Non-Members: $10.9 + VAT* (£8 + VAT)",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775&group="
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Association for Coaching",
+    "organizer_url": "https://www.associationforcoaching.com",
+    "price_type": "paid",
+    "registration_aliases": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775"
+    ],
+    "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775",
+    "roundup_week": "2027/RW08_2027-02-21_to_2027-02-27",
+    "source_urls": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775&group="
+    ],
+    "start_datetime": "2027-02-23T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Executive and Leadership Coaches",
+            "Internal Corporate Coaches",
+            "Learning and Development Practitioners"
+          ],
+          "cost": 10.9,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-02-23T13:30:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775&group=",
+          "evidence": [
+            {
+              "claim": "Title, date, US time zones, duration, and virtual format",
+              "excerpt": "USA Co-Coaching: Virtual Forum - 23 February 2027 ... When: Tuesday, 23 February 2027 12.00 EST / 11:00 CST / 10:00 MST / 09:00 PST Where: Virtual Co-coaching Forum ... Duration 1.5 hours.",
+              "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775&group="
+            },
+            {
+              "claim": "Peer coaching practice scope, CPD certificate, and published fees",
+              "excerpt": "This will be an interactive session; participants will connect and coach each other ... A CPD certificate will be emailed to you post-event. ... Complimentary for Members Non-Members: $10.9 + VAT* (£8 + VAT)",
+              "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775&group="
+            }
+          ],
+          "language": "English",
+          "organizer": "Association for Coaching",
+          "organizer_url": "https://www.associationforcoaching.com",
+          "price_type": "paid",
+          "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775&group=",
+          "source_urls": [
+            "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106775&group="
+          ],
+          "start_datetime": "2027-02-23T12:00:00-05:00",
+          "summary": "Interactive 90-minute Association for Coaching virtual peer-practice forum where coaches team up to coach, be coached, and observe coaching styles to refine technique and support continuing professional development. Includes a post-event CPD certificate.",
+          "timezone": "America/New_York",
+          "title": "USA Co-Coaching: Virtual Forum - 23 February 2027",
+          "topics": [
+            "Peer Coaching Practice",
+            "Coaching Skills Development",
+            "Continuing Professional Development"
+          ]
+        },
+        "sha256": "e3339cbca3a74a84170f29dcb4765d2075f4c690b17598f1be3ba5e62238d95d"
+      }
+    ],
+    "summary": "Interactive 90-minute Association for Coaching virtual peer-practice forum where coaches team up to coach, be coached, and observe coaching styles to refine technique and support continuing professional development. Includes a post-event CPD certificate.",
+    "timezone": "America/New_York",
+    "title": "USA Co-Coaching: Virtual Forum - 23 February 2027",
+    "topics": [
+      "Peer Coaching Practice",
+      "Coaching Skills Development",
+      "Continuing Professional Development"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
       "executives",
       "senior leaders",
       "L&D and strategy leaders",
@@ -657,6 +762,115 @@
   },
   {
     "audience": [
+      "Instructional Designers",
+      "eLearning Developers",
+      "Learning Experience Designers",
+      "L&D Professionals"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": null,
+    "event_format": "virtual",
+    "event_id": "evt_1f05d551c253ea0e",
+    "event_url": "https://www.trainingmagnetwork.com/events/4667",
+    "evidence": [
+      {
+        "claim": "Title, date, start time, and free admission",
+        "excerpt": "Your Course Is Complete, Correct, and Boring ... Date and Time Wed, Feb 03, 2027 at 9AM Pacific / 12PM Eastern Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4667"
+      },
+      {
+        "claim": "Live eLearning screen makeover and instructional design scope",
+        "excerpt": "In this session, I'm taking real course screens, with the details changed, and making them over live. You'll see information-heavy screens turn into activities and click-next sequences turn into choices that matter, all without rebuilding the course from scratch.",
+        "source_url": "https://www.trainingmagnetwork.com/events/4667"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4667"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4667",
+    "roundup_week": "2027/RW05_2027-01-31_to_2027-02-06",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4667"
+    ],
+    "start_datetime": "2027-02-03T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Instructional Designers",
+            "eLearning Developers",
+            "Learning Experience Designers",
+            "L&D Professionals"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": null,
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4667",
+          "evidence": [
+            {
+              "claim": "Title, date, start time, and free admission",
+              "excerpt": "Your Course Is Complete, Correct, and Boring ... Date and Time Wed, Feb 03, 2027 at 9AM Pacific / 12PM Eastern Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4667"
+            },
+            {
+              "claim": "Live eLearning screen makeover and instructional design scope",
+              "excerpt": "In this session, I'm taking real course screens, with the details changed, and making them over live. You'll see information-heavy screens turn into activities and click-next sequences turn into choices that matter, all without rebuilding the course from scratch.",
+              "source_url": "https://www.trainingmagnetwork.com/events/4667"
+            }
+          ],
+          "language": "English",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4667",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4667"
+          ],
+          "start_datetime": "2027-02-03T12:00:00-05:00",
+          "summary": "Dr. Pooja Jaisingh (Digital Learning Nook) conducts live makeovers of real-world eLearning screens, demonstrating how instructional designers can convert text-heavy click-next courses into meaningful learner activities and decision-based interactions without rebuilding from scratch.",
+          "timezone": "America/New_York",
+          "title": "Your Course Is Complete, Correct, and Boring",
+          "topics": [
+            "Instructional Design",
+            "eLearning Interactivity",
+            "Learning Experience Design",
+            "Course Redesign"
+          ]
+        },
+        "sha256": "bfae87bf13f116846d5d05aa594bfbecd06c9faeb059c9d462948a6b24cf9e74"
+      }
+    ],
+    "summary": "Dr. Pooja Jaisingh (Digital Learning Nook) conducts live makeovers of real-world eLearning screens, demonstrating how instructional designers can convert text-heavy click-next courses into meaningful learner activities and decision-based interactions without rebuilding from scratch.",
+    "timezone": "America/New_York",
+    "title": "Your Course Is Complete, Correct, and Boring",
+    "topics": [
+      "Instructional Design",
+      "eLearning Interactivity",
+      "Learning Experience Design",
+      "Course Redesign"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
       "performance consultants",
       "L&D practitioners",
       "facilitators",
@@ -980,6 +1194,113 @@
       "organizational agility"
     ],
     "updated_at": "2026-12-15T13:07:15Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "Team Coaches",
+      "Internal Corporate Coaches",
+      "Leadership and Organizational Development Practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-11-16T09:30:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_285ed0af7c8342fb",
+    "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939&group=",
+    "evidence": [
+      {
+        "claim": "Title, date, EST/GMT schedule, duration, and virtual Zoom format",
+        "excerpt": "Team Coach Round Table ... When: 16th November 2027 08:30 EST | 13:30 GMT | 14:30 CET ... Where: Virtual - Zoom (60-minutes)",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939&group="
+      },
+      {
+        "claim": "Peer-led team coaching scope, CPD certificate, and member/non-member pricing",
+        "excerpt": "This is an interactive, peer-led session where active team coaches can bring their experiences, questions and challenges ... Price AC Member: Complimentary Non-Member: £30.00* + VAT if applicable",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939&group="
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Association for Coaching",
+    "organizer_url": "https://www.associationforcoaching.com",
+    "price_type": "paid",
+    "registration_aliases": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939"
+    ],
+    "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939",
+    "roundup_week": "2027/RW46_2027-11-14_to_2027-11-20",
+    "source_urls": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939&group="
+    ],
+    "start_datetime": "2027-11-16T08:30:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Team Coaches",
+            "Internal Corporate Coaches",
+            "Leadership and Organizational Development Practitioners"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-11-16T09:30:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939&group=",
+          "evidence": [
+            {
+              "claim": "Title, date, EST/GMT schedule, duration, and virtual Zoom format",
+              "excerpt": "Team Coach Round Table ... When: 16th November 2027 08:30 EST | 13:30 GMT | 14:30 CET ... Where: Virtual - Zoom (60-minutes)",
+              "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939&group="
+            },
+            {
+              "claim": "Peer-led team coaching scope, CPD certificate, and member/non-member pricing",
+              "excerpt": "This is an interactive, peer-led session where active team coaches can bring their experiences, questions and challenges ... Price AC Member: Complimentary Non-Member: £30.00* + VAT if applicable",
+              "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939&group="
+            }
+          ],
+          "language": "English",
+          "organizer": "Association for Coaching",
+          "organizer_url": "https://www.associationforcoaching.com",
+          "price_type": "paid",
+          "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939&group=",
+          "source_urls": [
+            "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107939&group="
+          ],
+          "start_datetime": "2027-11-16T08:30:00-05:00",
+          "summary": "Hosted by Christina Wyatt, this 60-minute peer-led Association for Coaching Zoom roundtable brings active team coaches together to share practical insights on hybrid and remote team dynamics, navigating resistance, strengthening team alignment, and emerging trends in team coaching. Qualifies for a CPD certificate.",
+          "timezone": "America/New_York",
+          "title": "Team Coach Round Table",
+          "topics": [
+            "Team Coaching",
+            "Hybrid and Remote Team Dynamics",
+            "Organizational Alignment",
+            "Continuing Professional Development"
+          ]
+        },
+        "sha256": "2d3f41e89b4157607e62c603355a311bac6f9236f0526eb40d1ff3dd1bfb77b8"
+      }
+    ],
+    "summary": "Hosted by Christina Wyatt, this 60-minute peer-led Association for Coaching Zoom roundtable brings active team coaches together to share practical insights on hybrid and remote team dynamics, navigating resistance, strengthening team alignment, and emerging trends in team coaching. Qualifies for a CPD certificate.",
+    "timezone": "America/New_York",
+    "title": "Team Coach Round Table",
+    "topics": [
+      "Team Coaching",
+      "Hybrid and Remote Team Dynamics",
+      "Organizational Alignment",
+      "Continuing Professional Development"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
     "verification_status": "pending"
   },
   {
@@ -1535,6 +1856,113 @@
   },
   {
     "audience": [
+      "Learning and Development Leaders",
+      "HR and Onboarding Practitioners",
+      "Talent Development Professionals"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": null,
+    "event_format": "virtual",
+    "event_id": "evt_3c5447e90a7258d0",
+    "event_url": "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace",
+    "evidence": [
+      {
+        "claim": "Title, date, Eastern Time start, and live registration",
+        "excerpt": "Onboarding in 2027: Beating the Forgetting Curve in an AI-Powered Workplace January 26, 2027 12:00 PM ET Register Now",
+        "source_url": "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace"
+      },
+      {
+        "claim": "Learning retention, forgetting curve, AI onboarding scope, and SHRM PDC credit",
+        "excerpt": "Research on the forgetting curve has shown for more than a century how quickly new information can fade without reinforcement, context and use. ... A practical definition of good onboarding, grounded in how people actually retain and apply what they learn ... SHRM certification has approved this webinar for 1 PDC",
+        "source_url": "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "SHRM",
+    "organizer_url": "https://www.shrm.org",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace"
+    ],
+    "registration_url": "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace",
+    "roundup_week": "2027/RW04_2027-01-24_to_2027-01-30",
+    "source_urls": [
+      "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace"
+    ],
+    "start_datetime": "2027-01-26T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Learning and Development Leaders",
+            "HR and Onboarding Practitioners",
+            "Talent Development Professionals"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": null,
+          "event_format": "virtual",
+          "event_url": "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace",
+          "evidence": [
+            {
+              "claim": "Title, date, Eastern Time start, and live registration",
+              "excerpt": "Onboarding in 2027: Beating the Forgetting Curve in an AI-Powered Workplace January 26, 2027 12:00 PM ET Register Now",
+              "source_url": "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace"
+            },
+            {
+              "claim": "Learning retention, forgetting curve, AI onboarding scope, and SHRM PDC credit",
+              "excerpt": "Research on the forgetting curve has shown for more than a century how quickly new information can fade without reinforcement, context and use. ... A practical definition of good onboarding, grounded in how people actually retain and apply what they learn ... SHRM certification has approved this webinar for 1 PDC",
+              "source_url": "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace"
+            }
+          ],
+          "language": "English",
+          "organizer": "SHRM",
+          "organizer_url": "https://www.shrm.org",
+          "price_type": "unknown",
+          "registration_url": "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace",
+          "source_urls": [
+            "https://www.shrm.org/events-education/education/webinars/onboarding-in-2027-beating-the-forgetting-curve-in-an-ai-powered-workplace"
+          ],
+          "start_datetime": "2027-01-26T12:00:00-05:00",
+          "summary": "Lilith Christiansen (HumanGenuity) and Kelly Carmody (Cornerstone Learn) examine how to design onboarding that overcomes the forgetting curve through reinforcement, context, and Everboarding across role transitions, clarifying what AI can automate and where human judgment and relationships remain essential. Approved for 1 SHRM PDC.",
+          "timezone": "America/New_York",
+          "title": "Onboarding in 2027: Beating the Forgetting Curve in an AI-Powered Workplace",
+          "topics": [
+            "Employee Onboarding and Everboarding",
+            "Learning Science and the Forgetting Curve",
+            "AI in Workplace Learning",
+            "Learning Retention and Transfer"
+          ]
+        },
+        "sha256": "16347ed9f7dc8a706fae51bafa26b4e0da85a23e91c597375ed8f239b90b9737"
+      }
+    ],
+    "summary": "Lilith Christiansen (HumanGenuity) and Kelly Carmody (Cornerstone Learn) examine how to design onboarding that overcomes the forgetting curve through reinforcement, context, and Everboarding across role transitions, clarifying what AI can automate and where human judgment and relationships remain essential. Approved for 1 SHRM PDC.",
+    "timezone": "America/New_York",
+    "title": "Onboarding in 2027: Beating the Forgetting Curve in an AI-Powered Workplace",
+    "topics": [
+      "Employee Onboarding and Everboarding",
+      "Learning Science and the Forgetting Curve",
+      "AI in Workplace Learning",
+      "Learning Retention and Transfer"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
       "L&D leaders",
       "learning technology buyers",
       "instructional designers",
@@ -1751,6 +2179,224 @@
       "culture"
     ],
     "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "Customer Education Leaders",
+      "L&D Technology Managers",
+      "LMS Administrators",
+      "Instructional Designers"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-27T15:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_4badf97c4a828687",
+    "event_url": "https://www.trainingmagnetwork.com/events/4693",
+    "evidence": [
+      {
+        "claim": "Title, date, time, duration, and free admission",
+        "excerpt": "From AI Discovery to Product Adoption: Turn Your Customer Education Into a Driver of Product Discovery, Adoption, and Growth ... Date and Time Wed, Jan 27, 2027 at 11AM Pacific / 2PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4693"
+      },
+      {
+        "claim": "Customer education and AI discoverability scope",
+        "excerpt": "Join this webinar, as we explore: AI discoverability, and the role customer education content plays in it Adobe Learning Manager powering your AI discovery and customer training needs with On-brand Academies",
+        "source_url": "https://www.trainingmagnetwork.com/events/4693"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4693"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4693",
+    "roundup_week": "2027/RW04_2027-01-24_to_2027-01-30",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4693"
+    ],
+    "start_datetime": "2027-01-27T14:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Customer Education Leaders",
+            "L&D Technology Managers",
+            "LMS Administrators",
+            "Instructional Designers"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-27T15:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4693",
+          "evidence": [
+            {
+              "claim": "Title, date, time, duration, and free admission",
+              "excerpt": "From AI Discovery to Product Adoption: Turn Your Customer Education Into a Driver of Product Discovery, Adoption, and Growth ... Date and Time Wed, Jan 27, 2027 at 11AM Pacific / 2PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4693"
+            },
+            {
+              "claim": "Customer education and AI discoverability scope",
+              "excerpt": "Join this webinar, as we explore: AI discoverability, and the role customer education content plays in it Adobe Learning Manager powering your AI discovery and customer training needs with On-brand Academies",
+              "source_url": "https://www.trainingmagnetwork.com/events/4693"
+            }
+          ],
+          "language": "English",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4693",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4693"
+          ],
+          "start_datetime": "2027-01-27T14:00:00-05:00",
+          "summary": "Justin Seeley (Adobe) explores how customer education teams can make verified courses, learning paths, and certifications discoverable inside AI tools and AI search summaries via on-brand customer academies, including MCP Server and AEO/GEO approaches to accelerate product adoption.",
+          "timezone": "America/New_York",
+          "title": "From AI Discovery to Product Adoption: Turn Your Customer Education Into a Driver of Product Discovery, Adoption, and Growth",
+          "topics": [
+            "Customer Education",
+            "AI Discoverability and Grounded Learning Content",
+            "Learning Management Systems",
+            "Learning Technology Strategy"
+          ]
+        },
+        "sha256": "45ed66352870209bcf9a6edc2af46842ba49960fc0a3b73e04632219cac6562b"
+      }
+    ],
+    "summary": "Justin Seeley (Adobe) explores how customer education teams can make verified courses, learning paths, and certifications discoverable inside AI tools and AI search summaries via on-brand customer academies, including MCP Server and AEO/GEO approaches to accelerate product adoption.",
+    "timezone": "America/New_York",
+    "title": "From AI Discovery to Product Adoption: Turn Your Customer Education Into a Driver of Product Discovery, Adoption, and Growth",
+    "topics": [
+      "Customer Education",
+      "AI Discoverability and Grounded Learning Content",
+      "Learning Management Systems",
+      "Learning Technology Strategy"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "People Leaders and Managers",
+      "Leadership Development Practitioners",
+      "Talent Management Professionals",
+      "Change Management Practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-20T15:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_4c3849d9228170d5",
+    "event_url": "https://www.trainingmagnetwork.com/events/4695",
+    "evidence": [
+      {
+        "claim": "Title, date, time, duration, and free admission",
+        "excerpt": "The New Model to Help Leaders Thrive Through Constant Change ... Date and Time Wed, Jan 20, 2027 at 11AM Pacific / 2PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4695"
+      },
+      {
+        "claim": "Change leadership framework and learning takeaways",
+        "excerpt": "They use a simple operating system for change which every leader can learn: understand resistance, help teams mourn what is ending, build new capabilities, then innovate. Key learning takeaways include how to: Mourn before you move. Use the unique CARE process",
+        "source_url": "https://www.trainingmagnetwork.com/events/4695"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4695"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4695",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4695"
+    ],
+    "start_datetime": "2027-01-20T14:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "People Leaders and Managers",
+            "Leadership Development Practitioners",
+            "Talent Management Professionals",
+            "Change Management Practitioners"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-20T15:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4695",
+          "evidence": [
+            {
+              "claim": "Title, date, time, duration, and free admission",
+              "excerpt": "The New Model to Help Leaders Thrive Through Constant Change ... Date and Time Wed, Jan 20, 2027 at 11AM Pacific / 2PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4695"
+            },
+            {
+              "claim": "Change leadership framework and learning takeaways",
+              "excerpt": "They use a simple operating system for change which every leader can learn: understand resistance, help teams mourn what is ending, build new capabilities, then innovate. Key learning takeaways include how to: Mourn before you move. Use the unique CARE process",
+              "source_url": "https://www.trainingmagnetwork.com/events/4695"
+            }
+          ],
+          "language": "English",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4695",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4695"
+          ],
+          "start_datetime": "2027-01-20T14:00:00-05:00",
+          "summary": "Jared Jones of Lone Rock Consulting introduces a practical leadership operating system for continuous disruption, covering the CARE process to address change resistance, intentional adaptation routines, and building team capability to innovate through AI and market volatility.",
+          "timezone": "America/New_York",
+          "title": "The New Model to Help Leaders Thrive Through Constant Change",
+          "topics": [
+            "Change Leadership",
+            "Leadership Development",
+            "Employee Engagement",
+            "Organizational Resilience"
+          ]
+        },
+        "sha256": "d6cf0497ec49046dbcf03031bf02f3ab75a21e972c7b76cc030adba24d1b5aba"
+      }
+    ],
+    "summary": "Jared Jones of Lone Rock Consulting introduces a practical leadership operating system for continuous disruption, covering the CARE process to address change resistance, intentional adaptation routines, and building team capability to innovate through AI and market volatility.",
+    "timezone": "America/New_York",
+    "title": "The New Model to Help Leaders Thrive Through Constant Change",
+    "topics": [
+      "Change Leadership",
+      "Leadership Development",
+      "Employee Engagement",
+      "Organizational Resilience"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
     "verification_status": "pending"
   },
   {
@@ -3079,6 +3725,115 @@
   },
   {
     "audience": [
+      "eLearning Developers",
+      "Instructional Designers",
+      "Technical Trainers",
+      "L&D Media Producers"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-28T16:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_857702bf0b5289a6",
+    "event_url": "https://www.trainingmagnetwork.com/events/4696",
+    "evidence": [
+      {
+        "claim": "Title, date, time, duration, and free admission",
+        "excerpt": "Lights, Camera, Cursor! Make Your Mouse Cursor the Star of Your Camtasia Tutorials ... Date and Time Thu, Jan 28, 2027 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4696"
+      },
+      {
+        "claim": "Instructional video and screencast production scope",
+        "excerpt": "In this webinar, we'll show you how to put your mouse cursor in the spotlight with TechSmith Camtasia. Discover how the .trec recording format captures valuable mouse data during recording ... making your screencasts and software tutorials more engaging and effective.",
+        "source_url": "https://www.trainingmagnetwork.com/events/4696"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4696"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4696",
+    "roundup_week": "2027/RW04_2027-01-24_to_2027-01-30",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4696"
+    ],
+    "start_datetime": "2027-01-28T15:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "eLearning Developers",
+            "Instructional Designers",
+            "Technical Trainers",
+            "L&D Media Producers"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-28T16:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4696",
+          "evidence": [
+            {
+              "claim": "Title, date, time, duration, and free admission",
+              "excerpt": "Lights, Camera, Cursor! Make Your Mouse Cursor the Star of Your Camtasia Tutorials ... Date and Time Thu, Jan 28, 2027 at 12PM Pacific / 3PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4696"
+            },
+            {
+              "claim": "Instructional video and screencast production scope",
+              "excerpt": "In this webinar, we'll show you how to put your mouse cursor in the spotlight with TechSmith Camtasia. Discover how the .trec recording format captures valuable mouse data during recording ... making your screencasts and software tutorials more engaging and effective.",
+              "source_url": "https://www.trainingmagnetwork.com/events/4696"
+            }
+          ],
+          "language": "English",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4696",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4696"
+          ],
+          "start_datetime": "2027-01-28T15:00:00-05:00",
+          "summary": "eLearning developer Damien Bruyndonckx demonstrates screencast and software tutorial production techniques in TechSmith Camtasia, covering .trec mouse data capture, cursor customization, post-production path editing, click effects, and Cursor Path Creator animations for clearer instructional videos.",
+          "timezone": "America/New_York",
+          "title": "Lights, Camera, Cursor! Make Your Mouse Cursor the Star of Your Camtasia Tutorials",
+          "topics": [
+            "Instructional Video Production",
+            "Software Tutorial Design",
+            "eLearning Authoring Tools",
+            "Camtasia"
+          ]
+        },
+        "sha256": "aa8ea9a6b960d949e241b6a15de10906fd854467451a7122611e847f70feafeb"
+      }
+    ],
+    "summary": "eLearning developer Damien Bruyndonckx demonstrates screencast and software tutorial production techniques in TechSmith Camtasia, covering .trec mouse data capture, cursor customization, post-production path editing, click effects, and Cursor Path Creator animations for clearer instructional videos.",
+    "timezone": "America/New_York",
+    "title": "Lights, Camera, Cursor! Make Your Mouse Cursor the Star of Your Camtasia Tutorials",
+    "topics": [
+      "Instructional Video Production",
+      "Software Tutorial Design",
+      "eLearning Authoring Tools",
+      "Camtasia"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
       "L&D leaders",
       "performance improvement practitioners",
       "training managers"
@@ -3418,6 +4173,222 @@
   },
   {
     "audience": [
+      "CHROs and HR Leaders",
+      "Learning and Development Leaders",
+      "Workforce Agility and Talent Leaders",
+      "People Managers"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-21T10:30:00+08:00",
+    "event_format": "virtual",
+    "event_id": "evt_936a2d6ceb7b6bd2",
+    "event_url": "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now",
+    "evidence": [
+      {
+        "claim": "Title, date, Singapore Time schedule, and webcast registration",
+        "excerpt": "SPECIAL WEBCASTS Navigating APAC : Beyond AI Adoption - How Organizations Are Preparing Their Workforce and Redesigning Work January 21, 2027 09:30 AM - 10:30 AM Singapore (SGT) Register",
+        "source_url": "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now"
+      },
+      {
+        "claim": "AI workforce readiness and work redesign scope",
+        "excerpt": "Building an AI-ready workforce requires more than new tools and basic training. It means rethinking how work is designed, developing role-specific skills, and equipping leaders and managers to support their teams.",
+        "source_url": "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "The Conference Board",
+    "organizer_url": "https://www.conference-board.org",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now"
+    ],
+    "registration_url": "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
+    "source_urls": [
+      "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now"
+    ],
+    "start_datetime": "2027-01-21T09:30:00+08:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "CHROs and HR Leaders",
+            "Learning and Development Leaders",
+            "Workforce Agility and Talent Leaders",
+            "People Managers"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-21T10:30:00+08:00",
+          "event_format": "virtual",
+          "event_url": "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now",
+          "evidence": [
+            {
+              "claim": "Title, date, Singapore Time schedule, and webcast registration",
+              "excerpt": "SPECIAL WEBCASTS Navigating APAC : Beyond AI Adoption - How Organizations Are Preparing Their Workforce and Redesigning Work January 21, 2027 09:30 AM - 10:30 AM Singapore (SGT) Register",
+              "source_url": "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now"
+            },
+            {
+              "claim": "AI workforce readiness and work redesign scope",
+              "excerpt": "Building an AI-ready workforce requires more than new tools and basic training. It means rethinking how work is designed, developing role-specific skills, and equipping leaders and managers to support their teams.",
+              "source_url": "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now"
+            }
+          ],
+          "language": "English",
+          "organizer": "The Conference Board",
+          "organizer_url": "https://www.conference-board.org",
+          "price_type": "unknown",
+          "registration_url": "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now",
+          "source_urls": [
+            "https://www.conference-board.org/webcast/specials/ready-for-ai-future-proof-your-workforce-now"
+          ],
+          "start_datetime": "2027-01-21T09:30:00+08:00",
+          "summary": "HR, talent, and workforce agility leaders from The Conference Board, Societe Generale, OCBC, and Cigna International Health discuss how APAC organizations are moving beyond basic AI tools to redesign work, develop role-specific capabilities, equip managers, and tie AI workforce development to business outcomes.",
+          "timezone": "Asia/Singapore",
+          "title": "Navigating APAC : Beyond AI Adoption - How Organizations Are Preparing Their Workforce and Redesigning Work",
+          "topics": [
+            "AI Workforce Readiness",
+            "Work Redesign",
+            "Role-Specific Upskilling",
+            "Leadership and Manager Enablement"
+          ]
+        },
+        "sha256": "50e2d80bf79dfbd810e2f0caa99528f2abf986bb8a8193a2a0d963711f080670"
+      }
+    ],
+    "summary": "HR, talent, and workforce agility leaders from The Conference Board, Societe Generale, OCBC, and Cigna International Health discuss how APAC organizations are moving beyond basic AI tools to redesign work, develop role-specific capabilities, equip managers, and tie AI workforce development to business outcomes.",
+    "timezone": "Asia/Singapore",
+    "title": "Navigating APAC : Beyond AI Adoption - How Organizations Are Preparing Their Workforce and Redesigning Work",
+    "topics": [
+      "AI Workforce Readiness",
+      "Work Redesign",
+      "Role-Specific Upskilling",
+      "Leadership and Manager Enablement"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "Talent Management Leaders",
+      "HR and Total Rewards Leaders",
+      "Workforce Planning and L&D Leaders"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-02-02T16:00:00+01:00",
+    "event_format": "virtual",
+    "event_id": "evt_9bf30a0193487965",
+    "event_url": "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition",
+    "evidence": [
+      {
+        "claim": "Title, date, Europe/Brussels CET schedule, and live webcast registration",
+        "excerpt": "The Totally Reward Series- The Talent Mobility Edition ... February 02, 2027 03:00 PM - 04:00 PM Europe/Brussels (CET) Register",
+        "source_url": "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition"
+      },
+      {
+        "claim": "Skills identification, talent planning, and internal career mobility scope",
+        "excerpt": "Join this live edition of the Totally Reward webcast series ... Explore how can organisations identify the skills their business needs and connect talent planning with reward and mobility decisions. ... encourage internal career moves.",
+        "source_url": "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "The Conference Board",
+    "organizer_url": "https://www.conference-board.org",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition"
+    ],
+    "registration_url": "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition",
+    "roundup_week": "2027/RW05_2027-01-31_to_2027-02-06",
+    "source_urls": [
+      "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition"
+    ],
+    "start_datetime": "2027-02-02T15:00:00+01:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Talent Management Leaders",
+            "HR and Total Rewards Leaders",
+            "Workforce Planning and L&D Leaders"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-02-02T16:00:00+01:00",
+          "event_format": "virtual",
+          "event_url": "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition",
+          "evidence": [
+            {
+              "claim": "Title, date, Europe/Brussels CET schedule, and live webcast registration",
+              "excerpt": "The Totally Reward Series- The Talent Mobility Edition ... February 02, 2027 03:00 PM - 04:00 PM Europe/Brussels (CET) Register",
+              "source_url": "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition"
+            },
+            {
+              "claim": "Skills identification, talent planning, and internal career mobility scope",
+              "excerpt": "Join this live edition of the Totally Reward webcast series ... Explore how can organisations identify the skills their business needs and connect talent planning with reward and mobility decisions. ... encourage internal career moves.",
+              "source_url": "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition"
+            }
+          ],
+          "language": "English",
+          "organizer": "The Conference Board",
+          "organizer_url": "https://www.conference-board.org",
+          "price_type": "unknown",
+          "registration_url": "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition",
+          "source_urls": [
+            "https://www.conference-board.org/webcast/totally-reward-webcast-series/talent-mobility-edition"
+          ],
+          "start_datetime": "2027-02-02T15:00:00+01:00",
+          "summary": "Speakers from Deloitte and The Conference Board explore how organizations break down silos between talent planning, skills identification, total rewards, and internal/global mobility to attract scarce capabilities, retain key talent, and enable internal career moves.",
+          "timezone": "Europe/Brussels",
+          "title": "The Totally Reward Series- The Talent Mobility Edition",
+          "topics": [
+            "Talent Mobility and Internal Career Paths",
+            "Workforce Skills Planning",
+            "Talent Retention",
+            "Human Capital Strategy"
+          ]
+        },
+        "sha256": "37fc0bee7fd88c6ed5d7cd5b0c4b3a46094c09d5ae0a5c1ddbfe5a7886c2b4e8"
+      }
+    ],
+    "summary": "Speakers from Deloitte and The Conference Board explore how organizations break down silos between talent planning, skills identification, total rewards, and internal/global mobility to attract scarce capabilities, retain key talent, and enable internal career moves.",
+    "timezone": "Europe/Brussels",
+    "title": "The Totally Reward Series- The Talent Mobility Edition",
+    "topics": [
+      "Talent Mobility and Internal Career Paths",
+      "Workforce Skills Planning",
+      "Talent Retention",
+      "Human Capital Strategy"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
       "HR leaders",
       "L&D leaders",
       "people operations professionals",
@@ -3523,6 +4494,111 @@
       "2027 HR trends"
     ],
     "updated_at": "2026-12-15T13:07:15Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "Trainers and Facilitators",
+      "Instructional Designers",
+      "L&D Professionals"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-19T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_a51cd23622b9f2b9",
+    "event_url": "https://www.trainingmagnetwork.com/events/4697",
+    "evidence": [
+      {
+        "claim": "Title, date, time, duration, and free admission",
+        "excerpt": "Cut the Clutter: 6 Ways to Make Slides More Visual ... Date and Time Tue, Jan 19, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4697"
+      },
+      {
+        "claim": "Visual slide design and live makeover scope",
+        "excerpt": "In this practical session, you'll learn six simple techniques to transform text-heavy content into clear, compelling, professional slides that tell a story. Watch Mike transform real-world slides before your eyes",
+        "source_url": "https://www.trainingmagnetwork.com/events/4697"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4697"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4697",
+    "roundup_week": "2027/RW03_2027-01-17_to_2027-01-23",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4697"
+    ],
+    "start_datetime": "2027-01-19T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Trainers and Facilitators",
+            "Instructional Designers",
+            "L&D Professionals"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-19T13:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4697",
+          "evidence": [
+            {
+              "claim": "Title, date, time, duration, and free admission",
+              "excerpt": "Cut the Clutter: 6 Ways to Make Slides More Visual ... Date and Time Tue, Jan 19, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4697"
+            },
+            {
+              "claim": "Visual slide design and live makeover scope",
+              "excerpt": "In this practical session, you'll learn six simple techniques to transform text-heavy content into clear, compelling, professional slides that tell a story. Watch Mike transform real-world slides before your eyes",
+              "source_url": "https://www.trainingmagnetwork.com/events/4697"
+            }
+          ],
+          "language": "English",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4697",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4697"
+          ],
+          "start_datetime": "2027-01-19T12:00:00-05:00",
+          "summary": "Presentation expert Mike Parkinson demonstrates six practical techniques for transforming text-heavy training decks into clear, visual slides through live real-world slide makeovers that improve comprehension, recall, and delivery.",
+          "timezone": "America/New_York",
+          "title": "Cut the Clutter: 6 Ways to Make Slides More Visual",
+          "topics": [
+            "Visual Presentation Design",
+            "Instructional Delivery",
+            "Learner Comprehension and Retention"
+          ]
+        },
+        "sha256": "53fe1381fc69db8c5d15aea5241e35e81bec96ebf7f522cfa7c4867b9d0d6181"
+      }
+    ],
+    "summary": "Presentation expert Mike Parkinson demonstrates six practical techniques for transforming text-heavy training decks into clear, visual slides through live real-world slide makeovers that improve comprehension, recall, and delivery.",
+    "timezone": "America/New_York",
+    "title": "Cut the Clutter: 6 Ways to Make Slides More Visual",
+    "topics": [
+      "Visual Presentation Design",
+      "Instructional Delivery",
+      "Learner Comprehension and Retention"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
     "verification_status": "pending"
   },
   {
@@ -3634,6 +4710,222 @@
       "workplace culture"
     ],
     "updated_at": "2026-12-15T13:07:15Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "L&D Leaders and Training Managers",
+      "AI Enablement and Digital Workplace Teams",
+      "Instructional Designers",
+      "HR and Internal Communications Leaders"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": null,
+    "event_format": "virtual",
+    "event_id": "evt_acb82ecb2626b33b",
+    "event_url": "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training/",
+    "evidence": [
+      {
+        "claim": "Title, date, Eastern Time start, and webinar registration",
+        "excerpt": "How iRhythm Is Accelerating Microsoft Copilot Adoption Through Training Sponsored by Get Control 23 Feb 2027 1:00 pm ET Reserve Your Spot",
+        "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training/"
+      },
+      {
+        "claim": "Case study scope on behavior-focused AI training and measurement",
+        "excerpt": "Join Mike Song, CEO of Get Control, and Max Gigliotti of iRhythm for a candid case study of the six-session Copilot Accelerator Program. ... Design behavior-focused Copilot training using job-relevant workflows, spaced practice, leadership reinforcement and employee feedback.",
+        "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training/"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Training Industry, Inc.",
+    "organizer_url": "https://trainingindustry.com",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training"
+    ],
+    "registration_url": "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training",
+    "roundup_week": "2027/RW08_2027-02-21_to_2027-02-27",
+    "source_urls": [
+      "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training/"
+    ],
+    "start_datetime": "2027-02-23T13:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "L&D Leaders and Training Managers",
+            "AI Enablement and Digital Workplace Teams",
+            "Instructional Designers",
+            "HR and Internal Communications Leaders"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": null,
+          "event_format": "virtual",
+          "event_url": "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training/",
+          "evidence": [
+            {
+              "claim": "Title, date, Eastern Time start, and webinar registration",
+              "excerpt": "How iRhythm Is Accelerating Microsoft Copilot Adoption Through Training Sponsored by Get Control 23 Feb 2027 1:00 pm ET Reserve Your Spot",
+              "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training/"
+            },
+            {
+              "claim": "Case study scope on behavior-focused AI training and measurement",
+              "excerpt": "Join Mike Song, CEO of Get Control, and Max Gigliotti of iRhythm for a candid case study of the six-session Copilot Accelerator Program. ... Design behavior-focused Copilot training using job-relevant workflows, spaced practice, leadership reinforcement and employee feedback.",
+              "source_url": "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training/"
+            }
+          ],
+          "language": "English",
+          "organizer": "Training Industry, Inc.",
+          "organizer_url": "https://trainingindustry.com",
+          "price_type": "unknown",
+          "registration_url": "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training/",
+          "source_urls": [
+            "https://trainingindustry.com/webinar/artificial-intelligence/how-irhythm-is-accelerating-microsoft-copilot-adoption-through-training/"
+          ],
+          "start_datetime": "2027-02-23T13:00:00-05:00",
+          "summary": "Mike Song (Get Control) and Max Gigliotti (iRhythm Technologies) present a case study of iRhythm's six-session Copilot Accelerator Program, showing how behavior-focused training, spaced practice, leadership reinforcement, and the TASC and CRIT prompt mental models move enterprise AI adoption beyond technical access to daily workflow habits.",
+          "timezone": "America/New_York",
+          "title": "How iRhythm Is Accelerating Microsoft Copilot Adoption Through Training",
+          "topics": [
+            "Enterprise AI Adoption and Training",
+            "Microsoft Copilot Enablement",
+            "Behavior-Focused Learning Design",
+            "Spaced Practice and Learning Measurement"
+          ]
+        },
+        "sha256": "a6de1ed3f3ba1e08da7568814436e7a670311db09d857a5e0e6ee137753a9308"
+      }
+    ],
+    "summary": "Mike Song (Get Control) and Max Gigliotti (iRhythm Technologies) present a case study of iRhythm's six-session Copilot Accelerator Program, showing how behavior-focused training, spaced practice, leadership reinforcement, and the TASC and CRIT prompt mental models move enterprise AI adoption beyond technical access to daily workflow habits.",
+    "timezone": "America/New_York",
+    "title": "How iRhythm Is Accelerating Microsoft Copilot Adoption Through Training",
+    "topics": [
+      "Enterprise AI Adoption and Training",
+      "Microsoft Copilot Enablement",
+      "Behavior-Focused Learning Design",
+      "Spaced Practice and Learning Measurement"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "Internal Corporate Coaches",
+      "Executive and Leadership Coaches",
+      "Learning and Development Practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-07T14:00:00+00:00",
+    "event_format": "virtual",
+    "event_id": "evt_b0ae226ede75ca09",
+    "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282",
+    "evidence": [
+      {
+        "claim": "Title, date, GMT schedule, and online Zoom format",
+        "excerpt": "Envisioning your Coaching Practice in 2027 ... When: Thursday, 7th January 2027 12:30–2:00 PM GMT Where: Online - Event (Zoom link and password will be provided in the registration confirmation email)",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282"
+      },
+      {
+        "claim": "Target audience, CPD certificate, and member/non-member pricing",
+        "excerpt": "This event is applicable to both individual and internal corporate coaches. This 90-minute call will provide a space for structured reflection ... Member Price: Complimentary Non Member Price: €25 EUR / £22 GBP*",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Association for Coaching",
+    "organizer_url": "https://www.associationforcoaching.com",
+    "price_type": "paid",
+    "registration_aliases": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282"
+    ],
+    "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282",
+    "roundup_week": "2027/RW01_2027-01-03_to_2027-01-09",
+    "source_urls": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282"
+    ],
+    "start_datetime": "2027-01-07T12:30:00+00:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Internal Corporate Coaches",
+            "Executive and Leadership Coaches",
+            "Learning and Development Practitioners"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-07T14:00:00+00:00",
+          "event_format": "virtual",
+          "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282",
+          "evidence": [
+            {
+              "claim": "Title, date, GMT schedule, and online Zoom format",
+              "excerpt": "Envisioning your Coaching Practice in 2027 ... When: Thursday, 7th January 2027 12:30–2:00 PM GMT Where: Online - Event (Zoom link and password will be provided in the registration confirmation email)",
+              "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282"
+            },
+            {
+              "claim": "Target audience, CPD certificate, and member/non-member pricing",
+              "excerpt": "This event is applicable to both individual and internal corporate coaches. This 90-minute call will provide a space for structured reflection ... Member Price: Complimentary Non Member Price: €25 EUR / £22 GBP*",
+              "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282"
+            }
+          ],
+          "language": "English",
+          "organizer": "Association for Coaching",
+          "organizer_url": "https://www.associationforcoaching.com",
+          "price_type": "paid",
+          "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282",
+          "source_urls": [
+            "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2082282"
+          ],
+          "start_datetime": "2027-01-07T12:30:00+00:00",
+          "summary": "Facilitated by Deirdre Lynskey and Eadine Hickey for individual and internal corporate coaches, this 90-minute interactive Zoom session uses reflective questions, visualization, and small-group discussions to align coaching purpose and define actionable 2027 practice goals. Qualifies for an Association for Coaching CPD certificate.",
+          "timezone": "Europe/London",
+          "title": "Envisioning your Coaching Practice in 2027",
+          "topics": [
+            "Coaching Practice Development",
+            "Reflective Practice",
+            "Continuing Professional Development",
+            "Internal Coaching"
+          ]
+        },
+        "sha256": "aa77eead82ccf20b505dc30e25dc4df0c3acc3b7bef572b2ab79f519aa15f65e"
+      }
+    ],
+    "summary": "Facilitated by Deirdre Lynskey and Eadine Hickey for individual and internal corporate coaches, this 90-minute interactive Zoom session uses reflective questions, visualization, and small-group discussions to align coaching purpose and define actionable 2027 practice goals. Qualifies for an Association for Coaching CPD certificate.",
+    "timezone": "Europe/London",
+    "title": "Envisioning your Coaching Practice in 2027",
+    "topics": [
+      "Coaching Practice Development",
+      "Reflective Practice",
+      "Continuing Professional Development",
+      "Internal Coaching"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
     "verification_status": "pending"
   },
   {
@@ -3854,6 +5146,115 @@
       "human capital analytics"
     ],
     "updated_at": "2026-12-15T13:07:15Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "Instructional Designers",
+      "Learning Experience Designers",
+      "L&D Professionals",
+      "Accessibility Specialists"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-06T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_c9f8dd69106a46f2",
+    "event_url": "https://www.trainingmagnetwork.com/events/4690",
+    "evidence": [
+      {
+        "claim": "Title, date, time, duration, and free admission",
+        "excerpt": "Designed for the Edges, Built for Everyone: What AI Makes Possible for Accessible Learning ... Date and Time Wed, Jan 06, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4690"
+      },
+      {
+        "claim": "Accessible learning and AI instructional design scope",
+        "excerpt": "Start with the learners at the edges, neurodivergent learners and people with intellectual disabilities, design for them first, and watch the floor rise for everyone. Josh Penzell walks through real examples from a course he built this year with AI",
+        "source_url": "https://www.trainingmagnetwork.com/events/4690"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4690"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4690",
+    "roundup_week": "2027/RW01_2027-01-03_to_2027-01-09",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4690"
+    ],
+    "start_datetime": "2027-01-06T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Instructional Designers",
+            "Learning Experience Designers",
+            "L&D Professionals",
+            "Accessibility Specialists"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-06T13:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4690",
+          "evidence": [
+            {
+              "claim": "Title, date, time, duration, and free admission",
+              "excerpt": "Designed for the Edges, Built for Everyone: What AI Makes Possible for Accessible Learning ... Date and Time Wed, Jan 06, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4690"
+            },
+            {
+              "claim": "Accessible learning and AI instructional design scope",
+              "excerpt": "Start with the learners at the edges, neurodivergent learners and people with intellectual disabilities, design for them first, and watch the floor rise for everyone. Josh Penzell walks through real examples from a course he built this year with AI",
+              "source_url": "https://www.trainingmagnetwork.com/events/4690"
+            }
+          ],
+          "language": "English",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4690",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4690"
+          ],
+          "start_datetime": "2027-01-06T12:00:00-05:00",
+          "summary": "Josh Penzell demonstrates how designing first for neurodivergent learners and people with intellectual disabilities improves learning for all audiences, sharing AI-assisted examples including simplified-text toggles, dyslexia-friendly fonts, right-to-left languages, and adaptive learner feedback loops alongside Section 508 refresh considerations.",
+          "timezone": "America/New_York",
+          "title": "Designed for the Edges, Built for Everyone: What AI Makes Possible for Accessible Learning",
+          "topics": [
+            "Accessible Learning Design",
+            "AI in Instructional Design",
+            "Inclusive Learning Experience Design",
+            "Section 508 Compliance"
+          ]
+        },
+        "sha256": "63ce9c7857ac61678c9cb23fe8ffb95f935d72a8e466d8a80a36e8ed5b1058d0"
+      }
+    ],
+    "summary": "Josh Penzell demonstrates how designing first for neurodivergent learners and people with intellectual disabilities improves learning for all audiences, sharing AI-assisted examples including simplified-text toggles, dyslexia-friendly fonts, right-to-left languages, and adaptive learner feedback loops alongside Section 508 refresh considerations.",
+    "timezone": "America/New_York",
+    "title": "Designed for the Edges, Built for Everyone: What AI Makes Possible for Accessible Learning",
+    "topics": [
+      "Accessible Learning Design",
+      "AI in Instructional Design",
+      "Inclusive Learning Experience Design",
+      "Section 508 Compliance"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
     "verification_status": "pending"
   },
   {
@@ -4635,6 +6036,113 @@
   },
   {
     "audience": [
+      "Team Coaches",
+      "Internal Corporate Coaches",
+      "Leadership and Organizational Development Practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-07-07T09:30:00-04:00",
+    "event_format": "virtual",
+    "event_id": "evt_e31e184090fbfca8",
+    "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936",
+    "evidence": [
+      {
+        "claim": "Title, date, EDT/BST schedule, duration, and virtual Zoom format",
+        "excerpt": "Team Coach Round Table ... When: 7th July 2027 08:30 EDT | 13:30 BST | 14:30 CEST ... Where: Virtual - Zoom (60-minutes)",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936"
+      },
+      {
+        "claim": "Peer-led team coaching scope, CPD certificate, and member/non-member pricing",
+        "excerpt": "This is an interactive, peer-led session where active team coaches can bring their experiences, questions and challenges ... Price AC Member: Complimentary Non-Member: £30.00* + VAT if applicable",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Association for Coaching",
+    "organizer_url": "https://www.associationforcoaching.com",
+    "price_type": "paid",
+    "registration_aliases": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936"
+    ],
+    "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936",
+    "roundup_week": "2027/RW27_2027-07-04_to_2027-07-10",
+    "source_urls": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936"
+    ],
+    "start_datetime": "2027-07-07T08:30:00-04:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "Team Coaches",
+            "Internal Corporate Coaches",
+            "Leadership and Organizational Development Practitioners"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-07-07T09:30:00-04:00",
+          "event_format": "virtual",
+          "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936",
+          "evidence": [
+            {
+              "claim": "Title, date, EDT/BST schedule, duration, and virtual Zoom format",
+              "excerpt": "Team Coach Round Table ... When: 7th July 2027 08:30 EDT | 13:30 BST | 14:30 CEST ... Where: Virtual - Zoom (60-minutes)",
+              "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936"
+            },
+            {
+              "claim": "Peer-led team coaching scope, CPD certificate, and member/non-member pricing",
+              "excerpt": "This is an interactive, peer-led session where active team coaches can bring their experiences, questions and challenges ... Price AC Member: Complimentary Non-Member: £30.00* + VAT if applicable",
+              "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936"
+            }
+          ],
+          "language": "English",
+          "organizer": "Association for Coaching",
+          "organizer_url": "https://www.associationforcoaching.com",
+          "price_type": "paid",
+          "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936",
+          "source_urls": [
+            "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2107936"
+          ],
+          "start_datetime": "2027-07-07T08:30:00-04:00",
+          "summary": "Hosted by Christina Wyatt, this 60-minute peer-led Association for Coaching Zoom roundtable brings active team coaches together to share practical insights on hybrid and remote team dynamics, navigating resistance, strengthening team alignment, and emerging trends in team coaching. Qualifies for a CPD certificate.",
+          "timezone": "America/New_York",
+          "title": "Team Coach Round Table",
+          "topics": [
+            "Team Coaching",
+            "Hybrid and Remote Team Dynamics",
+            "Organizational Alignment",
+            "Continuing Professional Development"
+          ]
+        },
+        "sha256": "fc39c72c5eac69a80f221f72ea515e7636b9af60927ccd5276fb6b9365ec2b7a"
+      }
+    ],
+    "summary": "Hosted by Christina Wyatt, this 60-minute peer-led Association for Coaching Zoom roundtable brings active team coaches together to share practical insights on hybrid and remote team dynamics, navigating resistance, strengthening team alignment, and emerging trends in team coaching. Qualifies for a CPD certificate.",
+    "timezone": "America/New_York",
+    "title": "Team Coach Round Table",
+    "topics": [
+      "Team Coaching",
+      "Hybrid and Remote Team Dynamics",
+      "Organizational Alignment",
+      "Continuing Professional Development"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
       "L&D practitioners",
       "learning evaluators",
       "instructional designers",
@@ -4740,6 +6248,115 @@
       "learning impact"
     ],
     "updated_at": "2026-12-08T16:16:28Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "People Leaders and Executives",
+      "L&D Leaders",
+      "Training Managers",
+      "Leadership Development Practitioners"
+    ],
+    "conflict_flags": [],
+    "cost": 0,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": "2027-01-28T13:00:00-05:00",
+    "event_format": "virtual",
+    "event_id": "evt_ea54f3b3a436f8e6",
+    "event_url": "https://www.trainingmagnetwork.com/events/4675",
+    "evidence": [
+      {
+        "claim": "Title, date, time, duration, and free admission",
+        "excerpt": "How Great Leaders Turn AI Use Into Breakthrough Results ... Date and Time Thu, Jan 28, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+        "source_url": "https://www.trainingmagnetwork.com/events/4675"
+      },
+      {
+        "claim": "AI leadership and workflow redesign learning objectives",
+        "excerpt": "In this webcast, you'll learn how leaders can: Create the Conditions for AI Innovation ... Define a Breakthrough Vision: Direct people, AI tools, and agents towards a measurable outcome worth stretching for. Reimagine the Work",
+        "source_url": "https://www.trainingmagnetwork.com/events/4675"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com",
+    "price_type": "free",
+    "registration_aliases": [
+      "https://www.trainingmagnetwork.com/events/4675"
+    ],
+    "registration_url": "https://www.trainingmagnetwork.com/events/4675",
+    "roundup_week": "2027/RW04_2027-01-24_to_2027-01-30",
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4675"
+    ],
+    "start_datetime": "2027-01-28T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "People Leaders and Executives",
+            "L&D Leaders",
+            "Training Managers",
+            "Leadership Development Practitioners"
+          ],
+          "cost": 0,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": "2027-01-28T13:00:00-05:00",
+          "event_format": "virtual",
+          "event_url": "https://www.trainingmagnetwork.com/events/4675",
+          "evidence": [
+            {
+              "claim": "Title, date, time, duration, and free admission",
+              "excerpt": "How Great Leaders Turn AI Use Into Breakthrough Results ... Date and Time Thu, Jan 28, 2027 at 9AM Pacific / 12PM Eastern Duration 1 Hour Cost $0 (Free)",
+              "source_url": "https://www.trainingmagnetwork.com/events/4675"
+            },
+            {
+              "claim": "AI leadership and workflow redesign learning objectives",
+              "excerpt": "In this webcast, you'll learn how leaders can: Create the Conditions for AI Innovation ... Define a Breakthrough Vision: Direct people, AI tools, and agents towards a measurable outcome worth stretching for. Reimagine the Work",
+              "source_url": "https://www.trainingmagnetwork.com/events/4675"
+            }
+          ],
+          "language": "English",
+          "organizer": "Training Magazine Network",
+          "organizer_url": "https://www.trainingmagnetwork.com",
+          "price_type": "free",
+          "registration_url": "https://www.trainingmagnetwork.com/events/4675",
+          "source_urls": [
+            "https://www.trainingmagnetwork.com/events/4675"
+          ],
+          "start_datetime": "2027-01-28T12:00:00-05:00",
+          "summary": "FranklinCovey Senior Consultant Kwesi Johnson shares how organizational leaders can move beyond basic AI experimentation to measurable transformation by building trust and psychological safety for AI innovation, setting a breakthrough vision, and redesigning workflows for humans and AI agents.",
+          "timezone": "America/New_York",
+          "title": "How Great Leaders Turn AI Use Into Breakthrough Results",
+          "topics": [
+            "AI Leadership",
+            "Workflow Redesign with AI Agents",
+            "Coaching and Leadership",
+            "Organizational Transformation"
+          ]
+        },
+        "sha256": "a53f338d03e23d8f939e9954b2b7426e21b264388fc077d6cdd41731cb595834"
+      }
+    ],
+    "summary": "FranklinCovey Senior Consultant Kwesi Johnson shares how organizational leaders can move beyond basic AI experimentation to measurable transformation by building trust and psychological safety for AI innovation, setting a breakthrough vision, and redesigning workflows for humans and AI agents.",
+    "timezone": "America/New_York",
+    "title": "How Great Leaders Turn AI Use Into Breakthrough Results",
+    "topics": [
+      "AI Leadership",
+      "Workflow Redesign with AI Agents",
+      "Coaching and Leadership",
+      "Organizational Transformation"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
     "verification_status": "pending"
   },
   {
@@ -4960,6 +6577,113 @@
       "learning evaluation"
     ],
     "updated_at": "2026-12-15T13:07:15Z",
+    "verification_status": "pending"
+  },
+  {
+    "audience": [
+      "HR Leaders",
+      "Employee Experience and Engagement Managers",
+      "People and Talent Leaders"
+    ],
+    "conflict_flags": [],
+    "cost": null,
+    "discovered_at": "2026-12-22T13:07:10Z",
+    "discovered_by": [
+      "antigravity"
+    ],
+    "editorial_score": 0,
+    "editorial_status": "pending",
+    "end_datetime": null,
+    "event_format": "virtual",
+    "event_id": "evt_fa4322558f30bd79",
+    "event_url": "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap",
+    "evidence": [
+      {
+        "claim": "Title, date, Eastern Time start, and live registration",
+        "excerpt": "Paying for Benefits Nobody Uses? How to Close the Wellbeing Engagement Gap in 2027 January 12, 2027 12:00 PM ET Register Now",
+        "source_url": "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap"
+      },
+      {
+        "claim": "Wellbeing engagement, evaluation scope, and SHRM PDC approval",
+        "excerpt": "Kate Siano ... shares what separates the programs people use from the ones they forget ... you'll learn where engagement stalls, what to ask vendors before you renew, and which signals show a benefit is working. ... SHRM certification has approved this webinar for 1 PDC",
+        "source_url": "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap"
+      }
+    ],
+    "language": "English",
+    "last_verified_at": null,
+    "organizer": "SHRM",
+    "organizer_url": "https://www.shrm.org",
+    "price_type": "unknown",
+    "registration_aliases": [
+      "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap"
+    ],
+    "registration_url": "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap",
+    "roundup_week": "2027/RW02_2027-01-10_to_2027-01-16",
+    "source_urls": [
+      "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap"
+    ],
+    "start_datetime": "2027-01-12T12:00:00-05:00",
+    "submissions": [
+      {
+        "file": "intake/antigravity/antigravity-2026-12-22.json",
+        "raw": {
+          "audience": [
+            "HR Leaders",
+            "Employee Experience and Engagement Managers",
+            "People and Talent Leaders"
+          ],
+          "cost": null,
+          "discovered_at": "2026-12-22T13:07:10Z",
+          "discovered_by": [
+            "antigravity"
+          ],
+          "end_datetime": null,
+          "event_format": "virtual",
+          "event_url": "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap",
+          "evidence": [
+            {
+              "claim": "Title, date, Eastern Time start, and live registration",
+              "excerpt": "Paying for Benefits Nobody Uses? How to Close the Wellbeing Engagement Gap in 2027 January 12, 2027 12:00 PM ET Register Now",
+              "source_url": "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap"
+            },
+            {
+              "claim": "Wellbeing engagement, evaluation scope, and SHRM PDC approval",
+              "excerpt": "Kate Siano ... shares what separates the programs people use from the ones they forget ... you'll learn where engagement stalls, what to ask vendors before you renew, and which signals show a benefit is working. ... SHRM certification has approved this webinar for 1 PDC",
+              "source_url": "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap"
+            }
+          ],
+          "language": "English",
+          "organizer": "SHRM",
+          "organizer_url": "https://www.shrm.org",
+          "price_type": "unknown",
+          "registration_url": "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap",
+          "source_urls": [
+            "https://www.shrm.org/events-education/education/webinars/paying-for-benefits-nobody-uses-how-to-close-the-wellbeing-engagement-gap"
+          ],
+          "start_datetime": "2027-01-12T12:00:00-05:00",
+          "summary": "Kate Siano explores why employee wellbeing programs stall, how to diagnose friction in employee engagement, what evaluation questions to ask program vendors, and which behavioral signals demonstrate meaningful workforce adoption. Approved for 1 SHRM PDC.",
+          "timezone": "America/New_York",
+          "title": "Paying for Benefits Nobody Uses? How to Close the Wellbeing Engagement Gap in 2027",
+          "topics": [
+            "Employee Engagement",
+            "Workplace Wellbeing Culture",
+            "Program Evaluation and Measurement",
+            "HR Strategy"
+          ]
+        },
+        "sha256": "1e3abaf27b4ff4ec7991d77412a8bc86c9678f95e7ed460c63ff51ae9b1ceed6"
+      }
+    ],
+    "summary": "Kate Siano explores why employee wellbeing programs stall, how to diagnose friction in employee engagement, what evaluation questions to ask program vendors, and which behavioral signals demonstrate meaningful workforce adoption. Approved for 1 SHRM PDC.",
+    "timezone": "America/New_York",
+    "title": "Paying for Benefits Nobody Uses? How to Close the Wellbeing Engagement Gap in 2027",
+    "topics": [
+      "Employee Engagement",
+      "Workplace Wellbeing Culture",
+      "Program Evaluation and Measurement",
+      "HR Strategy"
+    ],
+    "updated_at": "2026-12-22T13:07:10Z",
     "verification_status": "pending"
   },
   {

@@ -13,17 +13,20 @@
       "2026/RW50_2026-12-06_to_2026-12-12": 29,
       "2026/RW51_2026-12-13_to_2026-12-19": 20,
       "2026/RW52_2026-12-20_to_2026-12-26": 6,
-      "2027/RW01_2027-01-03_to_2027-01-09": 7,
-      "2027/RW02_2027-01-10_to_2027-01-16": 16,
-      "2027/RW03_2027-01-17_to_2027-01-23": 12,
-      "2027/RW04_2027-01-24_to_2027-01-30": 5,
-      "2027/RW05_2027-01-31_to_2027-02-06": 2,
+      "2026/RW53_2026-12-27_to_2027-01-02": 4,
+      "2027/RW01_2027-01-03_to_2027-01-09": 9,
+      "2027/RW02_2027-01-10_to_2027-01-16": 17,
+      "2027/RW03_2027-01-17_to_2027-01-23": 15,
+      "2027/RW04_2027-01-24_to_2027-01-30": 9,
+      "2027/RW05_2027-01-31_to_2027-02-06": 4,
       "2027/RW06_2027-02-07_to_2027-02-13": 2,
       "2027/RW07_2027-02-14_to_2027-02-20": 1,
-      "2027/RW08_2027-02-21_to_2027-02-27": 1,
+      "2027/RW08_2027-02-21_to_2027-02-27": 3,
       "2027/RW09_2027-02-28_to_2027-03-06": 1,
       "2027/RW10_2027-03-07_to_2027-03-13": 1,
-      "2027/RW11_2027-03-14_to_2027-03-20": 1
+      "2027/RW11_2027-03-14_to_2027-03-20": 1,
+      "2027/RW27_2027-07-04_to_2027-07-10": 1,
+      "2027/RW46_2027-11-14_to_2027-11-20": 1
     },
     "events_with_conflict_flags": {
       "evt_1b02f4289e55abe4": [
@@ -55,51 +58,48 @@
         "summary"
       ]
     },
-    "future_events": 49,
+    "future_events": 65,
     "new_canonical_events": [
-      "evt_09657fff5729d483",
-      "evt_19802fbaaf430fb3",
-      "evt_22a3ff9377aa522b",
-      "evt_2fc27baaa504c94a",
-      "evt_32d1669088c4070e",
-      "evt_331f45144aa69111",
-      "evt_34de77a0a0a4e6bd",
-      "evt_52eed8f70e0c7f9f",
-      "evt_72b7d0212016ec73",
-      "evt_7ab8a172492baa7e",
-      "evt_7f6b3daa0ba7acad",
-      "evt_84e3abadbc1b37b9",
-      "evt_9266887c0bf19de4",
-      "evt_9899be74c7747d46",
-      "evt_9f90f48c3bc65a1a",
-      "evt_a733b009058e486a",
-      "evt_be0e475a86b87fda",
-      "evt_c4b0139335ac20b8",
-      "evt_d1e13f5b41458f72",
-      "evt_eff00f14184ecc41",
-      "evt_f6958c29a3ee4d14",
-      "evt_fb2a2903a4eeecba",
-      "evt_ff3739f0817ae62c"
+      "evt_0d9bbcc642f5d64e",
+      "evt_1f05d551c253ea0e",
+      "evt_285ed0af7c8342fb",
+      "evt_3c5447e90a7258d0",
+      "evt_4badf97c4a828687",
+      "evt_4c3849d9228170d5",
+      "evt_5629ac60b651430d",
+      "evt_5addc6b15eee3a69",
+      "evt_7440dbbb89c96b7e",
+      "evt_75b4a326c80c0903",
+      "evt_857702bf0b5289a6",
+      "evt_936a2d6ceb7b6bd2",
+      "evt_9bf30a0193487965",
+      "evt_a51cd23622b9f2b9",
+      "evt_acb82ecb2626b33b",
+      "evt_b0ae226ede75ca09",
+      "evt_c9f8dd69106a46f2",
+      "evt_e31e184090fbfca8",
+      "evt_ea54f3b3a436f8e6",
+      "evt_fa4322558f30bd79"
     ],
-    "target_week": "2026/RW52_2026-12-20_to_2026-12-26",
-    "total_canonical_events": 112
+    "target_week": "2026/RW53_2026-12-27_to_2027-01-02",
+    "total_canonical_events": 132
   },
   "ingestion_run": true,
-  "processed_at": "2026-12-16T03:26:12+00:00",
+  "processed_at": "2026-12-22T18:07:24+00:00",
   "pull_requests": [
     {
       "agent": "antigravity",
-      "branch": "intake/antigravity-2026-12-15-070803-0a05a7e0",
+      "branch": "intake/antigravity-2026-12-22-070819-9abaa078",
       "files": [
         {
-          "file": "intake/antigravity/antigravity-2026-12-15.json",
+          "file": "intake/antigravity/antigravity-2026-12-22.json",
           "outcome": "accepted",
-          "records": 23,
-          "sha256": "a124b99d5263055bc78e87127cd5c72f1c503305ccd01940905da712f7bd1d06"
+          "records": 20,
+          "sha256": "4bd24a59003654d898c440239a46cd9935d390c7d20b91cf13b52ff4a73beb08"
         }
       ],
-      "head_sha": "ac8aba817354c4f16b8833b1bb9109eb66fc459e",
-      "number": 49,
+      "head_sha": "b8473731f3b70a073334264e92f7b5bfd9eae7b6",
+      "number": 52,
       "outcome": "accepted"
     }
   ],
