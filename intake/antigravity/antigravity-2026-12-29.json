@@ -1,0 +1,557 @@
+[
+  {
+    "title": "Team Coach Round Table",
+    "organizer": "Association for Coaching",
+    "organizer_url": "https://www.associationforcoaching.com/",
+    "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2104920&group=",
+    "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2104920&group=",
+    "start_datetime": "2027-01-06T08:30:00-05:00",
+    "end_datetime": "2027-01-06T09:30:00-05:00",
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "paid",
+    "cost": null,
+    "summary": "Interactive 60-minute peer-led virtual roundtable hosted by Christina Wyatt where active team coaches exchange real-world team coaching challenges, insights, and practices, with CPD certificate eligibility.",
+    "topics": [
+      "Team Coaching",
+      "Coaching Practice",
+      "Leadership Development",
+      "Peer Learning"
+    ],
+    "audience": [
+      "Team Coaches",
+      "Internal Coaches",
+      "Leadership Coaches",
+      "L&D Practitioners"
+    ],
+    "source_urls": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2104920&group="
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_and_format",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2104920&group=",
+        "excerpt": "Team Coach Round Table ... When: 6th January 2027 08:30 EST | 13:30 GMT | 14:30 CET ... Where: Virtual - Zoom (60-minutes)"
+      },
+      {
+        "claim": "summary_and_pricing",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2104920&group=",
+        "excerpt": "This is an interactive, peer-led session where active team coaches can bring their experiences, questions and challenges ... Price AC Member: Complimentary Non-Member: £30.00* + VAT if applicable"
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "Plan the Year's Learning: How to Go from Business Needs to L&D Initiatives",
+    "organizer": "Wide Impact",
+    "organizer_url": "https://www.meetup.com/wide-talks/",
+    "event_url": "https://www.meetup.com/wide-talks/events/317954744/",
+    "registration_url": "https://www.meetup.com/wide-talks/events/317954744/",
+    "start_datetime": "2027-01-07T19:00:00+04:00",
+    "end_datetime": "2027-01-07T20:30:00+04:00",
+    "timezone": "Asia/Dubai",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "free",
+    "cost": 0,
+    "summary": "Facilitated by Amal Saad (Middlesex University Dubai talent development lecturer), this 90-minute live online webinar examines how to translate organizational business priorities into prioritized L&D initiatives and a practical annual learning plan.",
+    "topics": [
+      "L&D Strategy",
+      "Needs Analysis",
+      "Annual Learning Planning",
+      "Business Alignment"
+    ],
+    "audience": [
+      "HR Professionals",
+      "Learning & Development Specialists",
+      "Training Managers",
+      "HR Business Partners",
+      "Business Leaders"
+    ],
+    "source_urls": [
+      "https://www.meetup.com/wide-talks/events/317954744/"
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_and_format",
+        "source_url": "https://www.meetup.com/wide-talks/events/317954744/",
+        "excerpt": "Plan the Year's Learning: How to Go from Business Needs to L&D Initiatives ... Thu, Jan 7, 2027 · 7:00 AM to 8:30 AM PST ... Date: Thursday, January 7, 2027 Time: 7:00 PM (Dubai Time, GMT+4) Duration: 90 minutes Facilitator: Amal Saad Format: Online Webinar Organized by: Wide Impact"
+      },
+      {
+        "claim": "pricing",
+        "source_url": "https://www.meetup.com/wide-talks/events/317954744/",
+        "excerpt": "Free Webinar, reserve your spot and start planning learning initiatives that make sense for your business."
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "Effective Delegation",
+    "organizer": "Support Center",
+    "organizer_url": "https://supportcenteronline.org/",
+    "event_url": "https://supportcenteronline.org/event/effective-delegation/",
+    "registration_url": "https://supportcenteronline.org/event/effective-delegation/",
+    "start_datetime": "2027-01-07T10:00:00-05:00",
+    "end_datetime": "2027-01-07T12:00:00-05:00",
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "paid",
+    "cost": 60,
+    "summary": "Two-hour live webinar workshop led by facilitator Keith H. Green exploring barriers to delegation and practical techniques for empowering staff, building capability, and improving team productivity.",
+    "topics": [
+      "Leadership Development",
+      "Delegation",
+      "Staff Development",
+      "Management Skills"
+    ],
+    "audience": [
+      "Managers",
+      "Supervisors",
+      "Nonprofit Leaders",
+      "People Leaders",
+      "L&D Practitioners"
+    ],
+    "source_urls": [
+      "https://supportcenteronline.org/event/effective-delegation/"
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_format_and_pricing",
+        "source_url": "https://supportcenteronline.org/event/effective-delegation/",
+        "excerpt": "Effective Delegation January 7, 2027 @ 10:00 am - 12:00 pm EST $60 ... Date: January 7, 2027 Time: 10:00 am - 12:00 pm EST Cost: $60 Event Categories: Webinar, Workshops & Events Venue WEBINAR"
+      },
+      {
+        "claim": "summary",
+        "source_url": "https://supportcenteronline.org/event/effective-delegation/",
+        "excerpt": "In this workshop, participants will: explore what gets in the way of successful delegation; understand how effective delegation leads to better results; and learn techniques to develop staff in a way that increases productivity and reduces stress."
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "Setting Goals and Taking Action",
+    "organizer": "Corporate Education Group",
+    "organizer_url": "https://www.corpedgroup.com/",
+    "event_url": "https://resources.corpedgroup.com/ceg-webinar-setting-goals-and-taking-action",
+    "registration_url": "https://resources.corpedgroup.com/ceg-webinar-setting-goals-and-taking-action",
+    "start_datetime": "2027-01-07T12:00:00-05:00",
+    "end_datetime": "2027-01-07T13:00:00-05:00",
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "free",
+    "cost": 0,
+    "summary": "Interactive Elevate 2027 live webinar led by Christa Kirby (VP of Talent Development, Corporate Education Group) presenting a structured process for aligning goals with core values, prioritizing work, and translating priorities into action.",
+    "topics": [
+      "Talent Development",
+      "Goal Setting",
+      "Leadership Effectiveness",
+      "Professional Development"
+    ],
+    "audience": [
+      "L&D Leaders",
+      "Talent Development Professionals",
+      "Managers",
+      "Individual Contributors"
+    ],
+    "source_urls": [
+      "https://resources.corpedgroup.com/ceg-webinar-setting-goals-and-taking-action"
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_format_and_pricing",
+        "source_url": "https://resources.corpedgroup.com/ceg-webinar-setting-goals-and-taking-action",
+        "excerpt": "Thursday, January 7, 2027 • 12 - 1 PM ET Setting Goals and Taking Action ... Register for This Free Live Webinar ... Thursday, January 7, 2027 12:00 PM ET · Live online"
+      },
+      {
+        "claim": "summary",
+        "source_url": "https://resources.corpedgroup.com/ceg-webinar-setting-goals-and-taking-action",
+        "excerpt": "In this highly interactive session, Christa Kirby walks through a process for identifying your values, setting and prioritizing goals against them, and allocating your time in a way that actually reflects your priorities."
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "The Worst HR Tech Decisions HR Leaders Make and How to Solve Them",
+    "organizer": "SHRM",
+    "organizer_url": "https://www.shrm.org/",
+    "event_url": "https://www.shrm.org/events-education/education/webinars/the-worst-hr-tech-decisions-hr-leaders-make-and-how-to-solve-them",
+    "registration_url": "https://www.shrm.org/events-education/education/webinars/the-worst-hr-tech-decisions-hr-leaders-make-and-how-to-solve-them",
+    "start_datetime": "2027-01-07T16:00:00-05:00",
+    "end_datetime": null,
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "unknown",
+    "cost": null,
+    "summary": "Live SHRM webinar featuring Tim Sackett examining common HR technology buying mistakes, how to close implementation, training, and adoption gaps, and how to distinguish automation from AI when solving workforce challenges (approved for 1 SHRM PDC).",
+    "topics": [
+      "HR Technology",
+      "AI and Automation",
+      "Training and Adoption",
+      "Workforce Systems"
+    ],
+    "audience": [
+      "HR Leaders",
+      "L&D Leaders",
+      "HRIS & Learning Technology Managers",
+      "People Operations Professionals"
+    ],
+    "source_urls": [
+      "https://www.shrm.org/events-education/education/webinars/the-worst-hr-tech-decisions-hr-leaders-make-and-how-to-solve-them"
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_and_format",
+        "source_url": "https://www.shrm.org/events-education/education/webinars/the-worst-hr-tech-decisions-hr-leaders-make-and-how-to-solve-them",
+        "excerpt": "The Worst HR Tech Decisions HR Leaders Make and How to Solve Them January 7, 2027 4:00 PM ET Register Now"
+      },
+      {
+        "claim": "summary",
+        "source_url": "https://www.shrm.org/events-education/education/webinars/the-worst-hr-tech-decisions-hr-leaders-make-and-how-to-solve-them",
+        "excerpt": "Identify implementation, training, and adoption gaps, and build a practical plan to address them. ... Recognize the differences between automation and AI, and determine which approach fits the problem you need to solve. ... SHRM certification has approved this webinar for 1 PDC"
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "GB Virtual Event: Resourcing Clients Through Change",
+    "organizer": "Association for Coaching",
+    "organizer_url": "https://www.associationforcoaching.com/",
+    "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2062735",
+    "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2062735",
+    "start_datetime": "2027-01-11T18:30:00+00:00",
+    "end_datetime": "2027-01-11T20:00:00+00:00",
+    "timezone": "Europe/London",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "paid",
+    "cost": null,
+    "summary": "90-minute interactive live webinar led by Chartered Coaching and Occupational Psychologist Charlotte Housden offering a holistic framework and evidence-based coaching tools for assessing change readiness and guiding clients through organizational change.",
+    "topics": [
+      "Change Management",
+      "Executive Coaching",
+      "Organizational Development",
+      "Coaching Psychology"
+    ],
+    "audience": [
+      "HR and OD Professionals",
+      "Internal Coaches",
+      "Leader Coaches",
+      "L&D Practitioners"
+    ],
+    "source_urls": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2062735"
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_and_format",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2062735",
+        "excerpt": "GB Virtual Event: Resourcing Clients Through Change ... Monday 11 January 2027 18:30 GMT / 19:30 CET ... 90 minute interactive live webinar"
+      },
+      {
+        "claim": "pricing",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2062735",
+        "excerpt": "AC Member: £35+VAT Non-Members: £50+VAT"
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "Virtual Co-Coaching Forum - 18 January 2027",
+    "organizer": "Association for Coaching",
+    "organizer_url": "https://www.associationforcoaching.com/",
+    "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106504&group=",
+    "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106504&group=",
+    "start_datetime": "2027-01-18T09:30:00+00:00",
+    "end_datetime": "2027-01-18T11:30:00+00:00",
+    "timezone": "Europe/London",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "paid",
+    "cost": null,
+    "summary": "Two-hour interactive peer co-coaching virtual forum facilitated by Jane Ferris, Louise Emerson, and Maren Frank where participants rotate coaching, being coached, and observing to sharpen coaching techniques and earn a CPD certificate.",
+    "topics": [
+      "Coaching Skills",
+      "Peer Practice",
+      "Continuous Professional Development",
+      "Leadership Coaching"
+    ],
+    "audience": [
+      "Coaches",
+      "Internal Coaches",
+      "Leader Coaches",
+      "Talent Development Practitioners"
+    ],
+    "source_urls": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106504&group="
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_and_format",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106504&group=",
+        "excerpt": "Virtual Co-Coaching Forum - 18 January 2027 ... When: Monday, 18 January 2027 9.30 - 11.30 GMT / 10:30 – 12:30 CET ... Where: Co-coaching Virtual Forum"
+      },
+      {
+        "claim": "pricing",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2106504&group=",
+        "excerpt": "Complimentary session for Members, Non-Members £8. Duration 2 hours ... Fees Complimentary for Members Non-Members: £8 + VAT"
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "GB Virtual Event: Coaching the Human System Inside the Operating System",
+    "organizer": "Association for Coaching",
+    "organizer_url": "https://www.associationforcoaching.com/",
+    "event_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2098293&group=",
+    "registration_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2098293&group=",
+    "start_datetime": "2027-01-25T18:30:00+00:00",
+    "end_datetime": "2027-01-25T20:00:00+00:00",
+    "timezone": "Europe/London",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "paid",
+    "cost": null,
+    "summary": "90-minute interactive live webinar led by Laura-Mai Edwards introducing the R3 (Reroot, Recreate, Reignite) framework for coaching human systems through organizational transition, restructures, and workplace change.",
+    "topics": [
+      "Organizational Change",
+      "Systems Coaching",
+      "Leadership Development",
+      "Organizational Development"
+    ],
+    "audience": [
+      "HR and OD Professionals",
+      "Coaches",
+      "Corporate Leaders",
+      "Change Practitioners"
+    ],
+    "source_urls": [
+      "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2098293&group="
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_and_format",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2098293&group=",
+        "excerpt": "GB Virtual Event: Coaching the Human System Inside the Operating System ... Monday 25 January 2027 18:30 GMT / 19:30 CET ... 90 minute interactive live webinar"
+      },
+      {
+        "claim": "pricing",
+        "source_url": "https://www.associationforcoaching.com/events/EventDetails.aspx?id=2098293&group=",
+        "excerpt": "AC Member: £35+VAT Non-Members: £50+VAT"
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "Less Is More: Cut the Clutter, Keep the Change",
+    "organizer": "Training Magazine Network",
+    "organizer_url": "https://www.trainingmagnetwork.com/",
+    "event_url": "https://www.trainingmagnetwork.com/events/4703",
+    "registration_url": "https://www.trainingmagnetwork.com/events/4703",
+    "start_datetime": "2027-01-26T15:00:00-05:00",
+    "end_datetime": "2027-01-26T16:00:00-05:00",
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "free",
+    "cost": 0,
+    "summary": "Live one-hour webinar led by Becky Pike Pluth (President & CEO, The Bob Pike Group) on identifying performance gaps early, filtering need-to-know content from clutter, and designing leaner training that drives lasting behavior change.",
+    "topics": [
+      "Instructional Design",
+      "Performance Analysis",
+      "Training Design",
+      "Behavior Change"
+    ],
+    "audience": [
+      "Instructional Designers",
+      "Trainers and Facilitators",
+      "L&D Leaders",
+      "Training Managers"
+    ],
+    "source_urls": [
+      "https://www.trainingmagnetwork.com/events/4703"
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_format_and_pricing",
+        "source_url": "https://www.trainingmagnetwork.com/events/4703",
+        "excerpt": "Less Is More: Cut the Clutter, Keep the Change ... Tue, Jan 26, 2027 at 12PM Pacific / 3PM Eastern ... Duration 1 Hour ... Cost $0 (Free)"
+      },
+      {
+        "claim": "summary",
+        "source_url": "https://www.trainingmagnetwork.com/events/4703",
+        "excerpt": "Becky Pike Pluth ... President & CEO, The Bob Pike Group ... spot performance gaps early, separate Need to Know from Nice to Know, and design leaner training"
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "Where L&D Is Heading: Mapping Your Team's Future Skills",
+    "organizer": "Learning Guild",
+    "organizer_url": "https://www.learningguild.com/",
+    "event_url": "https://www.learningguild.com/event/where-ld-is-heading-mapping-your-teams-future-skills",
+    "registration_url": "https://www.learningguild.com/event/where-ld-is-heading-mapping-your-teams-future-skills",
+    "start_datetime": "2027-01-27T13:00:00-05:00",
+    "end_datetime": "2027-01-27T14:00:00-05:00",
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "free",
+    "cost": 0,
+    "summary": "Live virtual Learning Guild webinar with Keith Metcalfe (President, Acorn) demonstrating live capability mapping for L&D teams using job-posting data and AI, connecting skills frameworks to performance, internal mobility, succession, and workforce planning.",
+    "topics": [
+      "Skills Mapping",
+      "Capability Building",
+      "AI in L&D",
+      "Workforce Planning"
+    ],
+    "audience": [
+      "L&D Leaders",
+      "Talent Development Managers",
+      "Learning Strategists",
+      "Instructional Designers"
+    ],
+    "source_urls": [
+      "https://www.learningguild.com/event/where-ld-is-heading-mapping-your-teams-future-skills",
+      "https://www.learningguild.com/webinars"
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_format_and_pricing",
+        "source_url": "https://www.learningguild.com/event/where-ld-is-heading-mapping-your-teams-future-skills",
+        "excerpt": "Where L&D Is Heading: Mapping Your Team's Future Skills ... Virtual Event ... January 27, 2027 @ 1:00 pm – 2:00 pm EST ... Free"
+      },
+      {
+        "claim": "pricing_confirmation",
+        "source_url": "https://www.learningguild.com/webinars",
+        "excerpt": "Learning Guild webinars are free to attend for all members. ... Wed 27 \"Free Webinar\" with acorn Where L&D Is Heading: Mapping Your Team's Future Skills January 27, 2027 @ 1:00 pm – 2:00 pm EST ... RSVP Now Free"
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "Making Milestones Meaningful: Rethinking the Modern Service Anniversary",
+    "organizer": "SHRM",
+    "organizer_url": "https://www.shrm.org/",
+    "event_url": "https://www.shrm.org/events-education/education/webinars/making-milestones-meaningful-rethinking-modern-service",
+    "registration_url": "https://www.shrm.org/events-education/education/webinars/making-milestones-meaningful-rethinking-modern-service",
+    "start_datetime": "2027-02-04T14:00:00-05:00",
+    "end_datetime": null,
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "unknown",
+    "cost": null,
+    "summary": "Live SHRM webinar with Meisha-Ann Martin, PhD (VP of People Research, Workhuman) and Chris Dyer examining research-backed ways to modernize employee recognition and milestone celebrations to strengthen workplace culture and retention (approved for 1 SHRM PDC).",
+    "topics": [
+      "Employee Recognition",
+      "Workplace Culture",
+      "Employee Retention",
+      "Talent Engagement"
+    ],
+    "audience": [
+      "HR Leaders",
+      "People & Culture Professionals",
+      "Talent Development Leaders",
+      "Managers"
+    ],
+    "source_urls": [
+      "https://www.shrm.org/events-education/education/webinars/making-milestones-meaningful-rethinking-modern-service"
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_and_format",
+        "source_url": "https://www.shrm.org/events-education/education/webinars/making-milestones-meaningful-rethinking-modern-service",
+        "excerpt": "Making Milestones Meaningful: Rethinking the Modern Service Anniversary February 4, 2027 2:00 PM ET Register Now"
+      },
+      {
+        "claim": "summary",
+        "source_url": "https://www.shrm.org/events-education/education/webinars/making-milestones-meaningful-rethinking-modern-service",
+        "excerpt": "SHRM certification has approved this webinar for 1 PDC ... Meisha-Ann Martin, PhD ... Chris Dyer"
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  },
+  {
+    "title": "[Learning Tech Showcase] Emerging Technologies",
+    "organizer": "Training Industry, Inc.",
+    "organizer_url": "https://trainingindustry.com/",
+    "event_url": "https://trainingindustry.com/webinar/learning-technologies/learning-tech-showcase-emerging-technologies-3/",
+    "registration_url": "https://trainingindustry.com/webinar/learning-technologies/learning-tech-showcase-emerging-technologies-3/",
+    "start_datetime": "2027-03-29T11:00:00-04:00",
+    "end_datetime": "2027-03-29T14:30:00-04:00",
+    "timezone": "America/New_York",
+    "event_format": "virtual",
+    "language": "en",
+    "price_type": "unknown",
+    "cost": null,
+    "summary": "Multi-session virtual Learning Tech Showcase hosted by Training Industry exploring emerging learning technologies, AI-enabled training tools, and modern delivery platforms for corporate learning teams.",
+    "topics": [
+      "Learning Technologies",
+      "Emerging Technologies",
+      "AI in Training",
+      "Corporate Learning Platforms"
+    ],
+    "audience": [
+      "L&D Leaders",
+      "Learning Technology Managers",
+      "CLOs",
+      "Instructional Designers"
+    ],
+    "source_urls": [
+      "https://trainingindustry.com/webinar/learning-technologies/learning-tech-showcase-emerging-technologies-3/"
+    ],
+    "evidence": [
+      {
+        "claim": "schedule_and_format",
+        "source_url": "https://trainingindustry.com/webinar/learning-technologies/learning-tech-showcase-emerging-technologies-3/",
+        "excerpt": "[Learning Tech Showcase] Emerging Technologies ... March 29, 2027 ... 11:00 am ET ... 11:00 – 11:30 a.m. ET ... 2:00 – 2:30 p.m. ET"
+      },
+      {
+        "claim": "organizer_and_format",
+        "source_url": "https://trainingindustry.com/webinar/learning-technologies/learning-tech-showcase-emerging-technologies-3/",
+        "excerpt": "Training Industry, Inc. ... Learning Tech Showcase"
+      }
+    ],
+    "discovered_by": [
+      "antigravity"
+    ],
+    "discovered_at": "2026-12-29T13:05:39Z"
+  }
+]
