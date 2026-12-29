@@ -1,0 +1,100 @@
+{
+  "consolidation": {
+    "cross_agent_consolidated": [
+      "evt_3f2f090963c7e1d0",
+      "evt_5b0c2b55e8407e36",
+      "evt_c5638f453ff6b598",
+      "evt_dee3380e6c4a0c0e",
+      "evt_e0b524ff4f54cdb8",
+      "evt_fb9c960a4c6a704d"
+    ],
+    "events_by_week": {
+      "2026/RW49_2026-11-29_to_2026-12-05": 8,
+      "2026/RW50_2026-12-06_to_2026-12-12": 29,
+      "2026/RW51_2026-12-13_to_2026-12-19": 20,
+      "2026/RW52_2026-12-20_to_2026-12-26": 6,
+      "2026/RW53_2026-12-27_to_2027-01-02": 4,
+      "2027/RW01_2027-01-03_to_2027-01-09": 14,
+      "2027/RW02_2027-01-10_to_2027-01-16": 18,
+      "2027/RW03_2027-01-17_to_2027-01-23": 16,
+      "2027/RW04_2027-01-24_to_2027-01-30": 12,
+      "2027/RW05_2027-01-31_to_2027-02-06": 5,
+      "2027/RW06_2027-02-07_to_2027-02-13": 2,
+      "2027/RW07_2027-02-14_to_2027-02-20": 1,
+      "2027/RW08_2027-02-21_to_2027-02-27": 3,
+      "2027/RW09_2027-02-28_to_2027-03-06": 1,
+      "2027/RW10_2027-03-07_to_2027-03-13": 1,
+      "2027/RW11_2027-03-14_to_2027-03-20": 1,
+      "2027/RW13_2027-03-28_to_2027-04-03": 1,
+      "2027/RW27_2027-07-04_to_2027-07-10": 1,
+      "2027/RW46_2027-11-14_to_2027-11-20": 1
+    },
+    "events_with_conflict_flags": {
+      "evt_1b02f4289e55abe4": [
+        "summary"
+      ],
+      "evt_3f2f090963c7e1d0": [
+        "summary"
+      ],
+      "evt_5b0c2b55e8407e36": [
+        "summary"
+      ],
+      "evt_c5638f453ff6b598": [
+        "summary"
+      ],
+      "evt_dee3380e6c4a0c0e": [
+        "summary"
+      ],
+      "evt_e0b524ff4f54cdb8": [
+        "summary"
+      ],
+      "evt_ea727d243ecb2bc1": [
+        "end_datetime",
+        "start_datetime",
+        "summary",
+        "title"
+      ],
+      "evt_fb9c960a4c6a704d": [
+        "registration_url",
+        "summary"
+      ]
+    },
+    "future_events": 63,
+    "new_canonical_events": [
+      "evt_20fbe1f30fa835ee",
+      "evt_3bd6f1a780fbe4f1",
+      "evt_72c3a0bf3cef53b2",
+      "evt_7a3259d98ca8854b",
+      "evt_838fb03bc30413cd",
+      "evt_87b85f6cb2dc478c",
+      "evt_8cac62b401dae75e",
+      "evt_8f5a6fe46ba3896c",
+      "evt_92528df27c44cebc",
+      "evt_97a5c87b8aca7600",
+      "evt_b2b89b48c797108c",
+      "evt_ddd17bd53dd1ed74"
+    ],
+    "target_week": "2027/RW01_2027-01-03_to_2027-01-09",
+    "total_canonical_events": 144
+  },
+  "ingestion_run": true,
+  "processed_at": "2026-12-29T19:07:27+00:00",
+  "pull_requests": [
+    {
+      "agent": "antigravity",
+      "branch": "intake/antigravity-2026-12-29-070618-f9933428",
+      "files": [
+        {
+          "file": "intake/antigravity/antigravity-2026-12-29.json",
+          "outcome": "accepted",
+          "records": 12,
+          "sha256": "66c0ab8214cadc8de6ceab2d4a2037a8239a76d6dbf715d6cf66acba60853ec0"
+        }
+      ],
+      "head_sha": "6142eea5eae8b25a8c2c8441eb0c528debd01966",
+      "number": 54,
+      "outcome": "accepted"
+    }
+  ],
+  "repository": "ebrasher22-creator/ld-virtual-events-roundup"
+}
