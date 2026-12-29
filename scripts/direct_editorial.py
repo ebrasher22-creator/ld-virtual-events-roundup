@@ -8,7 +8,9 @@ from pathlib import Path
 import re
 import subprocess
 from tempfile import TemporaryDirectory
+from uuid import UUID
 
+from discovery_receipts import AGENTS, cycle_receipt, read_receipts
 from cloud_editorial import INPUT_TIMEOUT, verify_input
 from editorial_article import article_fields, verify_article
 from editorial import REPOSITORY, sha_file
@@ -19,7 +21,6 @@ from qualification import CHECKS_PATH, fetch, run_checks
 from validate_work_caption import check_caption, check_submission
 
 PACKAGE = 'editorial-handoff.json'
-AGENTS = ('chatgpt', 'antigravity')
 SHA = re.compile(r'[0-9a-f]{40}')
 
 
@@ -44,18 +45,23 @@ def intake_state(root, day, open_prs):
     represented = {submission['sha256'] for event in canonical for submission in event['submissions']}
     reports = [read(path) for path in (root / 'reports/intake-processing').glob('*.json')
                if path.name != 'latest.json']
+    receipts = read_receipts(root)
     result = {}
     for agent in AGENTS:
         prefix = f'intake/{agent}-{tuesday}'
         accepted = {}
+        failed = set()
         for report in sorted(reports, key=lambda value: value['processed_at']):
             for pr in report['pull_requests']:
                 if pr['agent'] != agent or not pr['branch'].startswith(prefix):
                     continue
                 if pr['outcome'] in {'accepted', 'already_processed'}:
                     accepted[pr['number']] = pr['files']
+                    failed.discard(pr['number'])
+                elif pr['outcome'] in {'quarantined', 'rejected'}:
+                    failed.add(pr['number'])
         observed = sorted(pr['number'] for pr in open_prs if pr['head']['ref'].startswith(prefix))
-        pending = [number for number in observed if number not in accepted]
+        pending = [number for number in observed if number not in accepted and number not in failed]
         issues = []
         for number, files in accepted.items():
             for entry in files:
@@ -66,11 +72,31 @@ def intake_state(root, day, open_prs):
                 unmatched = sum(fingerprint(raw) not in represented for raw in read(path))
                 if unmatched:
                     issues.append(f'PR {number}: {unmatched} records lack canonical provenance')
-        if not accepted:
-            issues.append('No accepted Tuesday submission in this main snapshot')
+        receipt = cycle_receipt(receipts, agent, day)
+        outcome = 'accepted_persisted' if accepted and not issues else 'execution_not_observed'
+        if receipt and receipt['outcome'] == 'completed_zero':
+            if accepted or pending or failed:
+                issues.append('Zero-result receipt conflicts with submission activity')
+            else:
+                outcome = 'completed_zero'
+        elif not accepted:
+            if receipt:
+                outcome = 'execution_failed'
+                issues.append('Discovery execution failed')
+            else:
+                issues.append('No accepted Tuesday submission in this main snapshot')
+        if failed and not accepted:
+            outcome = 'validation_or_ingestion_failed'
+            issues.append('Failed Tuesday intake PRs: ' + ', '.join(map(str, sorted(failed))))
         if pending:
+            outcome = 'pending_persistence'
             issues.append('Unprocessed Tuesday PRs: ' + ', '.join(map(str, pending)))
-        result[agent] = dict(accepted_prs=sorted(accepted), pending_prs=pending, issues=issues)
+        if accepted and issues and not pending:
+            outcome = 'validation_or_ingestion_failed'
+        result[agent] = dict(accepted_prs=sorted(accepted), pending_prs=pending, issues=issues, outcome=outcome, failed_prs=sorted(failed))
+        if receipt:
+            result[agent]['receipt_sha256'] = receipt['sha256']
+            result[agent]['execution_id'] = receipt['execution_id']
     return result
 
 
@@ -249,7 +275,7 @@ def publish(root, package, instant):
     return result
 
 
-def report_blocker(root, instant, prepared, reason):
+def report_blocker(root, instant, prepared, reason, *, execution_id=None, stage=None, started_at=None, reason_code=None):
     day = instant.astimezone(CENTRAL).date()
     if day.weekday() != 2 or (prepared is not None and prepared['editorial_date'] != day.isoformat()):
         raise ValueError('Diagnostic requires the current Chicago Wednesday')
@@ -263,6 +289,15 @@ def report_blocker(root, instant, prepared, reason):
     packet = dict(format_version=1, status=status, editorial_author='chatgpt_primary',
                   editorial_date=day.isoformat(), generated_at=instant.isoformat(), roundup_identifier=target(day),
                   source_commit=source, intake=prepared['intake'] if prepared else {}, reason=message)
+    if started_at and (dt(started_at) > instant or dt(started_at).astimezone(CENTRAL).date() != day):
+        raise ValueError('Diagnostic startup timestamp must precede reporting on the editorial day')
+    if any((execution_id, stage, started_at, reason_code)):
+        diagnostic = dict(execution_id=execution_id, last_completed_stage=stage)
+        if started_at:
+            diagnostic['started_at'] = started_at
+        if reason_code:
+            diagnostic['reason_code'] = reason_code
+        packet['application_diagnostic'] = diagnostic
     packet['package_id'] = fingerprint(packet)
     branch = f'heads/editorial-handoff-status/{day.isoformat()}'
     if read_ref(branch) is None:
@@ -278,10 +313,17 @@ def main():
     parser.add_argument('--package', type=Path)
     parser.add_argument('--output', type=Path)
     parser.add_argument('--reason')
+    parser.add_argument('--execution-id', type=UUID)
+    parser.add_argument('--started-at', help='Actual RFC3339 application start after runtime initialization')
+    parser.add_argument('--reason-code', choices=('repository_unavailable', 'intake_incomplete', 'qualification_failed',
+                                                 'assembly_failed', 'publish_failed', 'missing_handoff', 'retrieval_failed'))
+    parser.add_argument('--last-completed-stage', choices=('checkout', 'intake_preflight', 'qualification', 'assembly', 'handoff_publication', 'retrieval'))
     parser.add_argument('--article-copy-dir', type=Path, help='New directory for a verified article copy')
     args = parser.parse_args()
     now = datetime.now(timezone.utc)
     try:
+        if any((args.execution_id, args.last_completed_stage, args.started_at, args.reason_code)) and args.mode != 'report':
+            raise ValueError('Diagnostic options require report mode')
         if args.article_copy_dir and args.mode != 'retrieve':
             raise ValueError('--article-copy-dir requires retrieve')
         if args.mode == 'preflight':
@@ -296,7 +338,9 @@ def main():
         elif args.mode == 'publish':
             result = publish(ROOT, read(args.package), now)
         elif args.mode == 'report':
-            result = report_blocker(ROOT, now, read(args.prepared) if args.prepared else None, args.reason)
+            result = report_blocker(ROOT, now, read(args.prepared) if args.prepared else None, args.reason,
+                                    execution_id=str(args.execution_id) if args.execution_id else None,
+                                    stage=args.last_completed_stage, started_at=args.started_at, reason_code=args.reason_code)
         else:
             result = retrieve(now)
             if args.article_copy_dir and result['status'] == 'ready' and result['format_version'] == 2:

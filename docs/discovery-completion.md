@@ -1,0 +1,25 @@
+# Discovery completion and scheduled application diagnostics
+
+This proposal uses the existing owner-reviewed, protected main PR path for completion receipts. The intake submission schema and event ingestion path keep their existing contracts. Continue obtaining accepted, provenance-checked event intake from both agents until owner approval and supervised acceptance of this receipt procedure.
+
+## Receipt acceptance
+
+An authorized operator can propose an added JSON receipt at `discovery-receipts/<agent>/<Chicago Tuesday>.json` after reviewing evidence from the genuine source execution. Use a protected PR with only the newly added receipt. Review the native run or supervised execution, verify the agent, execution ID, actual timestamps, repository source commit, complete search scope and lack of unresolved material access gaps. Retain only public or safely shareable evidence references in this public repository. Do not edit or replace accepted receipts. Resolve conflicts through the owner-reviewed incident process.
+
+The version 1 data fields are `version` (integer 1), `agent` (chatgpt or antigravity), `execution_date`, `execution_id` (unique canonical UUID), `roundup_identifier`, `started_at`, `completed_at` (RFC3339), `source_commit` (full Git SHA), `outcome` (`completed_zero` or `failed`), `record_count` (integer 0), `evidence_urls` (one to twenty non-sensitive references), and `sha256` (the repository's canonical JSON fingerprint of the object excluding that field). Authentication comes from owner review of the source execution and protected GitHub persistence. A checksum detects changes in bytes represented by the canonical object. It does not authenticate the source on its own.
+
+Preflight distinguishes unobserved, failed, verified zero, pending, failed validation or ingestion, and accepted/persisted. Successful zero applies only to its agent and exact cycle and conflicts with known intake submission activity. Legitimate zero contributes no events. Accepted submissions still require unchanged raw bytes and canonical provenance. If both sources complete with zero, live qualification still determines whether previously persisted candidates remain eligible. With no eligible events the editorial prepare command returns the usual explicit blocked result.
+
+## Evidence after application startup
+
+Use `direct_editorial.py report` after runtime startup and authentication. Existing ready and diagnostic contracts remain readable. Optional application fields are `--execution-id` (UUID), `--started-at` (actual Chicago-cycle application start in RFC3339), `--last-completed-stage` and `--reason-code` (see command help). Pass only a sanitized `--reason`. The packet already records its generation time, exact source SHA, round and intake evidence when available. A ready handoff remains authoritative and retries reuse the dated diagnostic.
+
+Record scheduler trigger, executor allocation, provisioning result and native execution ID on the platform's own run surface. An executor that never starts cannot run the repository reporter. If GitHub reporting fails after startup, preserve the sanitized error and last completed stage in the native result. If the native record is unavailable, record that evidence gap in the incident log.
+
+## Supervised next-cycle fallback
+
+1. On Tuesday December 22, verify both native discovery results and exact authenticated intake PRs for December 27, 2026 through January 2, 2027. Check protected-main processing reports, source digests and canonical provenance. Distinguish delayed persistence from a missing submission or a documented zero-result search.
+2. If ChatGPT discovery needs recovery and the source authorization is available, run the current ChatGPT discovery brief under that authorized identity using actual timestamps. Submit real findings through the existing helper and wait for trusted persistence. Record a real zero or failure separately while the current production contract remains in force.
+3. On Wednesday December 23, fetch fresh protected main. Run direct preflight and current primary-source qualification. Use normal authoring only when its production gate passes. Otherwise qualify in a disposable workspace and render review-only copy from the verified facts. Preserve source commit, original event IDs, exclusions, evidence and actual generation time.
+4. Deliver TXT, HTML and verification notes to Eddie. Record whether the scheduled production handoff and separate Jarvis receipt exist. For a late valid package, verify the immutable ref before supervised delivery and record the actual time. Historical dated refs remain immutable.
+5. Before relying on unattended readiness, observe native startup and a successful authenticated disposable checkout, followed by real source persistence and both Wednesday receipt stages. Escalation evidence should include native run IDs if available, Central and UTC times, configuration match, executor states and capability failure, with private details sent only through the approved platform support channel.
